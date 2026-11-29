@@ -1388,10 +1388,12 @@
     "title": "The Antikythera mechanism: a 2,000-year-old computer from a shipwreck",
     "category": "MYSTERY",
     "folder": "antikythera-computer",
-    "status": "pending",
+    "status": "posted",
     "voice": "Despina",
     "post_on": "2099-01-01",
-    "created": "2026-11-25T12:28"
+    "created": "2026-11-25T12:28",
+    "media_id": "17923251057524002",
+    "posted": "2026-11-29T01:35"
   },
   {
     "title": "Dyatlov Pass, 1959: the tent cut open from the inside",
