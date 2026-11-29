@@ -1,9 +1,9 @@
-Publishing antikythera-computer...
+Publishing roopkund-skeleton-lake-v2...
   uguu: link serves video/mp4
-  temporary video link ready (n.uguu.se)
+  temporary video link ready (d.uguu.se)
   uguu: link serves image/jpeg
   thumbnail link ready
-  container: 18142811770694745, waiting for Instagram to process...
-  live: https://www.instagram.com/reel/DgTqY2IBFCj/
+  container: 18142871158694745, waiting for Instagram to process...
+  live: https://www.instagram.com/reel/DgUg8BosPkO/
 Posted.
 YouTube not configured (YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN): skipping.

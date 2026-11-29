@@ -1,6 +1,6 @@
 # Posting queue
 
-_Updated Sun 29 Nov, 07:05 AM IST. Times are approximate: each reel posts within about an hour of its slot._
+_Updated Sun 29 Nov, 03:02 PM IST. Times are approximate: each reel posts within about an hour of its slot._
 
 | # | Expected slot (IST) | Reel | Voice |
 |---|---|---|---|
@@ -62,6 +62,7 @@ _Updated Sun 29 Nov, 07:05 AM IST. Times are approximate: each reel posts within
 
 | Reel | Posted (UTC) |
 |---|---|
+| Roopkund, the skeleton lake | 2026-11-29T09:32 |
 | Pathiramanal: the island that rose at midnight | 2026-11-28T09:32 |
 | Ibn Battuta's shipwreck at Calicut, 1342 | 2026-11-27T09:32 |
 | Zheng He's treasure fleet at Kozhikode | 2026-11-26T09:32 |
@@ -71,4 +72,3 @@ _Updated Sun 29 Nov, 07:05 AM IST. Times are approximate: each reel posts within
 | Bekal Fort, the keyhole fort by the sea | 2026-11-27T01:36 |
 | Zero Shadow Day in Kerala | 2026-11-28T01:36 |
 | Kannur's Vault No. 38 | 2026-11-24T01:35 |
-| Kerala University's 'haunted' pond | 2026-11-23T09:32 |
