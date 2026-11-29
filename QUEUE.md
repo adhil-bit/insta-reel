@@ -1,6 +1,6 @@
 # Posting queue
 
-_Updated Sat 28 Nov, 05:02 PM IST. Times are approximate: each reel posts within about an hour of its slot._
+_Updated Sun 29 Nov, 07:02 AM IST. Times are approximate: each reel posts within about an hour of its slot._
 
 | # | Expected slot (IST) | Reel | Voice |
 |---|---|---|---|
@@ -148,6 +148,7 @@ _Updated Sat 28 Nov, 05:02 PM IST. Times are approximate: each reel posts within
 
 | Reel | Posted (UTC) |
 |---|---|
+| എല്ലാവരും എന്നെ നോക്കുന്നു! | 2026-11-29T01:32 |
 | കോട്ടുവായ് പകരുന്നത് എന്തുകൊണ്ട്? | 2026-11-28T11:32 |
 | ദശമൂലം ദാമു: ഇത്ര വർഷം കഴിഞ്ഞിട്ടും ചിരിക്കുന്നത് എന്തുകൊണ്ട്? | 2026-11-27T01:32 |
 | മഞ്ഞുമ്മൽ ബോയ്സ്: കൂട്ടുകാർ കയർ വിടാത്തത് എന്തുകൊണ്ട്? | 2026-11-28T01:32 |
@@ -157,4 +158,3 @@ _Updated Sat 28 Nov, 05:02 PM IST. Times are approximate: each reel posts within
 | Drishyam: how Georgekutty edited memories (misinformation effect) | 2026-11-25T14:28 |
 | Ayyankali's villuvandi journey, 1893 | 2026-11-25T02:35 |
 | Thalassery Fort, 1708 | 2026-11-24T02:36 |
-| Thalakkal Chandu, the Kurichiya archer | 2026-11-22T14:28 |

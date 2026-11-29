@@ -1,9 +1,9 @@
-Publishing k2-contagious-yawn...
+Publishing k2-spotlight-effect...
   uguu: link serves video/mp4
-  temporary video link ready (n.uguu.se)
+  temporary video link ready (d.uguu.se)
   uguu: link serves image/jpeg
   thumbnail link ready
-  container: 18060179351602043, waiting for Instagram to process...
-  live: https://www.instagram.com/reel/DgSJ141hGiS/
+  container: 18060356471602043, waiting for Instagram to process...
+  live: https://www.instagram.com/reel/DgTp9vSBB7c/
 Posted.
 YouTube not configured (YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN): skipping.
