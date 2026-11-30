@@ -108,6 +108,7 @@ Dropped (moved to `jobs/_dropped/`): Kottayam literacy, Roopkund, Indus script, 
 
 ## 6. House rules for every reel
 
+- **3D globe opening (28 Nov 2026, both pages):** every reel opens on the three.js globe (G3 kit, `pipeline/lib/globe3d.js`), diving to the story's place with a pin and label. Cartoon characters use TOON (`pipeline/lib/cartoon.js`) with GSAP. See the story-scenes skill §1c–1d.
 - **Reach checklist (26 Nov 2026, both pages):** every script is scored on the owner's 7 sharing rules in `docs/reach-checklist.md` (relatability, emotion, usefulness, identity, conversation starter, curiosity, simplicity). Minimum 5/7; curiosity, simplicity and the closing question are required. Record it in `script.json` → `"reach"`.
 - **Hook:** short (**under 10 words** in the v2 format), ends with a question or claim. Use **"നിങ്ങൾക്കറിയാമോ?"**; never "ഊഹിക്കില്ല".
 - **v2 format (from 3 Nov):** about **30 s, so ≤ ~38 Malayalam words** at our narrator's pace; 4 beats; **motion in frame 1** (no still photo as the opening); a **debate or share line**; a loop ending.

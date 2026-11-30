@@ -16,6 +16,10 @@ _EARTH_FILE = _VENDOR / "earth_hd.jpg" if (_VENDOR / "earth_hd.jpg").exists() el
 EARTH_TEX = "data:image/jpeg;base64," + _b64.b64encode(_EARTH_FILE.read_bytes()).decode()
 SCENES_JS = (Path(__file__).resolve().parent / "lib" / "scenes.js").as_uri()
 THREE_JS = (config.ROOT / "vendor" / "three.min.js").resolve().as_uri()
+# three.js globe-map kit (G3), its coastline data, GSAP (timeline/easing for cartoon motion) and the cartoon rig (CT)
+EXTRA_JS = "".join(f'<script src="{u}"></script>' for u in [
+    (config.ROOT / "vendor" / "gsap.min.js").resolve().as_uri(), (config.ROOT / "vendor" / "geo_lines.js").resolve().as_uri(),
+    (Path(__file__).resolve().parent / "lib" / "globe3d.js").as_uri(), (Path(__file__).resolve().parent / "lib" / "cartoon.js").as_uri()])
 
 
 class AnimationError(Exception):
@@ -27,7 +31,7 @@ TEMPLATE = """<!doctype html><html><head><meta charset="utf-8">
 <style>@font-face{font-family:Inter;src:url('%(FINTER)s')}@font-face{font-family:Baloo;src:url('%(FBALOO)s')}@font-face{font-family:Noto;src:url('%(FNOTO)s')}@font-face{font-family:Chilanka;src:url('%(FCHIL)s')}@font-face{font-family:Hand;src:url('%(FHAND)s')}
 html,body{margin:0;padding:0;background:#04060b;overflow:hidden;width:%(W)dpx;height:%(H)dpx}
 canvas{display:block;position:absolute;left:0;top:0}</style>
-<script src="%(THREE)s"></script><script src="%(SCENES)s"></script></head><body><span style="font:800 20px Baloo;position:absolute;opacity:0">അ</span><span style="font:800 20px Inter;position:absolute;opacity:0">A</span><span style="font:700 20px Noto;position:absolute;opacity:0">അ</span><span style="font:20px Chilanka;position:absolute;opacity:0">അA</span><span style="font:20px Hand;position:absolute;opacity:0">A</span><img id="earthTex" src="%(EARTH)s" style="display:none"><script>
+<script src="%(THREE)s"></script><script src="%(SCENES)s"></script>%(EXTRA)s</head><body><span style="font:800 20px Baloo;position:absolute;opacity:0">അ</span><span style="font:800 20px Inter;position:absolute;opacity:0">A</span><span style="font:700 20px Noto;position:absolute;opacity:0">അ</span><span style="font:20px Chilanka;position:absolute;opacity:0">അA</span><span style="font:20px Hand;position:absolute;opacity:0">A</span><img id="earthTex" src="%(EARTH)s" style="display:none"><script>
 const W=%(W)d, H=%(H)d, ACCENT="%(ACCENT)s", DURATION=%(DURATION).3f;
 function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);
   t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
@@ -48,7 +52,7 @@ try:
     import config as _cfg; _FONTS_DIR = _cfg.FONTS_DIR.resolve()
 except Exception:
     pass
-TEMPLATE = (TEMPLATE.replace("%(FINTER)s", (_FONTS_DIR / "Inter.ttf").as_uri()).replace("%(FBALOO)s", (_FONTS_DIR / "BalooChettan2.ttf").as_uri())
+TEMPLATE = (TEMPLATE.replace("%(EXTRA)s", EXTRA_JS).replace("%(FINTER)s", (_FONTS_DIR / "Inter.ttf").as_uri()).replace("%(FBALOO)s", (_FONTS_DIR / "BalooChettan2.ttf").as_uri())
             .replace("%(FNOTO)s", (_FONTS_DIR / "NotoSansMalayalam.ttf").as_uri())
             .replace("%(FCHIL)s", (_FONTS_DIR / "Chilanka-Regular.ttf").as_uri()).replace("%(FHAND)s", (_FONTS_DIR / "PatrickHand.woff2").as_uri()))   # fonts baked in, so callers need no new keys
 
@@ -119,7 +123,7 @@ def render(js_code: str, accent: str, duration: float, seed: int,
     """Render the animation to an MP4 of exactly `duration` seconds."""
     from playwright.sync_api import Error as PlaywrightError, sync_playwright
 
-    html = TEMPLATE % {"W": W, "H": H, "THREE": THREE_JS, "EARTH": EARTH_TEX if "earthTex" in (js_code + (wrap or "")) else "", "SCENES": SCENES_JS, "ACCENT": accent,
+    html = TEMPLATE % {"W": W, "H": H, "THREE": THREE_JS, "EARTH": EARTH_TEX if any(k in (js_code + (wrap or "")) for k in ("earthTex", "G3.")) else "", "SCENES": SCENES_JS, "ACCENT": accent,
                        "DURATION": duration, "SEED": seed}
     html = html.replace("document.body.appendChild(c)", "(document.getElementById('stage')||document.body).appendChild(c)")
     if wrap:                     # a reel template wraps the animation (it draws into #stage)

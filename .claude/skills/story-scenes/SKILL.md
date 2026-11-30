@@ -24,6 +24,23 @@ Before writing scenes, score the script on `docs/reach-checklist.md`: relatabili
 usefulness, identity ("send this to your ___ friend"), a closing one-word-answer question (spoken in the
 last scene and last in the caption), a held-back hook, and one simple idea. 5/7 minimum; the last three are required.
 
+## 1c. Three.js globe-map design (owner's rule, 28 Nov 2026, both pages)
+Every reel opens on the 3D globe automatically (`explainer.globe_opening`): whole Earth with stars and an
+atmosphere glow, a dive to the story's place, the Kerala outline drawing itself on, a pin with a label chip.
+Set the place in script.json: `"opening": {"type": "globe", "lat": .., "lon": .., "label": "KOCHI", "sub": "ERNAKULAM · KERALA"}`
+(no opening = the relief map's place, else Kerala; `"type": "none"` turns it off). Mid-reel location beats can use
+`G3.place(g, t, DURATION, {lat, lon, pins: [{lat, lon, label, at}], arcs: [{from: [lat, lon], to: [lat, lon], at, dur}]})`.
+Design references: explain.the.planet (satellite map, white outline, place chips) and React Three Fiber / drei
+patterns (Stars, Sparkles, fresnel atmosphere), ported to plain three.js r128. Nothing self-animates: every value
+comes from t (the Remotion rule), so frames never flicker. No national borders are drawn (coastlines only), so a
+disputed boundary is never shown.
+
+## 1d. Cartoon characters (TOON + GSAP)
+`TOON.char(g, x, y, s, {...TOON.SATHYAN, talk, walk, wave, point, mood}, t)`; moods calm, happy, shock, think, sad,
+smug. Move them with `TOON.motion(start, [{at, dur, to, ease: 'back.out(1.7)'}])` (a paused GSAP timeline seeked to t).
+Add `TOON.bubble` speech bubbles and `TOON.mark` (! ? sweat heart zzz spark). Sathyan (blue checked shirt,
+spectacles) and his niece Minnu are page 2's own recurring characters.
+
 ## 2. The look
 - One warm palette per reel: `SK.sky(g, 'sunset' | 'dusk' | 'dawn' | 'day' | 'night' | 'temple')`.
 - Flat silhouettes in near-black (`SK.ink`) against glowing skies; Kerala motifs: palms, sloped-roof

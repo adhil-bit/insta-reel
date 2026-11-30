@@ -91,13 +91,9 @@ at least 5, with 5, 6 and 7 always present:
 7 Simplicity: one idea, plain words, any technical term explained once.
 
 DESIGN PLAN (you are the video designer as well as the writer)
-- opening: decide how the reel opens.
-  * "globe" = a 3D globe spins and zooms to the location with a pin, then the cover visual appears.
-    Use it ONLY when the story is about one specific place most viewers couldn't point to on a map
-    (a remote village, lake, crater, island, ruin) and seeing WHERE it is adds to the surprise.
-  * "hero" = open straight on the most striking visual of the subject. Use this for objects,
-    inventions, people, science ideas, events not tied to one obscure place, and well-known places.
-  When unsure, choose "hero". Most reels should be "hero"; never use the globe out of habit.
+- opening: every reel opens on the three.js globe (owner's rule): whole Earth, a dive to the story's place, a pin
+  with its name. Give the place as "opening": {"type": "globe", "lat", "lon", "label": "PLACE", "sub": "DISTRICT · STATE"}.
+  For a story with no one place (an everyday-life story), give the Kerala town or district where it is set.
 - Every scene gets a punchy English headline (the caption, max 5 words, ALL CAPS feel) and up to two
   small map-style labels (ALL CAPS, max 3 words) for the key names, numbers or parts on screen.
 - Visuals: full-screen, one clear hero subject per scene, motion that explains the point.
@@ -109,7 +105,7 @@ Reply with ONLY a JSON object, no other text:
   "accent_words": ["1-2 words from the headline to colour"],
   "hook_voiceover": "first spoken line, under 12 words",
   "cover_visual": "one striking hero visual that sums up the topic, and how it moves",
-  "opening": {{"type": "hero or globe", "lat": 0.0, "lon": 0.0, "label": "PLACE · REGION (globe only)", "why": "one line"}},
+  "opening": {{"type": "globe", "lat": 0.0, "lon": 0.0, "label": "PLACE", "sub": "DISTRICT · STATE"}},
   "scenes": [
     {{"voiceover": "1-2 spoken sentences",
       "caption": "on-screen text, max 7 words",
@@ -137,7 +133,11 @@ ANIMATION_RULES = """Write a JavaScript animation for one scene of a vertical (1
 
 Already defined for you (do NOT redefine): W, H, ACCENT (hex colour), DURATION (seconds),
 rand() (seeded random 0-1), lerp(a,b,t), clamp(x,a=0,b=1), ease.in/out/inOut/sine(t),
-rgba(hex, alpha), makeCanvas() (creates and returns a W x H canvas), THREE (three.js r128).
+rgba(hex, alpha), makeCanvas() (creates and returns a W x H canvas), THREE (three.js r128),
+gsap (GSAP 3: build timelines paused and seek them to t, never play them),
+G3 (three.js globe-map kit: G3.place(g, t, DURATION, {lat, lon, label, pins, arcs}) for a 3D location beat,
+G3.draw(g, t, shot) for a custom camera path) and TOON (cartoon characters: TOON.char, TOON.motion, TOON.bubble,
+TOON.mark; TOON.SATHYAN and TOON.MINNU are page 2's recurring characters).
 
 HARD RULES
 - Define window.renderFrame = function(t) { ... } that draws the COMPLETE frame at time t
