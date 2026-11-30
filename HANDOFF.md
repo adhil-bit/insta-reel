@@ -1,5 +1,7 @@
 # HANDOFF: AutoReel, two Instagram pages (read this first in a new chat)
 
+> **Newest summary (30 Nov 2026): `docs/HANDOFF-LATEST.md`.** It supersedes the schedule and posting times below.
+
 Last updated: **Tue 3 Nov 2026, ~8 PM IST**. Repo: **`adhil-bit/insta-reel`** (private).
 Older detail: `RUNBOOK.md`, `OPERATIONS.md`, `QUEUE.md`. Full chat transcripts: `/mnt/transcripts/` (see `journal.txt`).
 
