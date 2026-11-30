@@ -1,6 +1,6 @@
 # Posting queue
 
-_Updated Mon 30 Nov, 10:55 AM IST. Times are approximate: each reel posts within about an hour of its slot._
+_Updated Mon 30 Nov, 10:57 AM IST. Times are approximate: each reel posts within about an hour of its slot._
 
 | # | Expected slot (IST) | Reel | Voice |
 |---|---|---|---|
@@ -8,7 +8,6 @@ _Updated Mon 30 Nov, 10:55 AM IST. Times are approximate: each reel posts within
 ## Being rendered (joins the queue when done)
 
 - akkamma-cheriyan-v3
-- hanno-pope-elephant-v2
 - k2-1341-kochi
 - k2-1341-kochi-v2
 - k2-1341-kochi-v3
