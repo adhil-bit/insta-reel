@@ -90,6 +90,8 @@ def _css(accent: str) -> str:
 
 
 GLOBE = r'''
+<style>.ov.onglobe .claim, .ov.onglobe .head, .ov.onglobe .cover .kick, .ov.onglobe .brand {color:#fff !important; text-shadow:0 4px 26px rgba(0,0,0,.85), 0 0 3px rgba(0,0,0,.7) !important;}
+.ov.onglobe .claim .eng, .ov.onglobe .kicker {text-shadow:0 2px 14px rgba(0,0,0,.9) !important;}</style>
 <canvas id="globe" width="1080" height="1920" style="position:absolute;inset:0;width:100%;height:100%"></canvas>
 <script>
 (function(){
@@ -99,6 +101,7 @@ GLOBE = r'''
   window.overlayFrame = function (t) {
     const fade = 1 - Math.min(1, Math.max(0, (t - GD) / 0.55));
     c.style.opacity = fade;
+    c.parentNode.classList.toggle('onglobe', fade > 0.45);      /* light-paper designs: white text while the globe shows */
     if (fade > 0) G3.opening(g, t, GD * 1.05, O);
     if (prev) prev(t);
   };
