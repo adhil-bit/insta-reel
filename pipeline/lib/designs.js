@@ -104,7 +104,7 @@ const CASE = (() => {
   function stamp(g, s, x, y, rot, tt, size = 96, col = RED) {                // slams in over 0.18 s at local time tt>=0
     if (tt < 0) return; const k = clamp(tt / 0.18), sc = 1.6 - 0.6 * ease.out(k); g.save(); g.translate(x, y); g.rotate(rot); g.scale(sc, sc); g.globalAlpha = 0.85 * k;
     g.font = `800 ${size}px Baloo, Inter`; const w = g.measureText(s).width + 60; g.strokeStyle = col; g.lineWidth = 8; g.strokeRect(-w / 2, -size * 0.75, w, size * 1.3); g.fillStyle = col; g.textAlign = 'center'; g.fillText(s, 0, size * 0.32);
-    g.globalCompositeOperation = 'destination-out'; for (let i = 0; i < 40; i++) { const q = FX.NOISE[i * 7]; g.globalAlpha = 0.5; g.fillRect(-w / 2 + q[0] * w, -size * 0.75 + q[1] * size * 1.3, 10, 4); } g.restore(); }
+    g.globalCompositeOperation = 'destination-out'; for (let i = 0; i < 40; i++) { const q = FX.NOISE[i * 7]; g.globalAlpha = 0.5 * k; g.fillRect(-w / 2 + q[0] * w, -size * 0.75 + q[1] * size * 1.3, 10, 4); } g.restore(); }
   function redact(g, x, y, w, h, p) { g.save(); g.fillStyle = '#111'; g.fillRect(x, y, w * clamp(p), h); g.restore(); }
   function note(g, s, x, y, rot, w = 380) { g.save(); g.translate(x, y); g.rotate(rot); g.fillStyle = '#F6D743'; g.shadowColor = 'rgba(0,0,0,0.4)'; g.shadowBlur = 14; g.fillRect(0, 0, w, w * 0.8); g.shadowColor = 'transparent';
     g.fillStyle = '#2a2520'; g.textAlign = 'center'; const lines = s.split('\n'); lines.forEach((l, i) => { FX.fit(g, l, w - 40, '700 54px Hand, Chilanka'); g.fillText(l, w / 2, w * 0.8 / 2 - (lines.length - 1) * 34 + i * 68 + 16); }); g.restore(); }

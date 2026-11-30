@@ -1,0 +1,155 @@
+{
+  "priority": 0,
+  "post_on": "2099-01-01",
+  "template": "explainer",
+  "opening": {
+    "type": "globe",
+    "lat": 11.965,
+    "lon": 75.345,
+    "label": "VELLIKKEEL",
+    "sub": "KANNUR · KERALA"
+  },
+  "style": "naadu",
+  "account": "2",
+  "category": "PSYCHOLOGY",
+  "english_sub": "KANNUR NIGHT LEGENDS",
+  "topic": {
+    "title": "കണ്ണൂരിലെ രാത്രിക്കഥകൾ",
+    "category": "PSYCHOLOGY",
+    "angle": "Kannur urban legends (Vellikkeel white figure, Valapattanam bridge hitchhiker, the silver hand in the kolam), then why people see them: the vanishing-hitchhiker legend exists worldwide; in the dark the eye gets little detail and the brain fills the gaps, fear shapes them; water-spirit tales kept children away from deep water.",
+    "key_facts": [
+      "The vanishing hitchhiker is a documented urban-legend type found in many countries (Brunvand 1981).",
+      "In low light vision relies on rod cells: little detail and colour; the brain fills in from expectation.",
+      "Folklore water spirits that grab children (e.g. Jenny Greenteeth, Grindylow in England) are cautionary tales to keep children away from water."
+    ],
+    "sources": [
+      "Brunvand, The Vanishing Hitchhiker (1981)",
+      "Legends as told by local people"
+    ]
+  },
+  "headline": [
+    "കണ്ണൂരിലെ",
+    "രാത്രിക്കഥകൾ"
+  ],
+  "accent_words": [
+    "രാത്രിക്കഥകൾ"
+  ],
+  "thumbnail_ml": "രാത്രി ഒരു മണിക്ക് റോഡിൽ ആ വെളുത്ത രൂപം",
+  "thumbnail_accent": [
+    "വെളുത്ത രൂപം"
+  ],
+  "cover_visual": "Night road at Vellikkeel, bike headlight, a white figure ahead that fades.",
+  "series": "സത്യം #14",
+  "twist_scene": 3,
+  "hook_voiceover": "രാത്രി ഒരു മണി. വെള്ളിക്കീൽ. റോഡിൽ ഒരു വെളുത്ത രൂപം.",
+  "scenes": [
+    {
+      "voiceover": "അടുത്തെത്തിയപ്പോൾ അത് മാഞ്ഞു. ഇങ്ങനെ കണ്ടവർ വേറെയുമുണ്ടെന്ന് നാട്ടുകാർ പറയുന്നു.",
+      "caption": "വെള്ളിക്കീൽ",
+      "highlight": "വെള്ളിക്കീൽ",
+      "kicker": "",
+      "labels": [],
+      "visual": ""
+    },
+    {
+      "voiceover": "വളപട്ടണം പാലത്തിൽ ലിഫ്റ്റ് ചോദിക്കുന്ന ഒരാൾ. വണ്ടി നിർത്തിയാൽ ആളില്ല. കുളത്തിൽ, കുട്ടികളെ പിടിക്കുന്ന വെള്ളിക്കൈ.",
+      "caption": "നാട്ടിലെ കഥകൾ",
+      "highlight": "കഥകൾ",
+      "kicker": "",
+      "labels": [],
+      "visual": ""
+    },
+    {
+      "voiceover": "ഇത് ഒരു കണ്ണൂരുകാരന് അയച്ചുകൊടുക്കൂ. ഇനി സത്യം. മാഞ്ഞുപോകുന്ന യാത്രക്കാരന്റെ കഥ, ലോകം മുഴുവനുണ്ട്.",
+      "caption": "ലോകം മുഴുവൻ",
+      "highlight": "ലോകം",
+      "kicker": "",
+      "labels": [],
+      "visual": ""
+    },
+    {
+      "voiceover": "ഇരുട്ടിൽ കണ്ണിന് വിശദാംശം കിട്ടില്ല. ബാക്കി തലച്ചോറ് പൂരിപ്പിക്കും. പേടി അതിനെ ഒരു രൂപമാക്കും.",
+      "caption": "തലച്ചോറിന്റെ ഊഹം",
+      "highlight": "ഊഹം",
+      "kicker": "",
+      "labels": [],
+      "visual": ""
+    },
+    {
+      "voiceover": "വെള്ളിക്കൈ? ആഴമുള്ള കുളത്തിൽ നിന്ന് കുട്ടികളെ അകറ്റാൻ പഴമക്കാർ പറഞ്ഞ കഥ. നിങ്ങളും കണ്ടിട്ടുണ്ടോ, ആ വെളുത്ത രൂപം?",
+      "caption": "കഥയുടെ സത്യം",
+      "highlight": "സത്യം",
+      "kicker": "",
+      "labels": [],
+      "visual": ""
+    }
+  ],
+  "search_ml": [
+    "കണ്ണൂർ പ്രേതകഥ",
+    "വെള്ളിക്കീൽ",
+    "വളപട്ടണം പാലം"
+  ],
+  "hashtags": [
+    "KathayumSathyangalum",
+    "KannurStories",
+    "MalayalamReels",
+    "UrbanLegends",
+    "Kannur"
+  ],
+  "fact_check": [
+    "Legends are told as what local people say; never claim a ghost is real or name a private house or owner.",
+    "Vellikkeel coordinates approximate (map at district scale)."
+  ],
+  "sound_plan": {
+    "drone": "A",
+    "layers": [
+      {
+        "type": "heartbeat",
+        "clip": 0,
+        "at": 0.0,
+        "count": 4,
+        "gap": 0.65
+      },
+      {
+        "type": "gong",
+        "clip": 2,
+        "at": 0.5,
+        "f": 147
+      },
+      {
+        "type": "shimmer",
+        "clip": 3,
+        "from": 0.2
+      },
+      {
+        "type": "gong",
+        "clip": 5,
+        "at": 0.7,
+        "f": 196
+      }
+    ]
+  },
+  "design": "casefile",
+  "voice_provider": "auto",
+  "relief": {
+    "scene": 1,
+    "lat": 11.965,
+    "lon": 75.345,
+    "town": "വെള്ളിക്കീൽ",
+    "district": "KANNUR",
+    "kicker": "1:00 AM",
+    "from": "kannur",
+    "look": "night"
+  },
+  "reach": {
+    "relatable": "night bike rides and the ghost stories every Kannur kid heard",
+    "emotion": "surprise",
+    "useful": "why the eye plays tricks at night; old tales as child safety",
+    "identity": "the Kannur friend who rides at night",
+    "question": "നിങ്ങളുടെ നാട്ടിലും ഇങ്ങനെ ഒരു കഥയുണ്ടോ?",
+    "curiosity": "what the white figure really was",
+    "score": 7
+  },
+  "instagram_caption": "കണ്ണൂരിലെ രാത്രിക്കഥകൾ 👻 വെള്ളിക്കീൽ, വളപട്ടണം\n\nരാത്രി ഒരു മണിക്ക് വെള്ളിക്കീലിൽ ഒരു വെളുത്ത രൂപം. വളപട്ടണം പാലത്തിൽ ലിഫ്റ്റ് ചോദിച്ച് മാഞ്ഞുപോകുന്ന ഒരാൾ. കുളത്തിലെ വെള്ളിക്കൈ. നാട്ടുകാർ പറയുന്ന കഥകൾ.\n\nസത്യം: മാഞ്ഞുപോകുന്ന യാത്രക്കാരന്റെ കഥ (vanishing hitchhiker) ലോകത്തിന്റെ പല നാടുകളിലുമുണ്ട്. ഇരുട്ടിൽ കണ്ണിന് വിശദാംശം കിട്ടാത്തപ്പോൾ തലച്ചോറ് ബാക്കി ഊഹിച്ച് പൂരിപ്പിക്കും. വെള്ളിക്കൈ പോലുള്ള കഥകൾ കുട്ടികളെ ആഴമുള്ള വെള്ളത്തിൽ നിന്ന് അകറ്റിനിർത്താൻ പറഞ്ഞവയാണ്.\n\nനിങ്ങളുടെ നാട്ടിലും ഇങ്ങനെ ഒരു കഥയുണ്ടോ? അതെ / ഇല്ല 👇\nരാത്രി ബൈക്കിൽ കറങ്ങുന്ന ആ കണ്ണൂരുകാരൻ ഫ്രണ്ടിന് അയച്ചു കൊടുക്കൂ 📩\n\nസത്യം #14\n\nCredits: Jan Harold Brunvand, The Vanishing Hitchhiker (1981) · Legends as told by local people; not verified events · Animation: AI-generated\n\n#KathayumSathyangalum #KannurStories #MalayalamReels #UrbanLegends #Kannur",
+  "caption_final": "കണ്ണൂരിലെ രാത്രിക്കഥകൾ 👻 വെള്ളിക്കീൽ, വളപട്ടണം\n\nരാത്രി ഒരു മണിക്ക് വെള്ളിക്കീലിൽ ഒരു വെളുത്ത രൂപം. വളപട്ടണം പാലത്തിൽ ലിഫ്റ്റ് ചോദിച്ച് മാഞ്ഞുപോകുന്ന ഒരാൾ. കുളത്തിലെ വെള്ളിക്കൈ. നാട്ടുകാർ പറയുന്ന കഥകൾ.\n\nസത്യം: മാഞ്ഞുപോകുന്ന യാത്രക്കാരന്റെ കഥ (vanishing hitchhiker) ലോകത്തിന്റെ പല നാടുകളിലുമുണ്ട്. ഇരുട്ടിൽ കണ്ണിന് വിശദാംശം കിട്ടാത്തപ്പോൾ തലച്ചോറ് ബാക്കി ഊഹിച്ച് പൂരിപ്പിക്കും. വെള്ളിക്കൈ പോലുള്ള കഥകൾ കുട്ടികളെ ആഴമുള്ള വെള്ളത്തിൽ നിന്ന് അകറ്റിനിർത്താൻ പറഞ്ഞവയാണ്.\n\nനിങ്ങളുടെ നാട്ടിലും ഇങ്ങനെ ഒരു കഥയുണ്ടോ? അതെ / ഇല്ല 👇\nരാത്രി ബൈക്കിൽ കറങ്ങുന്ന ആ കണ്ണൂരുകാരൻ ഫ്രണ്ടിന് അയച്ചു കൊടുക്കൂ 📩\n\nസത്യം #14\n\nCredits: Jan Harold Brunvand, The Vanishing Hitchhiker (1981) · Legends as told by local people; not verified events · Animation: AI-generated\n\n#KathayumSathyangalum #KannurStories #MalayalamReels #UrbanLegends #Kannur"
+}
