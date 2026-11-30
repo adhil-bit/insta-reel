@@ -1,6 +1,6 @@
 # Posting queue
 
-_Updated Mon 30 Nov, 10:52 AM IST. Times are approximate: each reel posts within about an hour of its slot._
+_Updated Mon 30 Nov, 10:53 AM IST. Times are approximate: each reel posts within about an hour of its slot._
 
 | # | Expected slot (IST) | Reel | Voice |
 |---|---|---|---|
@@ -70,7 +70,6 @@ _Updated Mon 30 Nov, 10:52 AM IST. Times are approximate: each reel posts within
 - janmi-kudiyan
 - jatinga-birds
 - k2-iffk-scarcity-v2
-- k2-romancham-ideomotor-v2
 - kalari-fire
 - kalari-fire-v2
 - kalari-kungfu
