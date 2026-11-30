@@ -1,6 +1,6 @@
 # Posting queue
 
-_Updated Sun 29 Nov, 05:02 PM IST. Times are approximate: each reel posts within about an hour of its slot._
+_Updated Mon 30 Nov, 07:02 AM IST. Times are approximate: each reel posts within about an hour of its slot._
 
 | # | Expected slot (IST) | Reel | Voice |
 |---|---|---|---|
@@ -151,10 +151,10 @@ _Updated Sun 29 Nov, 05:02 PM IST. Times are approximate: each reel posts within
 | എല്ലാവരും എന്നെ നോക്കുന്നു! | 2026-11-29T01:32 |
 | പ്രേമം കണ്ടപ്പോൾ സ്കൂൾ ഓർമ്മ വന്നത് എന്തുകൊണ്ട്? | 2026-11-29T11:32 |
 | കോട്ടുവായ് പകരുന്നത് എന്തുകൊണ്ട്? | 2026-11-28T11:32 |
+| കമന്റിൽ സിംഹം, നേരിൽ മൗനം | 2026-11-30T01:32 |
 | ദശമൂലം ദാമു: ഇത്ര വർഷം കഴിഞ്ഞിട്ടും ചിരിക്കുന്നത് എന്തുകൊണ്ട്? | 2026-11-27T01:32 |
 | മഞ്ഞുമ്മൽ ബോയ്സ്: കൂട്ടുകാർ കയർ വിടാത്തത് എന്തുകൊണ്ട്? | 2026-11-28T01:32 |
 | എന്തിനാ ഈ മുറിയിലേക്ക് വന്നത്? | 2026-11-26T11:54 |
 | ഡിജിറ്റൽ അറസ്റ്റ്: പഠിച്ചവരും വീഴുന്നത് എന്തുകൊണ്ട്? | 2026-11-27T11:32 |
 | പരീക്ഷ: പത്തു തവണ വായിച്ചിട്ടും മറക്കുന്നത് എന്തുകൊണ്ട്? | 2026-11-26T01:32 |
 | Drishyam: how Georgekutty edited memories (misinformation effect) | 2026-11-25T14:28 |
-| Ayyankali's villuvandi journey, 1893 | 2026-11-25T02:35 |
