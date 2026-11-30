@@ -63,7 +63,6 @@ _Updated Mon 30 Nov, 10:55 AM IST. Times are approximate: each reel posts within
 - k2-velu-thampi-kundara-v2
 - k2-velu-thampi-kundara-v3
 - test-sat-map
-- velu-thampi-kundara-v2
 
 ## Recently posted
 
