@@ -1,9 +1,9 @@
-Publishing dyatlov-pass...
+Publishing hanno-pope-elephant-v3...
   uguu: link serves video/mp4
-  temporary video link ready (h.uguu.se)
+  temporary video link ready (d.uguu.se)
   uguu: link serves image/jpeg
   thumbnail link ready
-  container: 18143022178694745, waiting for Instagram to process...
-  live: https://www.instagram.com/reel/DgWPMajoyrZ/
+  container: 18143073133694745, waiting for Instagram to process...
+  live: https://www.instagram.com/reel/DgXFufUvsIZ/
 Posted.
 YouTube not configured (YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN): skipping.
