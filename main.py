@@ -333,6 +333,7 @@ def render_pending() -> None:
 
 def _try_gemini(script, scenes, work) -> bool:
     """Record all lines with the Gemini voice used by the past reels; False when the daily quota is out."""
+    from pipeline import media
     try:
         v = pick_voice(script, [])
         media.gemini_narration([s["voiceover"] for s in scenes], [work / f"voice_{i}.mp3" for i in range(len(scenes))], v["id"])
