@@ -1,6 +1,6 @@
 # Posting queue
 
-_Updated Mon 30 Nov, 05:02 PM IST. Times are approximate: each reel posts within about an hour of its slot._
+_Updated Tue 01 Dec, 07:02 AM IST. Times are approximate: each reel posts within about an hour of its slot._
 
 | # | Expected slot (IST) | Reel | Voice |
 |---|---|---|---|
@@ -155,6 +155,7 @@ _Updated Mon 30 Nov, 05:02 PM IST. Times are approximate: each reel posts within
 | Reel | Posted (UTC) |
 |---|---|
 | IFFK ക്യൂ: സീറ്റ് കുറയുമ്പോൾ സിനിമ ഇഷ്ടം കൂടും? | 2026-11-30T11:32 |
+| രോമാഞ്ചം: ഓജോ ബോർഡ് എങ്ങനെ 'നീങ്ങുന്നു'? | 2026-12-01T01:32 |
 | എല്ലാവരും എന്നെ നോക്കുന്നു! | 2026-11-29T01:32 |
 | പ്രേമം കണ്ടപ്പോൾ സ്കൂൾ ഓർമ്മ വന്നത് എന്തുകൊണ്ട്? | 2026-11-29T11:32 |
 | കോട്ടുവായ് പകരുന്നത് എന്തുകൊണ്ട്? | 2026-11-28T11:32 |
@@ -163,4 +164,3 @@ _Updated Mon 30 Nov, 05:02 PM IST. Times are approximate: each reel posts within
 | മഞ്ഞുമ്മൽ ബോയ്സ്: കൂട്ടുകാർ കയർ വിടാത്തത് എന്തുകൊണ്ട്? | 2026-11-28T01:32 |
 | എന്തിനാ ഈ മുറിയിലേക്ക് വന്നത്? | 2026-11-26T11:54 |
 | ഡിജിറ്റൽ അറസ്റ്റ്: പഠിച്ചവരും വീഴുന്നത് എന്തുകൊണ്ട്? | 2026-11-27T11:32 |
-| പരീക്ഷ: പത്തു തവണ വായിച്ചിട്ടും മറക്കുന്നത് എന്തുകൊണ്ട്? | 2026-11-26T01:32 |
