@@ -1557,9 +1557,11 @@
     "title": "Bhangarh Fort: no entry after sunset",
     "category": "LEGEND",
     "folder": "bhangarh-fort-v3",
-    "status": "pending",
+    "status": "posted",
     "voice": "Despina",
     "post_on": "2099-01-01",
-    "created": "2026-11-30T05:35"
+    "created": "2026-11-30T05:35",
+    "media_id": "17919637287505676",
+    "posted": "2026-12-02T01:35"
   }
 ]
