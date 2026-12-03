@@ -12,6 +12,9 @@ on:
         description: "Release name of a rendered reel"
         required: true
 
+permissions:
+  contents: write
+
 jobs:
   test:
     runs-on: ubuntu-latest
@@ -24,6 +27,7 @@ jobs:
       IG_GRAPH_HOST: ${{ vars.IG_GRAPH_HOST || 'graph.instagram.com' }}
       IG_DRY_RUN: "1"
       GH_TOKEN: ${{ github.token }}
+      REEL: ${{ github.event.inputs.reel }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

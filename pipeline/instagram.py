@@ -21,6 +21,16 @@ def _check(resp: requests.Response) -> dict:
     return data
 
 
+UPLOADED = []   # names of temporary release assets to delete after posting
+
+
+def cleanup() -> None:
+    repo = os.getenv("GITHUB_REPOSITORY", "adhil-bit/insta-reel")
+    for name in UPLOADED:
+        subprocess.run(["gh", "release", "delete-asset", "ig-uploads", name, "-R", repo, "-y"], capture_output=True)
+    UPLOADED.clear()
+
+
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"}
 
 
@@ -71,7 +81,31 @@ def _temporary_url(video: Path, kind: str = "video/mp4") -> str:
         r.raise_for_status()
         return r.text.strip()
 
-    for name, fn in (("uguu", uguu), ("litterbox", litterbox), ("tmpfiles", tmpfiles)):
+    def github():        # our own public repo: a release asset, removed after posting
+        repo = os.getenv("GITHUB_REPOSITORY", "adhil-bit/insta-reel")
+        if not os.getenv("GH_TOKEN"):
+            raise RuntimeError("no GH_TOKEN")
+        tag = "ig-uploads"
+        if subprocess.run(["gh", "release", "view", tag, "-R", repo], capture_output=True).returncode != 0:
+            subprocess.run(["gh", "release", "create", tag, "-R", repo, "--title", "Temporary files for Instagram",
+                            "--notes", "Short-lived copies of videos and covers handed to Instagram; deleted after posting."],
+                           check=True, capture_output=True)
+        name = f"{os.getenv('REEL') or video.parent.name}-{int(time.time())}{video.suffix}"
+        tmp = video.with_name(name); tmp.write_bytes(video.read_bytes())
+        subprocess.run(["gh", "release", "upload", tag, str(tmp), "-R", repo, "--clobber"], check=True, capture_output=True)
+        UPLOADED.append(name)
+        link = f"https://github.com/{repo}/releases/download/{tag}/{name}"
+        r = requests.get(link, headers=UA, allow_redirects=False, timeout=60)      # hand Instagram the direct file link
+        return r.headers.get("Location") or link
+
+    def catbox():        # permanent anonymous host (catbox.moe)
+        with open(video, "rb") as f:
+            r = requests.post("https://catbox.moe/user/api.php", data={"reqtype": "fileupload"},
+                              files={"fileToUpload": (video.name, f, kind)}, headers=UA, timeout=300)
+        r.raise_for_status()
+        return r.text.strip()
+
+    for name, fn in (("github", github), ("uguu", uguu), ("catbox", catbox), ("litterbox", litterbox), ("tmpfiles", tmpfiles)):
         url = attempt(name, fn)
         if url:
             return url
@@ -100,8 +134,7 @@ def publish_reel(video: Path, caption: str, cover: Path | None = None, location_
         except Exception as e:
             print(f"  thumbnail upload failed ({e}); using the first frame")
 
-    # 1) Create the Reels container. First choice: upload the file straight to Instagram (resumable upload),
-    #    so no outside file host is needed. Fallback: a public link from a temporary host.
+    # 1) Create the Reels container from a public link (the Instagram-login API only accepts video_url)
     data = {
         "media_type": "REELS",
         "caption": caption,
@@ -126,22 +159,9 @@ def publish_reel(video: Path, caption: str, cover: Path | None = None, location_
             data.pop("location_id", None); d.pop("location_id", None)
             return _check(requests.post(f"{GRAPH}/{config.IG_USER_ID}/media", data=d, timeout=120))
 
-    container = None
-    try:
-        container = create({"upload_type": "resumable"})
-        up = container.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{config.GRAPH_API_VERSION}/{container['id']}"
-        size = video.stat().st_size
-        with open(video, "rb") as f:
-            r = requests.post(up, data=f, timeout=600, headers={
-                "Authorization": f"OAuth {config.IG_ACCESS_TOKEN}", "offset": "0", "file_size": str(size)})
-        if r.status_code >= 400 or not r.json().get("success", True):
-            raise RuntimeError(f"direct upload refused: {r.status_code} {r.text[:200]}")
-        print(f"  uploaded straight to Instagram ({size // 1024 // 1024} MB)")
-    except Exception as e:
-        print(f"  direct upload not possible ({str(e)[:200]}); using a temporary link instead")
-        url = _temporary_url(video)
-        print(f"  temporary video link ready ({url.split('/')[2]})")
-        container = create({"video_url": url})
+    url = _temporary_url(video)
+    print(f"  video link ready ({url.split('/')[2]})")
+    container = create({"video_url": url})
     container_id = container["id"]
     print(f"  container: {container_id}, waiting for Instagram to process...")
 
@@ -161,6 +181,7 @@ def publish_reel(video: Path, caption: str, cover: Path | None = None, location_
 
     if os.getenv("IG_DRY_RUN"):          # test mode: upload and process, but never publish
         print("  DRY RUN: processed by Instagram, not published")
+        cleanup()
         return "DRYRUN"
 
     # 3) Publish
@@ -168,6 +189,7 @@ def publish_reel(video: Path, caption: str, cover: Path | None = None, location_
         "creation_id": container_id, "access_token": config.IG_ACCESS_TOKEN,
     }, timeout=120))
     media_id = published["id"]
+    cleanup()
     try:
         link = _check(requests.get(f"{GRAPH}/{media_id}", params={
             "fields": "permalink", "access_token": config.IG_ACCESS_TOKEN,
