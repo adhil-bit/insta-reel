@@ -273,6 +273,9 @@ def render_job(job_dir: Path) -> Path:
     if script.get("route"):                  # satellite route journey (design "route")
         from pipeline import route
         route.apply(job_dir, script, codes)
+    if script.get("planet"):                 # explain.the.planet-style 3D terrain (design "planet")
+        from pipeline import planet
+        planet.apply(job_dir, script, codes)
     if (job_dir / "narration.mp3").exists():            # voice recorded elsewhere (e.g. ElevenLabs web app)
         script["narration_file"] = str((job_dir / "narration.mp3").resolve())
     print(f"Rendering job {job_dir.name}: {topic['title']}")

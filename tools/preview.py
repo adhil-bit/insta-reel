@@ -25,7 +25,7 @@ with sync_playwright() as p:
     b = p.chromium.launch(args=['--enable-unsafe-swiftshader']); pg = b.new_page(viewport={"width": 1080, "height": 1920})
     for i, f in enumerate(files):
         code = cine.wrap(codes[i], script, i, i * D, len(files)) or ""
-        doc = animate.TEMPLATE % {"W": 1080, "H": 1920, "THREE": animate.THREE_JS, "EARTH": animate.EARTH_TEX if "earthTex" in code else "",
+        doc = animate.TEMPLATE % {"W": 1080, "H": 1920, "THREE": animate.THREE_JS, "EARTH": animate.EARTH_TEX if ("earthTex" in code or "G3." in code) else "",
                                   "SCENES": animate.SCENES_JS, "ACCENT": "#c2412d", "DURATION": D, "SEED": 1}
         hp = tmp / "pv.html"; hp.write_text(doc.replace("/*CODE*/", code), encoding="utf-8")
         errs = []; pg.on("pageerror", lambda e: errs.append(str(e))); pg.goto(hp.as_uri()); pg.wait_for_timeout(700)

@@ -19,7 +19,8 @@ THREE_JS = (config.ROOT / "vendor" / "three.min.js").resolve().as_uri()
 # three.js globe-map kit (G3), its coastline data, GSAP (timeline/easing for cartoon motion) and the cartoon rig (CT)
 EXTRA_JS = "".join(f'<script src="{u}"></script>' for u in [
     (config.ROOT / "vendor" / "gsap.min.js").resolve().as_uri(), (config.ROOT / "vendor" / "geo_lines.js").resolve().as_uri(),
-    (Path(__file__).resolve().parent / "lib" / "globe3d.js").as_uri(), (Path(__file__).resolve().parent / "lib" / "cartoon.js").as_uri()])
+    (Path(__file__).resolve().parent / "lib" / "globe3d.js").as_uri(), (Path(__file__).resolve().parent / "lib" / "cartoon.js").as_uri(),
+    (Path(__file__).resolve().parent / "lib" / "planet.js").as_uri()])
 
 
 class AnimationError(Exception):

@@ -212,7 +212,7 @@ def globe_opening(script: dict) -> dict | None:
     a pin with its name. The place comes from opening lat/lon, else the relief map's place, else Kerala.
     "opening": {"type": "none"} turns it off for one reel."""
     o = script.get("opening") or {}
-    if o.get("type") == "none":
+    if o.get("type") == "none" or script.get("design") == "planet":
         return None
     r = script.get("relief") or {}
     lat, lon = o.get("lat", r.get("lat")), o.get("lon", r.get("lon"))
@@ -358,12 +358,13 @@ def _design_css(script: dict) -> str:
         "woodcut":   ("#15110d", "#B7281D", "none", "#15110d", "#EFE5CF", "border-radius:0;", "Baloo", "rgba(0,0,0,0)"),
         "route":     ("#ffffff", "#7FC1FF", "0 4px 20px rgba(0,0,0,.75)", "rgba(10,20,30,.72)", "#ffffff", "border-radius:28px;", "Baloo", None),
         "mind":      ("#F4F7FF", "#FFB23E", "0 4px 24px rgba(3,6,16,.8)", "rgba(7,12,30,.90)", "#F4F7FF", "border-radius:18px; border:2px solid rgba(46,123,255,.55);", "Baloo", None),
+        "planet":    ("#ffffff", "#FF8A2A", "0 4px 26px rgba(0,0,0,.75)", "rgba(0,0,0,0)", "#ffffff", "padding:0 !important; box-shadow:none !important; text-shadow:0 3px 14px rgba(0,0,0,.95), 0 0 2px rgba(0,0,0,.9) !important; font-weight:800 !important;", "Baloo", None),
         "palmleaf":  ("#F6E2B8", "#E0A84F", "0 3px 16px rgba(0,0,0,.8)", "rgba(217,183,124,.95)", "#2a1a0e", "border-radius:40px; border:3px solid #8a5a2b;", "Chilanka", None),
     }.get(d)
     if not C:
         return ""
     ink, acc, shadow, subbg, subink, subx, font, shade = C
-    SUBHI = {"palmleaf": "#8f1d12", "mind": "#7FB2FF"}          # highlight word inside the subtitle box (the leaf-coloured box hides the gold accent)
+    SUBHI = {"palmleaf": "#8f1d12", "mind": "#7FB2FF", "planet": "#FFC93C"}          # highlight word inside the subtitle box (the leaf-coloured box hides the gold accent)
     css = f"""
 .claim, .head, .cover .kick {{ color:{ink} !important; text-shadow:{shadow} !important; font-family:{font}, Baloo, Noto !important; }}
 .claim b, .head b, .cover .kick b {{ color:{acc} !important; }}
@@ -373,4 +374,6 @@ def _design_css(script: dict) -> str:
 """
     if shade is not None:
         css += f".shade {{ background:{shade} !important; }}\n"
+    if d == "planet":          # explain.the.planet: titles live inside the scene; overlay keeps only the subtitle + hook
+        css += ".ov:not(.kcover) .head {{ display:none !important; }} .claim {{ text-transform:uppercase; letter-spacing:0 !important; }}\n".replace("{{", "{").replace("}}", "}")
     return css

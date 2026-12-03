@@ -1,0 +1,125 @@
+{
+  "priority": 0,
+  "post_on": "2099-01-01",
+  "template": "explainer",
+  "style": "naadu",
+  "account": "1",
+  "category": "HISTORY",
+  "english_sub": "KERALA × SRI LANKA",
+  "opening": {
+    "type": "none"
+  },
+  "design": "planet",
+  "topic": {
+    "title": "Kerala and Sri Lanka: one sea, one taste",
+    "category": "HISTORY",
+    "angle": "Shared foods (appam/aappa, idiyappam/indiappa, puttu/pittu) open the story; the sea was a route; 13th-18th c. migrations from the Kerala coast; shared Sanskrit words; Kerala has more people than Sri Lanka.",
+    "key_facts": [
+      "Sri Lankan hoppers (aappa), string hoppers (indiappa) and pittu match Kerala's appam, idiyappam and puttu.",
+      "Historians record migrations from the Kerala/Malabar coast to Sri Lanka's coasts between the 13th and 18th centuries.",
+      "Sinhala and Malayalam share many Sanskrit loanwords, e.g. library: pustakālaya / pusthakalayam.",
+      "Kerala's population (over 3.5 crore) is larger than Sri Lanka's (about 2.2 crore)."
+    ],
+    "sources": [
+      "Historians on Kerala–Sri Lanka coastal migrations",
+      "Census of India projections; Sri Lanka Department of Census and Statistics (approx.)"
+    ]
+  },
+  "headline": [
+    "APPAM ⇄ AAPPA",
+    "KERALA × LANKA"
+  ],
+  "accent_words": [
+    "AAPPA",
+    "LANKA"
+  ],
+  "thumbnail_ml": "അപ്പം ശ്രീലങ്കയിൽ 'ആപ്പ'",
+  "thumbnail_accent": [
+    "ആപ്പ"
+  ],
+  "cover_visual": "3D map of Kerala and Sri Lanka, appam card in the middle.",
+  "series": "",
+  "twist_scene": 4,
+  "hook_voiceover": "അപ്പം, ശ്രീലങ്കയിൽ ആപ്പ. പുട്ട്, അവിടെ പിട്ടു. എന്തുകൊണ്ടെന്ന് നിങ്ങൾക്കറിയാമോ?",
+  "scenes": [
+    {
+      "voiceover": "കാരണം, നൂറ്റാണ്ടുകളായി ഈ കടൽ ഒരു അതിർത്തിയല്ല. ഒരു വഴിയായിരുന്നു.",
+      "caption": "A SEA ROUTE",
+      "highlight": "ROUTE",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "പതിമൂന്ന് മുതൽ പതിനെട്ട് വരെയുള്ള നൂറ്റാണ്ടുകളിൽ, കേരളതീരത്ത് നിന്ന് പലരും ശ്രീലങ്കയുടെ തീരങ്ങളിലേക്ക് കുടിയേറി എന്നാണ് ചരിത്രകാരന്മാർ പറയുന്നത്.",
+      "caption": "MIGRATION",
+      "highlight": "MIGRATION",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "ഇത് ഒരു ശ്രീലങ്കൻ സുഹൃത്തിന് അയച്ചുകൊടുക്കൂ. ഭാഷയിലും സാമ്യം. നമ്മുടെ പുസ്തകാലയം, അവർക്ക് പുസ്തകാലയ.",
+      "caption": "SAME WORDS",
+      "highlight": "WORDS",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "ഒരു ട്വിസ്റ്റ്. ജനസംഖ്യയിൽ കേരളം ശ്രീലങ്കയേക്കാൾ വലുതാണ്. മൂന്നരക്കോടിയിലേറെ, ഏകദേശം രണ്ടേകാൽ കോടി.",
+      "caption": "THE TWIST",
+      "highlight": "TWIST",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "അടുത്ത തവണ അപ്പം കഴിക്കുമ്പോൾ ഓർക്കുക, കടലിനപ്പുറവും അതേ രുചി. നിങ്ങൾ ശ്രീലങ്കയിൽ പോയിട്ടുണ്ടോ?",
+      "caption": "SAME TASTE",
+      "highlight": "TASTE",
+      "kicker": "",
+      "labels": []
+    }
+  ],
+  "search_ml": [
+    "കേരളം ശ്രീലങ്ക",
+    "അപ്പം ഹോപ്പേഴ്സ്",
+    "Kerala Sri Lanka connection"
+  ],
+  "hashtags": [
+    "KeralaSriLanka",
+    "KeralaHistory",
+    "SriLanka",
+    "MalayalamReels",
+    "Appam"
+  ],
+  "fact_check": [
+    "No caste or family-origin claims (sensitive, unsourced).",
+    "The '14 km' distance in the source thread is wrong; no distance stated.",
+    "Population figures marked approximate."
+  ],
+  "sound_plan": {
+    "drone": "D",
+    "layers": [
+      {
+        "type": "shimmer",
+        "clip": 0,
+        "from": 0.1
+      },
+      {
+        "type": "gong",
+        "clip": 4,
+        "at": 0.3,
+        "f": 196
+      }
+    ]
+  },
+  "reach": {
+    "relatable": "appam and puttu at home",
+    "emotion": "surprise",
+    "useful": "the Sri Lankan names of our food",
+    "identity": "anyone with a Sri Lankan friend",
+    "question": "നിങ്ങൾ ശ്രീലങ്കയിൽ പോയിട്ടുണ്ടോ?",
+    "curiosity": "why the same food has a Lankan name",
+    "score": 7
+  },
+  "instagram_caption": "Appam = Aappa. Puttu = Pittu. Kerala & Sri Lanka 🇮🇳🇱🇰\n\nഅപ്പം ശ്രീലങ്കയിൽ 'ആപ്പ' (hoppers), ഇടിയപ്പം 'ഇന്ദിയാപ്പ' (string hoppers), പുട്ട് 'പിട്ടു'. 13–18 നൂറ്റാണ്ടുകളിൽ കേരളതീരത്ത് നിന്ന് ശ്രീലങ്കൻ തീരങ്ങളിലേക്ക് കുടിയേറ്റങ്ങൾ ഉണ്ടായെന്ന് ചരിത്രകാരന്മാർ പറയുന്നു. സംസ്കൃതത്തിൽ നിന്നുള്ള ഒരുപാട് വാക്കുകൾ ഇരു ഭാഷകളിലും ഉണ്ട്. ജനസംഖ്യയിൽ കേരളം (3.5 കോടി+) ശ്രീലങ്കയേക്കാൾ (≈2.2 കോടി) വലുതാണ്.\n\nനിങ്ങൾ ശ്രീലങ്കയിൽ പോയിട്ടുണ്ടോ? അതെ / ഇല്ല 👇\nആ ശ്രീലങ്കൻ സുഹൃത്തിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: historians on Kerala–Sri Lanka coastal migrations (13th–18th c.) · population: Census of India projections, Sri Lanka Dept. of Census & Statistics (approx.) · Map imagery: NASA Blue Marble · Food illustrations: animated\n\n#KeralaSriLanka #KeralaHistory #SriLanka #MalayalamReels #Appam",
+  "caption_final": "Appam = Aappa. Puttu = Pittu. Kerala & Sri Lanka 🇮🇳🇱🇰\n\nഅപ്പം ശ്രീലങ്കയിൽ 'ആപ്പ' (hoppers), ഇടിയപ്പം 'ഇന്ദിയാപ്പ' (string hoppers), പുട്ട് 'പിട്ടു'. 13–18 നൂറ്റാണ്ടുകളിൽ കേരളതീരത്ത് നിന്ന് ശ്രീലങ്കൻ തീരങ്ങളിലേക്ക് കുടിയേറ്റങ്ങൾ ഉണ്ടായെന്ന് ചരിത്രകാരന്മാർ പറയുന്നു. സംസ്കൃതത്തിൽ നിന്നുള്ള ഒരുപാട് വാക്കുകൾ ഇരു ഭാഷകളിലും ഉണ്ട്. ജനസംഖ്യയിൽ കേരളം (3.5 കോടി+) ശ്രീലങ്കയേക്കാൾ (≈2.2 കോടി) വലുതാണ്.\n\nനിങ്ങൾ ശ്രീലങ്കയിൽ പോയിട്ടുണ്ടോ? അതെ / ഇല്ല 👇\nആ ശ്രീലങ്കൻ സുഹൃത്തിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: historians on Kerala–Sri Lanka coastal migrations (13th–18th c.) · population: Census of India projections, Sri Lanka Dept. of Census & Statistics (approx.) · Map imagery: NASA Blue Marble · Food illustrations: animated\n\n#KeralaSriLanka #KeralaHistory #SriLanka #MalayalamReels #Appam"
+}

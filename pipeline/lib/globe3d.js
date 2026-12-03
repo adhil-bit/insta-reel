@@ -144,7 +144,7 @@ const G3 = (() => {
     kerala.visible = false; if (false) { const k = cl((t - kd.at) / kd.dur); kerala.geometry.setDrawRange(0, Math.floor(cnt * io(k)));
       kerala.material.color.set(k >= 1 ? accent : '#ffffff'); kerala.material.opacity = 0.65 + 0.35 * Math.sin(t * 3) * (k >= 1 ? 1 : 0); }
     // pins
-    const pinScale = cl(c.alt * 0.011, 0.0018, 0.02);
+    const pinScale = cl(c.alt * (s.pinK || 0.006), 0.0015, 0.02);
     for (const k in pinCache) pinCache[k].grp.visible = false;
     for (const p of (s.pins || [])) { const o = pinObj(p, accent), k = cl((t - (p.at || 0)) / 0.45); o.grp.visible = k > 0;
       const pop = k < 1 ? 1 + Math.sin(k * Math.PI) * 0.6 : 1, hgt = pinScale * 5;
