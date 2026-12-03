@@ -1,6 +1,6 @@
 # Posting queue
 
-_Updated Thu 03 Dec, 04:22 PM IST. Times are approximate: each reel posts within about an hour of its slot._
+_Updated Thu 03 Dec, 04:59 PM IST. Times are approximate: each reel posts within about an hour of its slot._
 
 | # | Expected slot (IST) | Reel | Voice |
 |---|---|---|---|
@@ -36,6 +36,7 @@ _Updated Thu 03 Dec, 04:22 PM IST. Times are approximate: each reel posts within
 - k2-iffk-scarcity
 - k2-iffk-scarcity-v2
 - k2-iffk-scarcity-v3
+- k2-kalluvathukkal-facebook
 - k2-kannur-night-legends
 - k2-kunjali-marakkar
 - k2-kunjali-marakkar-v2
@@ -63,6 +64,7 @@ _Updated Thu 03 Dec, 04:22 PM IST. Times are approximate: each reel posts within
 - k2-velu-thampi-kundara
 - k2-velu-thampi-kundara-v2
 - k2-velu-thampi-kundara-v3
+- kambakakkanam-case-2018
 - test-sat-map
 
 ## Recently posted
