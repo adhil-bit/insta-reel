@@ -1,0 +1,158 @@
+{
+  "priority": 0,
+  "post_on": "2099-01-01",
+  "template": "explainer",
+  "style": "naadu",
+  "account": "2",
+  "category": "PSYCHOLOGY",
+  "english_sub": "PEAK-END RULE",
+  "opening": {
+    "type": "none"
+  },
+  "design": "planet",
+  "voice_provider": "auto",
+  "planet": {
+    "km": 26,
+    "paths": [
+      {
+        "stops": [
+          {
+            "en": "MUNNAR",
+            "ml": "മൂന്നാർ",
+            "lat": 10.0889,
+            "lon": 77.0595
+          },
+          {
+            "en": "MATTUPETTY",
+            "ml": "മാട്ടുപ്പെട്ടി",
+            "lat": 10.1063,
+            "lon": 77.1236
+          },
+          {
+            "en": "TOP STATION",
+            "ml": "ടോപ്പ് സ്റ്റേഷൻ",
+            "lat": 10.1257,
+            "lon": 77.2431
+          }
+        ],
+        "profile": "driving",
+        "color": "#FF5A36",
+        "label": "TRIP"
+      }
+    ],
+    "pins": [
+      {
+        "en": "ERAVIKULAM",
+        "ml": "ഇരവികുളം",
+        "lat": 10.1347,
+        "lon": 77.043
+      }
+    ]
+  },
+  "topic": {
+    "title": "മൂന്നാർ ട്രിപ്പിന്റെ ഓർമ്മ",
+    "category": "PSYCHOLOGY",
+    "angle": "A Munnar trip remembered only by its peak (Top Station sunrise) and its end (last tea on the way home): the peak-end rule.",
+    "key_facts": [
+      "Peak-end rule: people judge an experience largely by its most intense moment and its end (Kahneman et al. 1993, cold-water study; Redelmeier & Kahneman 1996)."
+    ],
+    "sources": [
+      "Kahneman, Fredrickson, Schreiber & Redelmeier (1993), Psychological Science",
+      "Redelmeier & Kahneman (1996), Pain"
+    ]
+  },
+  "headline": [
+    "മൂന്നാർ ട്രിപ്പ്",
+    "രണ്ടേ രണ്ട് ഓർമ്മ"
+  ],
+  "accent_words": [
+    "രണ്ട്"
+  ],
+  "thumbnail_ml": "മൂന്നാർ ട്രിപ്പിൽ ഓർമ്മയിൽ രണ്ടേ നിമിഷം",
+  "thumbnail_accent": [
+    "രണ്ടേ"
+  ],
+  "cover_visual": "3D Munnar hills with clouds, route to Top Station.",
+  "series": "സത്യം #15",
+  "twist_scene": 3,
+  "hook_voiceover": "മൂന്നാർ ട്രിപ്പ്. മൂന്ന് ദിവസം. പക്ഷേ ഓർമ്മയിൽ രണ്ടേ രണ്ട് നിമിഷം. ഏതൊക്കെ?",
+  "scenes": [
+    {
+      "voiceover": "ഒന്ന്: ടോപ്പ് സ്റ്റേഷനിൽ മേഘങ്ങൾക്ക് മുകളിൽ ആ സൂര്യോദയം.",
+      "caption": "ഏറ്റവും നല്ല നിമിഷം",
+      "highlight": "നിമിഷം",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "രണ്ട്: മടക്കയാത്രയിലെ അവസാന ചായ. ഇടയിലെ മണിക്കൂറുകൾ? മാഞ്ഞുപോയി.",
+      "caption": "അവസാനത്തെ ചായ",
+      "highlight": "ചായ",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "ഇത് ട്രിപ്പ് ഗ്യാങ്ങിന് അയച്ചുകൊടുക്കൂ. ഇതിന് ഒരു പേരുണ്ട്: പീക്ക്-എൻഡ് റൂൾ.",
+      "caption": "പീക്ക്-എൻഡ് റൂൾ",
+      "highlight": "റൂൾ",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "ഒരു അനുഭവം ഓർക്കുമ്പോൾ, തലച്ചോറ് ഏറ്റവും ഉയർന്ന നിമിഷവും അവസാന നിമിഷവും മാത്രം എടുക്കും.",
+      "caption": "തലച്ചോറിന്റെ ചുരുക്കം",
+      "highlight": "ചുരുക്കം",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "അതുകൊണ്ട് അടുത്ത ട്രിപ്പ് ഒരു നല്ല നിമിഷത്തിൽ അവസാനിപ്പിക്കൂ. നിങ്ങളുടെ ബെസ്റ്റ് ട്രിപ്പ് ഏത്?",
+      "caption": "നല്ല അവസാനം",
+      "highlight": "അവസാനം",
+      "kicker": "",
+      "labels": []
+    }
+  ],
+  "search_ml": [
+    "മൂന്നാർ",
+    "പീക്ക് എൻഡ് റൂൾ",
+    "ടോപ്പ് സ്റ്റേഷൻ"
+  ],
+  "hashtags": [
+    "KathayumSathyangalum",
+    "Munnar",
+    "Psychology",
+    "MalayalamReels",
+    "KeralaTravel"
+  ],
+  "fact_check": [
+    "Peak-end rule well replicated; tip phrased as a suggestion."
+  ],
+  "sound_plan": {
+    "drone": "C",
+    "layers": [
+      {
+        "type": "shimmer",
+        "clip": 0,
+        "from": 0.1
+      },
+      {
+        "type": "gong",
+        "clip": 3,
+        "at": 0.4,
+        "f": 196
+      }
+    ]
+  },
+  "reach": {
+    "relatable": "the Munnar trip every Malayali has done",
+    "emotion": "nostalgia",
+    "useful": "end trips on a high",
+    "identity": "the trip gang",
+    "question": "നിങ്ങളുടെ ബെസ്റ്റ് ട്രിപ്പ് ഏത്?",
+    "curiosity": "which two moments",
+    "score": 7
+  },
+  "instagram_caption": "മൂന്നാർ ട്രിപ്പിൽ നിങ്ങൾ ഓർക്കുന്നത് എന്ത്? ⛰️\n\nമൂന്ന് ദിവസത്തെ ട്രിപ്പ്. പക്ഷേ ഓർമ്മയിൽ ടോപ്പ് സ്റ്റേഷനിലെ സൂര്യോദയവും മടക്കയാത്രയിലെ ആ ചായയും മാത്രം. ഇതാണ് പീക്ക്-എൻഡ് റൂൾ: ഒരു അനുഭവം ഓർക്കുമ്പോൾ തലച്ചോറ് ഏറ്റവും ഉയർന്ന നിമിഷവും അവസാന നിമിഷവും മാത്രം എടുക്കുന്നു (Kahneman et al., 1993). ടിപ്പ്: ട്രിപ്പ് ഒരു നല്ല നിമിഷത്തിൽ അവസാനിപ്പിക്കൂ.\n\nനിങ്ങളുടെ ബെസ്റ്റ് ട്രിപ്പ് ഏത്? ഒറ്റ പേര് 👇\nഒപ്പം മൂന്നാർ പോയ ആ ട്രിപ്പ് ഗ്യാങ്ങിന് അയച്ചു കൊടുക്കൂ 📩\n\nസത്യം #15\n\nCredits: Kahneman, Fredrickson, Schreiber & Redelmeier (1993) · Map: Copernicus Sentinel-2, Copernicus DEM, © OpenStreetMap contributors · Animation: AI-generated\n\n#KathayumSathyangalum #Munnar #Psychology #MalayalamReels #KeralaTravel",
+  "caption_final": "മൂന്നാർ ട്രിപ്പിൽ നിങ്ങൾ ഓർക്കുന്നത് എന്ത്? ⛰️\n\nമൂന്ന് ദിവസത്തെ ട്രിപ്പ്. പക്ഷേ ഓർമ്മയിൽ ടോപ്പ് സ്റ്റേഷനിലെ സൂര്യോദയവും മടക്കയാത്രയിലെ ആ ചായയും മാത്രം. ഇതാണ് പീക്ക്-എൻഡ് റൂൾ: ഒരു അനുഭവം ഓർക്കുമ്പോൾ തലച്ചോറ് ഏറ്റവും ഉയർന്ന നിമിഷവും അവസാന നിമിഷവും മാത്രം എടുക്കുന്നു (Kahneman et al., 1993). ടിപ്പ്: ട്രിപ്പ് ഒരു നല്ല നിമിഷത്തിൽ അവസാനിപ്പിക്കൂ.\n\nനിങ്ങളുടെ ബെസ്റ്റ് ട്രിപ്പ് ഏത്? ഒറ്റ പേര് 👇\nഒപ്പം മൂന്നാർ പോയ ആ ട്രിപ്പ് ഗ്യാങ്ങിന് അയച്ചു കൊടുക്കൂ 📩\n\nസത്യം #15\n\nCredits: Kahneman, Fredrickson, Schreiber & Redelmeier (1993) · Map: Copernicus Sentinel-2, Copernicus DEM, © OpenStreetMap contributors · Animation: AI-generated\n\n#KathayumSathyangalum #Munnar #Psychology #MalayalamReels #KeralaTravel"
+}
