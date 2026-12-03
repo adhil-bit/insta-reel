@@ -1,8 +1,8 @@
 """Step 6: publish a Reel through the official Instagram API.
 
-The Instagram-login API needs the video at a public URL, so the file is put on a
-short-lived anonymous host (deleted automatically after an hour) just long enough
-for Instagram to fetch it."""
+The video is uploaded straight to Instagram (resumable upload, rupload.facebook.com). If that is
+refused, it falls back to a public link on a short-lived anonymous file host (deleted after an hour)."""
+import os
 import subprocess
 import time
 from pathlib import Path
@@ -92,8 +92,6 @@ def publish_reel(video: Path, caption: str, cover: Path | None = None, location_
         raise RuntimeError("Set IG_USER_ID and IG_ACCESS_TOKEN in .env first.")
 
     video = _instagram_safe(video)
-    url = _temporary_url(video)
-    print(f"  temporary video link ready ({url.split('/')[2]})")
     cover_url = None
     if cover:
         try:
@@ -102,10 +100,10 @@ def publish_reel(video: Path, caption: str, cover: Path | None = None, location_
         except Exception as e:
             print(f"  thumbnail upload failed ({e}); using the first frame")
 
-    # 1) Create the Reels container from the public link
+    # 1) Create the Reels container. First choice: upload the file straight to Instagram (resumable upload),
+    #    so no outside file host is needed. Fallback: a public link from a temporary host.
     data = {
         "media_type": "REELS",
-        "video_url": url,
         "caption": caption,
         "share_to_feed": "true",
         **({"cover_url": cover_url} if cover_url else {"thumb_offset": "0"}),
@@ -113,16 +111,37 @@ def publish_reel(video: Path, caption: str, cover: Path | None = None, location_
     }
     if location_id:
         data["location_id"] = str(location_id)
+
+    def create(extra: dict) -> dict:
+        d = {**data, **extra}
+        try:
+            c = _check(requests.post(f"{GRAPH}/{config.IG_USER_ID}/media", data=d, timeout=120))
+            if location_id:
+                print(f"  location tag added ({location_id})")
+            return c
+        except Exception as e:
+            if "location_id" not in d:
+                raise
+            print(f"  location tag not accepted ({str(e)[:160]}); posting without it")
+            data.pop("location_id", None); d.pop("location_id", None)
+            return _check(requests.post(f"{GRAPH}/{config.IG_USER_ID}/media", data=d, timeout=120))
+
+    container = None
     try:
-        container = _check(requests.post(f"{GRAPH}/{config.IG_USER_ID}/media", data=data, timeout=120))
-        if location_id:
-            print(f"  location tag added ({location_id})")
+        container = create({"upload_type": "resumable"})
+        up = container.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{config.GRAPH_API_VERSION}/{container['id']}"
+        size = video.stat().st_size
+        with open(video, "rb") as f:
+            r = requests.post(up, data=f, timeout=600, headers={
+                "Authorization": f"OAuth {config.IG_ACCESS_TOKEN}", "offset": "0", "file_size": str(size)})
+        if r.status_code >= 400 or not r.json().get("success", True):
+            raise RuntimeError(f"direct upload refused: {r.status_code} {r.text[:200]}")
+        print(f"  uploaded straight to Instagram ({size // 1024 // 1024} MB)")
     except Exception as e:
-        if not location_id:
-            raise
-        print(f"  location tag not accepted ({str(e)[:160]}); posting without it")
-        data.pop("location_id", None)
-        container = _check(requests.post(f"{GRAPH}/{config.IG_USER_ID}/media", data=data, timeout=120))
+        print(f"  direct upload not possible ({str(e)[:200]}); using a temporary link instead")
+        url = _temporary_url(video)
+        print(f"  temporary video link ready ({url.split('/')[2]})")
+        container = create({"video_url": url})
     container_id = container["id"]
     print(f"  container: {container_id}, waiting for Instagram to process...")
 
@@ -139,6 +158,10 @@ def publish_reel(video: Path, caption: str, cover: Path | None = None, location_
         time.sleep(10)
     else:
         raise TimeoutError("Instagram took too long to process the video.")
+
+    if os.getenv("IG_DRY_RUN"):          # test mode: upload and process, but never publish
+        print("  DRY RUN: processed by Instagram, not published")
+        return "DRYRUN"
 
     # 3) Publish
     published = _check(requests.post(f"{GRAPH}/{config.IG_USER_ID}/media_publish", data={

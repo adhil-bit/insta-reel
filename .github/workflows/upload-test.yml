@@ -1,0 +1,34 @@
+name: Upload test (no publish)
+
+# Uploads a rendered reel to Instagram and waits for processing, but never publishes it.
+on:
+  workflow_dispatch:
+    inputs:
+      account:
+        type: choice
+        options: ["1", "2"]
+        default: "1"
+      reel:
+        description: "Release name of a rendered reel"
+        required: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env:
+      IG_ACCOUNT: ${{ github.event.inputs.account }}
+      IG_USER_ID_2: ${{ secrets.IG_USER_ID_2 }}
+      IG_ACCESS_TOKEN_2: ${{ secrets.IG_ACCESS_TOKEN_2 }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      IG_GRAPH_HOST: ${{ vars.IG_GRAPH_HOST || 'graph.instagram.com' }}
+      IG_DRY_RUN: "1"
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests python-dotenv && sudo apt-get -qq install -y ffmpeg >/dev/null
+      - run: gh release download "${{ github.event.inputs.reel }}" -p reel.mp4 -D test
+      - run: python -c "from pathlib import Path; from pipeline import instagram; print(instagram.publish_reel(Path('test/reel.mp4'), 'upload test'))"
