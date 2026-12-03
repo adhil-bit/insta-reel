@@ -1,14 +1,9 @@
-Publishing akkamma-cheriyan-v3...
-Traceback (most recent call last):
-  File "/home/runner/work/insta-reel/insta-reel/main.py", line 758, in <module>
-    post(folder) if args.command == "post" else skip(folder)
-    ^^^^^^^^^^^^
-  File "/home/runner/work/insta-reel/insta-reel/main.py", line 467, in post
-    media_id = instagram.publish_reel(reel, text, location_id=location_id,
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/insta-reel/insta-reel/pipeline/instagram.py", line 95, in publish_reel
-    url = _temporary_url(video)
-          ^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/insta-reel/insta-reel/pipeline/instagram.py", line 78, in _temporary_url
-    raise RuntimeError("Could not upload the video to a temporary host: " + " | ".join(errors))
-RuntimeError: Could not upload the video to a temporary host: uguu: HTTPSConnectionPool(host='uguu.se', port=443): Max retries exceeded with url: /upload (Caused by NameResolutionError("HTTPSConnection(host='uguu.se',  | litterbox: 500 Server Error: Internal Server Error for url: https://litterbox.catbox.moe/resources/internals/api.php | tmpfiles: link serves text/html; charset=utf-8, not video
+Publishing kerala-srilanka-connection...
+  github: link serves application/octet-stream
+  thumbnail link ready
+  github: link serves application/octet-stream
+  video link ready (release-assets.githubusercontent.com)
+  container: 18143604049694745, waiting for Instagram to process...
+  live: https://www.instagram.com/reel/Dge7pMHhh-S/
+Posted.
+YouTube not configured (YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN): skipping.

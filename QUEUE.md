@@ -1,6 +1,6 @@
 # Posting queue
 
-_Updated Thu 03 Dec, 04:05 PM IST. Times are approximate: each reel posts within about an hour of its slot._
+_Updated Thu 03 Dec, 04:08 PM IST. Times are approximate: each reel posts within about an hour of its slot._
 
 | # | Expected slot (IST) | Reel | Voice |
 |---|---|---|---|
@@ -43,6 +43,7 @@ _Updated Thu 03 Dec, 04:05 PM IST. Times are approximate: each reel posts within
 - k2-kunjali-naadu-v2
 - k2-kunjali-naadu-v3
 - k2-manjummel-bystander
+- k2-munnar-peak-end
 - k2-pazhassi-1805
 - k2-pazhassi-1805-v2
 - k2-premam-reminiscence
@@ -67,6 +68,7 @@ _Updated Thu 03 Dec, 04:05 PM IST. Times are approximate: each reel posts within
 
 | Reel | Posted (UTC) |
 |---|---|
+| Kerala and Sri Lanka: one sea, one taste | 2026-12-03T10:38 |
 | Bhangarh Fort: no entry after sunset | 2026-12-02T01:35 |
 | Hanno, the Pope's elephant (1514) | 2026-11-30T09:32 |
 | Velu Thampi and the Kundara Proclamation, 1809 | 2026-12-01T01:36 |
@@ -76,4 +78,3 @@ _Updated Thu 03 Dec, 04:05 PM IST. Times are approximate: each reel posts within
 | Zheng He's treasure fleet at Kozhikode | 2026-11-26T09:32 |
 | Dyatlov Pass, 1959: the tent cut open from the inside | 2026-11-30T01:35 |
 | The Antikythera mechanism: a 2,000-year-old computer from a shipwreck | 2026-11-29T01:35 |
-| Kathivanoor Veeran: Mandappan of Mangad, Kannur | 2026-11-25T01:35 |
