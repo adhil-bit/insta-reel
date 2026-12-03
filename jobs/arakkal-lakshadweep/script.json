@@ -1,0 +1,114 @@
+{
+  "priority": 0,
+  "post_on": "2099-01-01",
+  "template": "explainer",
+  "style": "naadu",
+  "account": "1",
+  "category": "HISTORY",
+  "english_sub": "ARAKKAL · LAKSHADWEEP",
+  "opening": {
+    "type": "none"
+  },
+  "design": "planet",
+  "topic": {
+    "title": "Arakkal and Lakshadweep",
+    "category": "HISTORY",
+    "angle": "Kannur's Arakkal royal family once ruled several Lakshadweep islands.",
+    "key_facts": [
+      "Arakkal: Kerala's only Muslim royal dynasty, Kannur.",
+      "Several Laccadive islands (Kavaratti, Agatti, Androth, Kalpeni, Minicoy) were under Arakkal.",
+      "British control in the early 20th century; Union Territory from 1 Nov 1956.",
+      "Kochi–Kavaratti ≈ 400 km."
+    ],
+    "sources": [
+      "Arakkal Museum, Kannur",
+      "Lakshadweep Administration"
+    ]
+  },
+  "headline": [
+    "KANNUR'S KINGS",
+    "OF THE ISLANDS"
+  ],
+  "accent_words": [
+    "ISLANDS"
+  ],
+  "thumbnail_ml": "കണ്ണൂരിന്റെ രാജാക്കന്മാർ ദ്വീപുകൾ ഭരിച്ചു",
+  "thumbnail_accent": "ദ്വീപുകൾ",
+  "cover_visual": "",
+  "series": "",
+  "twist_scene": 3,
+  "hook_voiceover": "കണ്ണൂരിലെ ഒരു രാജകുടുംബം, കടലിനപ്പുറം ദ്വീപുകൾ ഭരിച്ചു. നിങ്ങൾക്കറിയാമോ?",
+  "scenes": [
+    {
+      "voiceover": "അറയ്ക്കൽ രാജവംശം. കേരളത്തിലെ ഒരേയൊരു മുസ്ലിം രാജകുടുംബം.",
+      "caption": "ARAKKAL",
+      "highlight": "ARAKKAL",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "ലക്ഷദ്വീപിലെ പല ദ്വീപുകളും ഒരുകാലത്ത് അറയ്ക്കൽ ഭരണത്തിലായിരുന്നു.",
+      "caption": "LAKSHADWEEP",
+      "highlight": "LAKSHADWEEP",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "ഇത് ഒരു കണ്ണൂരുകാരന് അയച്ചുകൊടുക്കൂ. ഇരുപതാം നൂറ്റാണ്ടിന്റെ തുടക്കത്തിൽ ദ്വീപുകൾ ബ്രിട്ടീഷുകാരുടെ കൈയിലായി.",
+      "caption": "BRITISH",
+      "highlight": "BRITISH",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "1956-ൽ ലക്ഷദ്വീപ് കേന്ദ്രഭരണ പ്രദേശമായി. കൊച്ചിയിൽ നിന്ന് ഏകദേശം നാനൂറ് കിലോമീറ്റർ.",
+      "caption": "1956",
+      "highlight": "1956",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "ഇന്നും കണ്ണൂരിലെ അറയ്ക്കൽ കെട്ട് ആ കഥ പറയുന്നു. നിങ്ങൾ അറയ്ക്കൽ മ്യൂസിയം കണ്ടിട്ടുണ്ടോ?",
+      "caption": "ARAKKAL",
+      "highlight": "ARAKKAL",
+      "kicker": "",
+      "labels": []
+    }
+  ],
+  "search_ml": [],
+  "hashtags": [
+    "Arakkal",
+    "Kannur",
+    "Lakshadweep",
+    "KeralaHistory",
+    "NorthMalabar"
+  ],
+  "fact_check": [],
+  "sound_plan": {
+    "drone": "D",
+    "layers": [
+      {
+        "type": "shimmer",
+        "clip": 0,
+        "from": 0.1
+      },
+      {
+        "type": "gong",
+        "clip": 3,
+        "at": 0.4,
+        "f": 196
+      }
+    ]
+  },
+  "reach": {
+    "relatable": "Arakkal Kettu in Kannur",
+    "emotion": "surprise",
+    "useful": "a museum to visit",
+    "identity": "Kannur people",
+    "question": "നിങ്ങൾ അറയ്ക്കൽ മ്യൂസിയം കണ്ടിട്ടുണ്ടോ?",
+    "curiosity": "which kingdom ruled the islands",
+    "score": 7
+  },
+  "instagram_caption": "Kannur's royal family once ruled Lakshadweep islands 🏝️\n\nകണ്ണൂരിലെ അറയ്ക്കൽ രാജവംശം, കേരളത്തിലെ ഒരേയൊരു മുസ്ലിം രാജകുടുംബം. ലക്ഷദ്വീപിലെ പല ദ്വീപുകളും (കവരത്തി, അഗത്തി, ആന്ത്രോത്ത്, കൽപേനി, മിനിക്കോയ്) ഒരുകാലത്ത് അറയ്ക്കൽ ഭരണത്തിൽ. ഇരുപതാം നൂറ്റാണ്ടിന്റെ തുടക്കത്തിൽ ബ്രിട്ടീഷ് നിയന്ത്രണത്തിൽ. 1956-ൽ ലക്ഷദ്വീപ് കേന്ദ്രഭരണ പ്രദേശമായി.\n\nനിങ്ങൾ അറയ്ക്കൽ മ്യൂസിയം കണ്ടിട്ടുണ്ടോ? അതെ / ഇല്ല 👇\nആ കണ്ണൂരുകാരൻ ഫ്രണ്ടിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: Arakkal Museum, Kannur (Kerala Tourism) · Lakshadweep Administration (history) · Map: NASA Blue Marble · Illustrations: animated\n\n#Arakkal #Kannur #Lakshadweep #KeralaHistory #NorthMalabar",
+  "caption_final": "Kannur's royal family once ruled Lakshadweep islands 🏝️\n\nകണ്ണൂരിലെ അറയ്ക്കൽ രാജവംശം, കേരളത്തിലെ ഒരേയൊരു മുസ്ലിം രാജകുടുംബം. ലക്ഷദ്വീപിലെ പല ദ്വീപുകളും (കവരത്തി, അഗത്തി, ആന്ത്രോത്ത്, കൽപേനി, മിനിക്കോയ്) ഒരുകാലത്ത് അറയ്ക്കൽ ഭരണത്തിൽ. ഇരുപതാം നൂറ്റാണ്ടിന്റെ തുടക്കത്തിൽ ബ്രിട്ടീഷ് നിയന്ത്രണത്തിൽ. 1956-ൽ ലക്ഷദ്വീപ് കേന്ദ്രഭരണ പ്രദേശമായി.\n\nനിങ്ങൾ അറയ്ക്കൽ മ്യൂസിയം കണ്ടിട്ടുണ്ടോ? അതെ / ഇല്ല 👇\nആ കണ്ണൂരുകാരൻ ഫ്രണ്ടിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: Arakkal Museum, Kannur (Kerala Tourism) · Lakshadweep Administration (history) · Map: NASA Blue Marble · Illustrations: animated\n\n#Arakkal #Kannur #Lakshadweep #KeralaHistory #NorthMalabar"
+}
