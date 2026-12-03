@@ -131,7 +131,7 @@ function moodChart(g, t, at, x, y, w, h) { const k = Math.min(1, Math.max(0, (t 
   g.restore(); }
 
 window.renderFrame = function (t) { const D = DURATION;
-PLANET.frame(g, t, {cam: [{t: 0, at: 'THALASSERY', dist: 11, pitch: 50, yaw: 160}, {t: D, at: 'VADAKARA', dist: 11, pitch: 48, yaw: 170}], paths: [{i: 0, at: 0.2, dur: D * 0.8}], marker: {i: 0}, pins: [{en: 'THALASSERY', at: 0.2}, {en: 'MAHE', at: D * 0.4}, {en: 'VADAKARA', at: D * 0.75}], clouds: 0.5});
+PLANET.frame(g, t, {cam: [{t: 0, at: 'THALASSERY', dist: 9, pitch: 55, yaw: -35}, {t: D, at: 'VADAKARA', dist: 9, pitch: 52, yaw: -20}], paths: [{i: 0, at: 0.2, dur: D * 0.8}], marker: {i: 0}, pins: [{en: 'THALASSERY', at: 0.2}, {en: 'MAHE', at: D * 0.4}, {en: 'VADAKARA', at: D * 0.75}], clouds: 0.5});
 PLANET.title(g, t, 'PUDUCHERRY INSIDE KERALA', {at: 0.2, accent: ['PUDUCHERRY'], y: 520, size: 74});
 PLANET.stats(g, t, [{label: 'AREA', value: '≈9 KM²'}, {label: 'MALAYALAM NAME', value: 'മയ്യഴി'}], {at: D * 0.45, y: 860});
 PLANET.source(g, 'GOVT. OF PUDUCHERRY · OPENSTREETMAP');
