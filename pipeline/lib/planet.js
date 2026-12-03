@@ -53,7 +53,7 @@ const PLANET = (() => {
       gr.addColorStop(0, 'rgba(255,255,255,0.32)'); gr.addColorStop(1, 'rgba(255,255,255,0)'); cx.fillStyle = gr; cx.fillRect(0, 0, 256, 256); }
     const ctex = new THREE.CanvasTexture(cc), clouds = [], r3 = srand(9);
     for (let i = 0; i < 46; i++) { const sp = new THREE.Sprite(new THREE.SpriteMaterial({map: ctex, transparent: true, depthWrite: false, opacity: 0.55, fog: false}));
-      const s = gw * (0.10 + r3() * 0.16); sp.scale.set(s, s * 0.55, 1);
+      const s = gw * (0.06 + r3() * 0.09); sp.scale.set(s, s * 0.5, 1);
       sp.userData = {x: (r3() - 0.5) * gw * 1.3, z: (r3() - 0.5) * gh * 1.3, y: PL.zmax_km * EX + 0.35 + r3() * 1.4, v: 0.08 + r3() * 0.12}; sc.add(sp); clouds.push(sp); }
     S = {r, gl, sc, cam, Hm, hw, hh, G, mat, clouds, paths: [], gw, gh};
     for (const p of (PL.paths || [])) S.paths.push(buildPath(p));
@@ -70,9 +70,9 @@ const PLANET = (() => {
     const pts = p.line.map(([a, b]) => v3(a, b, 0.03)), cum = [0];
     for (let i = 1; i < pts.length; i++) cum.push(cum[i - 1] + pts[i].distanceTo(pts[i - 1]));
     const curve = new THREE.CatmullRomCurve3(pts, false, 'centripetal'), seg = Math.min(1600, pts.length * 3);
-    const col = new THREE.Color(p.color || '#FF5A36');
-    const core = new THREE.Mesh(new THREE.TubeGeometry(curve, seg, 0.028, 6, false), new THREE.MeshBasicMaterial({color: col, fog: false}));
-    const glow = new THREE.Mesh(new THREE.TubeGeometry(curve, seg, 0.085, 6, false), new THREE.MeshBasicMaterial({color: col, transparent: true, opacity: 0.32, depthWrite: false, blending: THREE.AdditiveBlending, fog: false}));
+    const col = new THREE.Color(p.color || '#FF5A36').convertSRGBToLinear();
+    const core = new THREE.Mesh(new THREE.TubeGeometry(curve, seg, 0.02, 6, false), new THREE.MeshBasicMaterial({color: col, fog: false}));
+    const glow = new THREE.Mesh(new THREE.TubeGeometry(curve, seg, 0.05, 6, false), new THREE.MeshBasicMaterial({color: col, transparent: true, opacity: 0.35, depthWrite: false, fog: false}));
     S.sc.add(glow); S.sc.add(core);
     const dot = new THREE.Mesh(new THREE.SphereGeometry(0.07, 16, 12), new THREE.MeshBasicMaterial({color: 0xffffff, fog: false})); S.sc.add(dot);
     return {p, curve, core, glow, dot, seg, n: core.geometry.index.count};
@@ -110,14 +110,14 @@ const PLANET = (() => {
       const k = cl((t - (d.at || 0)) / (d.dur || 1.6)), f = (d.from || 0) + ((d.to ?? 1) - (d.from || 0)) * io(k);
       const cnt = Math.floor(P.n * f / 36) * 36; P.core.visible = P.glow.visible = cnt > 0;
       P.core.geometry.setDrawRange(0, cnt); P.glow.geometry.setDrawRange(0, cnt);
-      P.glow.material.opacity = 0.26 + 0.1 * Math.sin(t * 3 + i);
+      P.glow.material.opacity = 0.28 + 0.08 * Math.sin(t * 3 + i);
       const m = shot.marker && shot.marker.i === i ? shot.marker : null;
       if (m) { const mk = cl((t - (m.at ?? d.at ?? 0)) / (m.dur || d.dur || 1.6)); P.dot.visible = true; P.dot.position.copy(P.curve.getPointAt(cl((d.from || 0) + ((d.to ?? 1) - (d.from || 0)) * io(mk)))); P.dot.position.y += 0.05; P.dot.scale.setScalar(c.dist / 9); }
       else P.dot.visible = false;
     });
     // clouds drift across the valleys
     const dens = shot.clouds ?? 1;
-    S.clouds.forEach((s, i) => { const u = s.userData; s.visible = i < 46 * dens; s.position.set(((u.x + t * u.v + S.gw) % (S.gw * 1.3)) - S.gw * 0.65, u.y, u.z); s.material.opacity = 0.42 * (1 - 0.6 * (shot.night || 0)); });
+    S.clouds.forEach((s, i) => { const u = s.userData; s.visible = i < 46 * dens; s.position.set(((u.x + t * u.v + S.gw) % (S.gw * 1.3)) - S.gw * 0.65, u.y, u.z); s.material.opacity = 0.22 * (1 - 0.6 * (shot.night || 0)); });
     const nt = shot.night || 0;
     S.mat.color.setRGB(1 - 0.55 * nt, 1 - 0.5 * nt, 1 - 0.25 * nt);
     S.r.render(S.sc, cam);
