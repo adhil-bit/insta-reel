@@ -7,9 +7,12 @@ jobs:
   fetch:
     runs-on: ubuntu-latest
     steps:
-      - run: |
-          pip install -q trafilatura
+      - env: {URLS: "${{ inputs.urls }}"}
+        run: |
+          pip install -q trafilatura 2>/dev/null || true
           mkdir out; i=0
-          for u in ${{ inputs.urls }}; do i=$((i+1)); trafilatura -u "$u" > out/page_$i.txt 2>&1 || echo "FAILED $u" > out/page_$i.txt; echo "$u" >> out/index.txt; done
+          for u in $URLS; do i=$((i+1)); echo "$u" >> out/index.txt
+            case "$u" in *rss*) curl -sL -A "Mozilla/5.0" "$u" > out/page_$i.txt ;; *) trafilatura -u "$u" > out/page_$i.txt 2>&1 || echo "FAILED" > out/page_$i.txt ;; esac
+          done
       - uses: actions/upload-artifact@v4
         with: {name: pages, path: out}
