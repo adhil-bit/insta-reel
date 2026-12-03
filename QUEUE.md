@@ -1,6 +1,6 @@
 # Posting queue
 
-_Updated Thu 03 Dec, 04:08 PM IST. Times are approximate: each reel posts within about an hour of its slot._
+_Updated Thu 03 Dec, 04:19 PM IST. Times are approximate: each reel posts within about an hour of its slot._
 
 | # | Expected slot (IST) | Reel | Voice |
 |---|---|---|---|
@@ -46,6 +46,7 @@ _Updated Thu 03 Dec, 04:08 PM IST. Times are approximate: each reel posts within
 - k2-munnar-peak-end
 - k2-pazhassi-1805
 - k2-pazhassi-1805-v2
+- k2-pravasi-leave
 - k2-premam-reminiscence
 - k2-romancham-ideomotor
 - k2-romancham-ideomotor-v2
@@ -62,6 +63,7 @@ _Updated Thu 03 Dec, 04:08 PM IST. Times are approximate: each reel posts within
 - k2-velu-thampi-kundara
 - k2-velu-thampi-kundara-v2
 - k2-velu-thampi-kundara-v3
+- mahe-mayyazhi-french
 - test-sat-map
 
 ## Recently posted
