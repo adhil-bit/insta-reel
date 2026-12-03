@@ -72,7 +72,6 @@ _Updated Thu 03 Dec, 04:20 PM IST. Times are approximate: each reel posts within
 - itty-cora-5-europe
 - janmi-kudiyan
 - jatinga-birds
-- k2-pravasi-leave
 - kalari-fire
 - kalari-fire-v2
 - kalari-kungfu
