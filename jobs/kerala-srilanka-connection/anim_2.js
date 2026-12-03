@@ -119,5 +119,5 @@ G3.draw(g, t, {accent: '#FF8A2A', yShift: 120, keys: [{t: 0, lat: 6.0, lon: 79.6
   arcs: [{from: [11.25, 75.78], to: [7.21, 79.84], at: 0.1, dur: 1.4}, {from: [9.97, 76.24], to: [6.93, 79.86], at: 0.4, dur: 1.4}, {from: [8.89, 76.6], to: [6.03, 80.22], at: 0.7, dur: 1.4}]});
 PLANET.big(g, t, '13TH – 18TH CENTURY', {at: 0.2, accent: ['18TH'], y: 520, size: 96});
 PLANET.title(g, t, 'MIGRATION FROM THE KERALA COAST', {at: 0.9, accent: ['KERALA'], y: 620, size: 54});
-PLANET.source(g, 'HISTORIANS ON SRI LANKA’S COASTAL COMMUNITIES', {y: 1330});
+PLANET.source(g, 'HISTORIANS ON SRI LANKA’S COASTAL COMMUNITIES', {y: 1210});
 };

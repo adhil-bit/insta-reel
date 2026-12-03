@@ -118,5 +118,5 @@ G3.draw(g, t, {accent: '#FF8A2A', yShift: 120, keys: [{t: 0, lat: 6.2, lon: 77.4
   kerala: {at: 0, dur: 0.01}, pins: [{lat: 9.97, lon: 76.24, label: 'KOCHI', at: 0.2}, {lat: 8.89, lon: 76.6, label: 'KOLLAM', at: 0.5}, {lat: 6.93, lon: 79.86, label: 'COLOMBO', at: 1.0}],
   arcs: [{from: [9.97, 76.24], to: [6.93, 79.86], at: 0.4, dur: 1.6}, {from: [8.89, 76.6], to: [6.03, 80.22], at: 1.0, dur: 1.6}]});
 PLANET.title(g, t, 'A SEA ROUTE, NOT A BORDER', {at: 0.2, accent: ['ROUTE,'], y: 560, size: 84});
-PLANET.source(g, 'HISTORICAL SEA TRADE ROUTES · ILLUSTRATIVE', {y: 1330});
+PLANET.source(g, 'HISTORICAL SEA TRADE ROUTES · ILLUSTRATIVE', {y: 1210});
 };

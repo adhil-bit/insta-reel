@@ -117,5 +117,5 @@ window.renderFrame = function (t) { const D = DURATION;
 G3.draw(g, t, {accent: '#FF8A2A', yShift: 120, keys: [{t: 0, lat: 6.6, lon: 78.2, alt: 1.25, tilt: 38, head: -18}, {t: D, lat: 6.9, lon: 78.3, alt: 1.05, tilt: 44, head: -8}],
   kerala: {at: 0, dur: 0.01}, pins: [{lat: 10.0, lon: 76.3, label: 'KERALA', at: 0.3}, {lat: 7.6, lon: 80.7, label: 'SRI LANKA', at: 0.6}]});
 PLANET.photo(g, t, (q, w, h) => appam(q, w, h, t), 'APPAM  =  AAPPA', {at: 0.5, y: 820, w: 560, h: 380, rot: -0.03});
-PLANET.source(g, 'NASA BLUE MARBLE · ILLUSTRATION', {y: 1330});
+PLANET.source(g, 'NASA BLUE MARBLE · ILLUSTRATION', {y: 1210});
 };

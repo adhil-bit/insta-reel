@@ -118,5 +118,5 @@ G3.draw(g, t, {accent: '#FF8A2A', yShift: 120, keys: [{t: 0, lat: 7.0, lon: 78.4
   pins: [{lat: 10.0, lon: 76.3, label: 'KERALA', at: 0.3}, {lat: 7.6, lon: 80.7, label: 'SRI LANKA', at: 0.6}]});
 PLANET.title(g, t, 'SAME WORDS', {at: 0.2, accent: ['WORDS'], y: 560});
 PLANET.stats(g, t, [{label: 'MALAYALAM', value: 'പുസ്തകാലയം'}, {label: 'SINHALA', value: 'pustakālaya'}], {at: D * 0.35, y: 880, caption: '“LIBRARY” · ONE SANSKRIT ROOT'});
-PLANET.source(g, 'SANSKRIT LOANWORDS IN SINHALA & MALAYALAM', {y: 1330});
+PLANET.source(g, 'SANSKRIT LOANWORDS IN SINHALA & MALAYALAM', {y: 1210});
 };

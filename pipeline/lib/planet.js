@@ -171,7 +171,7 @@ const PLANET = (() => {
     g.restore();
   }
   function source(g, text, o = {}) {
-    const y = o.y || 1330; g.save(); g.font = '700 22px Inter, monospace'; const tw = g.measureText(text).width, tag = 'SOURCE', gw = g.measureText(tag).width + 26, w = gw + tw + 30, x = W / 2 - w / 2;
+    const y = o.y || 1210; g.save(); g.font = '700 22px Inter, monospace'; const tw = g.measureText(text).width, tag = 'SOURCE', gw = g.measureText(tag).width + 26, w = gw + tw + 30, x = W / 2 - w / 2;
     g.fillStyle = INK; g.beginPath(); g.roundRect(x, y, w, 38, 6); g.fill(); g.fillStyle = ORANGE; g.beginPath(); g.roundRect(x, y, gw, 38, 6); g.fill();
     g.fillStyle = '#10151c'; g.textBaseline = 'middle'; g.fillText(tag, x + 13, y + 20); g.fillStyle = '#fff'; g.fillText(text, x + gw + 15, y + 20); g.restore();
   }

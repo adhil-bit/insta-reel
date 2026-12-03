@@ -118,5 +118,5 @@ G3.draw(g, t, {accent: '#FF8A2A', yShift: 120, keys: [{t: 0, lat: 6.5, lon: 78.6
   pins: [{lat: 10.0, lon: 76.3, label: 'KERALA', at: 0.3}, {lat: 7.6, lon: 80.7, label: 'SRI LANKA', at: 0.6}]});
 PLANET.title(g, t, 'THE TWIST', {at: 0.1, accent: ['TWIST'], y: 540});
 PLANET.stats(g, t, [{label: 'KERALA · PEOPLE', value: '3.5 CR+'}, {label: 'SRI LANKA · PEOPLE', value: '≈2.2 CR'}], {at: D * 0.35, y: 860, caption: 'POPULATION · APPROXIMATE'});
-PLANET.source(g, 'CENSUS OF INDIA PROJECTIONS · SRI LANKA DCS', {y: 1330});
+PLANET.source(g, 'CENSUS OF INDIA PROJECTIONS · SRI LANKA DCS', {y: 1210});
 };
