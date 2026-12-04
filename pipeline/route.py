@@ -85,6 +85,9 @@ def sentinel_mosaic(bounds, shape, fill=None):
     tr = from_bounds(w, s, e, n, wd, h); dst = CRS.from_epsg(4326)
     env = dict(GDAL_DISABLE_READDIR_ON_OPEN="EMPTY_DIR", AWS_NO_SIGN_REQUEST="YES", GDAL_HTTP_MAX_RETRY="4", GDAL_HTTP_RETRY_DELAY="2")
     used = []
+    if items:   # same-day passes first (one orbit = one light and season), then the rest by cloud cover
+        day = items[0]["properties"].get("datetime", "")[:10]
+        items = sorted(items, key=lambda it: (it["properties"].get("datetime", "")[:10] != day, it["properties"].get("eo:cloud_cover", 99)))
     with rasterio.Env(**env):
         for it in items[:12]:
             if have.mean() > 0.995:
@@ -99,6 +102,11 @@ def sentinel_mosaic(bounds, shape, fill=None):
                 print("skip scene", it.get("id"), ex); continue
             good = (rgb.sum(-1) > 0) & ~np.isin(c, [0, 1, 3, 8, 9, 10])
             take = good & ~have
+            ov = good & have
+            if ov.sum() > 2000:   # colour-match this pass to the mosaic where they overlap, so no seam shows
+                for ch in range(3):
+                    a, b = rgb[..., ch][ov], out[..., ch][ov]
+                    rgb[..., ch] = (rgb[..., ch] - a.mean()) * (b.std() / max(a.std(), 1e-3)) + b.mean()
             out[take] = rgb[take]; have |= take; used.append(it["id"])
             print(f"scene {it['id']} cloud {it['properties'].get('eo:cloud_cover')}: filled {have.mean():.3f}")
     if fill is not None and not have.all():                 # caller's fallback image for gaps (e.g. open sea)
