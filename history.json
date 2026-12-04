@@ -1621,5 +1621,14 @@
     "voice": "Puck",
     "post_on": "2099-01-01",
     "created": "2026-12-03T11:45"
+  },
+  {
+    "title": "The Elanthoor case, 2022",
+    "category": "MYSTERY",
+    "folder": "elanthoor-case-2022-v2",
+    "status": "pending",
+    "voice": "Zephyr",
+    "post_on": "2099-01-01",
+    "created": "2026-12-04T05:38"
   }
 ]
