@@ -110,7 +110,7 @@ function hillHouse(q, w, h, t, police) { const gr = q.createLinearGradient(0, 0,
 
 window.renderFrame = function (t) { const D = DURATION;
 loopZoom(g, t, D, () => {
-PLANET.frame(g, t, {cam: [{t: 0, at: 'KAMBAKAKKANAM', dist: 5, pitch: 38, yaw: 320}, {t: D, at: 'KAMBAKAKKANAM', dist: 11, pitch: 44, yaw: 345}], pins: [{en: 'KAMBAKAKKANAM', at: 0}], clouds: 1, yShift: 0});
+PLANET.frame(g, t, {cam: [{t: 0, at: 'KAMBAKAKKANAM', dist: 11.0, pitch: 60, yaw: 320}, {t: D, at: 'KAMBAKAKKANAM', dist: 24.2, pitch: 60, yaw: 345}], pins: [{en: 'KAMBAKAKKANAM', at: 0}], clouds: 0, yShift: 0});
 PLANET.big(g, t, 'STILL AROUND US?', {at: 0.2, accent: ['STILL'], y: 320, size: 96});
 PLANET.title(g, t, 'POWER · TREASURE · POOJA', {at: 0.6, y: 440, size: 54});
 PLANET.cta(g, t, 'YES OR NO?', 'COMMENT 👇', {at: D * 0.55, y: 1040});

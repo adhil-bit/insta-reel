@@ -153,8 +153,8 @@
       },
       {
         "name": "local",
-        "km": 9,
-        "ex": 1.15,
+        "km": 18,
+        "ex": 1.0,
         "center": {
           "q": "Elanthoor, Pathanamthitta, Kerala",
           "lat": 9.2785,

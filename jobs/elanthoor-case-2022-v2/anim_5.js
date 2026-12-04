@@ -111,7 +111,7 @@ function fakePhone(q, w, h, t, stamp) { const gr = q.createLinearGradient(0, 0, 
 window.renderFrame = function (t) { const D = DURATION;
 // tile: local
 loopZoom(g, t, D, () => {
-PLANET.frame(g, t, {cam: [{t: 0, at: 'ELANTHOOR', dist: 3.2, pitch: 38, yaw: 260}, {t: D, at: 'ELANTHOOR', dist: 7, pitch: 50, yaw: 290}], pins: [{en: 'ELANTHOOR', at: 0}], clouds: 0.4, yShift: 0});
+PLANET.frame(g, t, {cam: [{t: 0, at: 'ELANTHOOR', dist: 8.0, pitch: 60, yaw: 260}, {t: D, at: 'ELANTHOOR', dist: 15.4, pitch: 60, yaw: 290}], pins: [{en: 'ELANTHOOR', at: 0}], clouds: 0, yShift: 0});
 PLANET.big(g, t, 'BEWARE', {at: 0.2, accent: ['BEWARE'], y: 330, size: 130});
 PLANET.title(g, t, '“RITUALS FOR WEALTH” · FAKE PROFILES', {at: 0.6, y: 430, size: 50});
 PLANET.cta(g, t, 'HEARD SUCH AN OFFER?', 'COMMENT 👇', {at: D * 0.55, y: 1040});

@@ -109,7 +109,7 @@ function hillHouse(q, w, h, t, police) { const gr = q.createLinearGradient(0, 0,
 
 
 window.renderFrame = function (t) { const D = DURATION;
-PLANET.frame(g, t, {cam: [{t: 0, at: 'KAMBAKAKKANAM', dist: 4.5, pitch: 34, yaw: 240}, {t: D, at: 'KAMBAKAKKANAM', dist: 3.5, pitch: 32, yaw: 265}], pins: [{en: 'KAMBAKAKKANAM', at: 0}], clouds: 0.8, night: 0.5, yShift: 0});
+PLANET.frame(g, t, {cam: [{t: 0, at: 'KAMBAKAKKANAM', dist: 9.9, pitch: 60, yaw: 240}, {t: D, at: 'KAMBAKAKKANAM', dist: 8.0, pitch: 60, yaw: 265}], pins: [{en: 'KAMBAKAKKANAM', at: 0}], clouds: 0, night: 0, yShift: 0});
 PLANET.title(g, t, 'FOUND BEHIND IT', {at: 0.2, accent: ['FOUND'], y: 300, size: 84});
 PLANET.photo(g, t, (q, w, h) => hillHouse(q, w, h, t, (t - 0.8) / 0.6), 'POLICE CALLED BY NEIGHBOURS', {at: 0.3, y: 500, w: 560, h: 420, rot: 0.02});
 PLANET.source(g, 'NEWS REPORTS (AUG 2018) CITING KERALA POLICE');

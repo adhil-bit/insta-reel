@@ -110,7 +110,7 @@ function fakePhone(q, w, h, t, stamp) { const gr = q.createLinearGradient(0, 0, 
 
 window.renderFrame = function (t) { const D = DURATION;
 // tile: route
-PLANET.frame(g, t, {cam: [{t: 0, at: {path: 0, p: 0}, dist: 18, pitch: 42, yaw: 160}, {t: D, at: {path: 0, p: 0.75}, dist: 24, pitch: 44, yaw: 175}], paths: [{i: 0, at: 0.2, dur: D * 0.85, to: 0.8}], marker: {i: 0}, pins: [{en: 'KOCHI', at: 0}], clouds: 0.4, yShift: 0});
+PLANET.frame(g, t, {cam: [{t: 0, at: {path: 0, p: 0}, dist: 23.4, pitch: 50, yaw: 160}, {t: D, at: {path: 0, p: 0.75}, dist: 31.2, pitch: 50, yaw: 175}], paths: [{i: 0, at: 0.2, dur: D * 0.85, to: 0.8}], marker: {i: 0}, pins: [{en: 'KOCHI', at: 0}], clouds: 0, yShift: 0});
 PLANET.title(g, t, 'THE PHONE TRAIL', {at: 0.2, accent: ['TRAIL'], y: 300, size: 84});
 PLANET.stats(g, t, [{label: 'MISSING', value: '2 WOMEN'}, {label: 'YEAR', value: '2022'}], {at: D * 0.45, y: 1060});
 PLANET.source(g, 'NEWS REPORTS CITING KERALA POLICE');

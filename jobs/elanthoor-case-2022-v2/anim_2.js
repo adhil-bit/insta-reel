@@ -110,7 +110,7 @@ function fakePhone(q, w, h, t, stamp) { const gr = q.createLinearGradient(0, 0, 
 
 window.renderFrame = function (t) { const D = DURATION;
 // tile: route
-PLANET.frame(g, t, {cam: [{t: 0, at: {path: 0, p: 0.75}, dist: 24, pitch: 44, yaw: 175}, {t: D, at: 'ELANTHOOR', dist: 12, pitch: 50, yaw: 190}], paths: [{i: 0, from: 0, to: 1, at: -10, dur: 0.01}], pins: [{en: 'KOCHI', at: 0}, {en: 'ELANTHOOR', at: 0.8}], clouds: 0.3, yShift: 0});
+PLANET.frame(g, t, {cam: [{t: 0, at: {path: 0, p: 0.75}, dist: 31.2, pitch: 52, yaw: 175}, {t: D, at: 'ELANTHOOR', dist: 20.0, pitch: 52, yaw: 190}], paths: [{i: 0, from: 0, to: 1, at: -10, dur: 0.01}], pins: [{en: 'KOCHI', at: 0}, {en: 'ELANTHOOR', at: 0.8}], clouds: 0, yShift: 0});
 PLANET.title(g, t, 'ELANTHOOR, PATHANAMTHITTA', {at: 0.2, accent: ['ELANTHOOR,'], y: 300, size: 66});
 PLANET.stats(g, t, [{label: 'BY ROAD', value: '≈110 KM'}, {label: 'FOUND', value: 'OCT 2022'}], {at: D * 0.5, y: 1060});
 PLANET.source(g, 'NEWS REPORTS CITING KERALA POLICE');

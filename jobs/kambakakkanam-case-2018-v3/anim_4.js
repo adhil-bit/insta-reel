@@ -109,7 +109,7 @@ function hillHouse(q, w, h, t, police) { const gr = q.createLinearGradient(0, 0,
 
 
 window.renderFrame = function (t) { const D = DURATION;
-PLANET.frame(g, t, {cam: [{t: 0, at: 'KAMBAKAKKANAM', dist: 3, pitch: 30, yaw: 295}, {t: D, at: 'KAMBAKAKKANAM', dist: 5, pitch: 38, yaw: 320}], pins: [{en: 'KAMBAKAKKANAM', at: 0}], clouds: 1, night: 0.3, yShift: 0});
+PLANET.frame(g, t, {cam: [{t: 0, at: 'KAMBAKAKKANAM', dist: 8.0, pitch: 58, yaw: 295}, {t: D, at: 'KAMBAKAKKANAM', dist: 11.0, pitch: 58, yaw: 320}], pins: [{en: 'KAMBAKAKKANAM', at: 0}], clouds: 0, night: 0, yShift: 0});
 PLANET.big(g, t, 'ONE BELIEF', {at: 0.2, accent: ['BELIEF'], y: 320, size: 110});
 PLANET.title(g, t, '“STOLEN POWER” + GOLD', {at: D * 0.35, y: 440, size: 60});
 PLANET.big(g, t, 'FOUR LIVES', {at: D * 0.6, y: 1060, size: 96});

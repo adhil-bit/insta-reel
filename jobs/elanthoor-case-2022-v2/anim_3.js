@@ -110,7 +110,7 @@ function fakePhone(q, w, h, t, stamp) { const gr = q.createLinearGradient(0, 0, 
 
 window.renderFrame = function (t) { const D = DURATION;
 // tile: local
-PLANET.frame(g, t, {cam: [{t: 0, at: 'ELANTHOOR', dist: 6, pitch: 48, yaw: 200}, {t: D, at: 'ELANTHOOR', dist: 4.5, pitch: 44, yaw: 225}], pins: [{en: 'ELANTHOOR', at: 0}], clouds: 0.3, yShift: 0});
+PLANET.frame(g, t, {cam: [{t: 0, at: 'ELANTHOOR', dist: 13.2, pitch: 56, yaw: 200}, {t: D, at: 'ELANTHOOR', dist: 9.9, pitch: 56, yaw: 225}], pins: [{en: 'ELANTHOOR', at: 0}], clouds: 0, yShift: 0});
 g.fillStyle = 'rgba(6,10,18,0.18)'; g.fillRect(0, 0, W, H);
 PLANET.title(g, t, 'A PROMISE OF WEALTH', {at: 0.2, accent: ['WEALTH'], y: 300, size: 80});
 PLANET.photo(g, t, (q, w, h) => fakePhone(q, w, h, t, (t - D * 0.5) / 0.4), 'POLICE: A FAKE FACEBOOK PROFILE', {at: 0.6, y: 480, w: 560, h: 520, rot: -0.02});

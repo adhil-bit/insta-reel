@@ -121,7 +121,7 @@ function fillIn(q, w, h, t, k) { const gr = q.createLinearGradient(0, 0, 0, h); 
 
 window.renderFrame = function (t) { const D = DURATION;
 loopZoom(g, t, D, () => {
-PLANET.frame(g, t, {cam: [{t: 0, at: 'KALLUVATHUKKAL', dist: 4, pitch: 40, yaw: 85}, {t: D, at: 'KALLUVATHUKKAL', dist: 9, pitch: 48, yaw: 110}], pins: [{en: 'KALLUVATHUKKAL', label: 'കല്ലുവാതുക്കൽ', at: 0}], clouds: 0.5, yShift: 0});
+PLANET.frame(g, t, {cam: [{t: 0, at: 'KALLUVATHUKKAL', dist: 7.6, pitch: 60, yaw: 85}, {t: D, at: 'KALLUVATHUKKAL', dist: 17.1, pitch: 60, yaw: 110}], pins: [{en: 'KALLUVATHUKKAL', label: 'കല്ലുവാതുക്കൽ', at: 0}], clouds: 0, yShift: 0});
 PLANET.big(g, t, 'ഫേക്ക് പ്രൊഫൈൽ', {at: 0.2, y: 320, size: 96});
 PLANET.title(g, t, 'ഒരു തമാശയല്ല', {at: 0.6, accent: ['തമാശയല്ല'], y: 440, size: 80});
 PLANET.cta(g, t, 'നേരിൽ കാണാതെ വിശ്വസിക്കുമോ?', 'കമന്റ് ചെയ്യൂ 👇', {at: D * 0.55, y: 1040});

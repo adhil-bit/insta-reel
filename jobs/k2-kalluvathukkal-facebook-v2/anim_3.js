@@ -120,7 +120,7 @@ function fillIn(q, w, h, t, k) { const gr = q.createLinearGradient(0, 0, 0, h); 
 
 
 window.renderFrame = function (t) { const D = DURATION;
-PLANET.frame(g, t, {cam: [{t: 0, at: 'KALLUVATHUKKAL', dist: 3.6, pitch: 40, yaw: 45}, {t: D, at: 'KALLUVATHUKKAL', dist: 3, pitch: 36, yaw: 70}], pins: [{en: 'KALLUVATHUKKAL', label: 'കല്ലുവാതുക്കൽ', at: 0}], clouds: 0.2, night: 0.4, yShift: 0});
+PLANET.frame(g, t, {cam: [{t: 0, at: 'KALLUVATHUKKAL', dist: 7.0, pitch: 56, yaw: 45}, {t: D, at: 'KALLUVATHUKKAL', dist: 7.0, pitch: 56, yaw: 70}], pins: [{en: 'KALLUVATHUKKAL', label: 'കല്ലുവാതുക്കൽ', at: 0}], clouds: 0, night: 0, yShift: 0});
 g.fillStyle = 'rgba(6,10,18,0.18)'; g.fillRect(0, 0, W, H);
 PLANET.title(g, t, 'ആ സുഹൃത്ത് ഇല്ലായിരുന്നു', {at: 0.1, accent: ['ഇല്ലായിരുന്നു'], y: 300, size: 70});
 PLANET.photo(g, t, (q, w, h) => chatPhone(q, w, h, 9, (t - 1.0) / 0.4, Math.min(1, t / 1.0)), 'പോലീസ്: രണ്ട് ബന്ധുക്കളുടെ "തമാശ"', {at: 0.2, y: 480, w: 560, h: 520, rot: 0.02});

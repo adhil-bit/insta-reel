@@ -120,8 +120,8 @@ function fillIn(q, w, h, t, k) { const gr = q.createLinearGradient(0, 0, 0, h); 
 
 
 window.renderFrame = function (t) { const D = DURATION;
-PLANET.frame(g, t, {cam: [{t: 0, at: 'KALLUVATHUKKAL', dist: 8, pitch: 50, yaw: 70}, {t: D, at: 'KALLUVATHUKKAL', dist: 7, pitch: 50, yaw: 85}], clouds: 0.6, night: 0.7, yShift: 0});
-g.fillStyle = 'rgba(8,10,16,0.55)'; g.fillRect(0, 0, W, H);
+PLANET.frame(g, t, {cam: [{t: 0, at: 'KALLUVATHUKKAL', dist: 15.2, pitch: 58, yaw: 70}, {t: D, at: 'KALLUVATHUKKAL', dist: 13.3, pitch: 58, yaw: 85}], clouds: 0, night: 0, yShift: 0});
+g.fillStyle = 'rgba(8,10,16,0.45)'; g.fillRect(0, 0, W, H);
 PLANET.title(g, t, 'ഹൈപ്പർപേഴ്സണൽ ഇഫക്ട്', {at: 0.1, accent: ['ഹൈപ്പർപേഴ്സണൽ'], y: 300, size: 72});
 PLANET.photo(g, t, (q, w, h) => fillIn(q, w, h, t, Math.min(1, Math.max(0, (t - D * 0.35) / (D * 0.4)))), 'വിടവുകൾ മനസ്സ് നിറയ്ക്കും', {at: 0.3, y: 430, w: 640, h: 560, rot: -0.015});
 PLANET.source(g, 'WALTHER, 1996 · COMMUNICATION RESEARCH');

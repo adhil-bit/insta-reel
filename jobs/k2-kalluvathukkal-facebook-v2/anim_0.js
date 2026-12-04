@@ -120,5 +120,5 @@ function fillIn(q, w, h, t, k) { const gr = q.createLinearGradient(0, 0, 0, h); 
 
 
 window.renderFrame = function (t) { const D = DURATION;
-PLANET.frame(g, t, {cam: [{t: 0, at: 'KALLUVATHUKKAL', dist: 11, pitch: 40, yaw: -20}, {t: D, at: 'KALLUVATHUKKAL', dist: 6, pitch: 46, yaw: -5}], pins: [{en: 'KALLUVATHUKKAL', label: 'കല്ലുവാതുക്കൽ', at: 0.4}, {en: 'PARAVUR', label: 'പരവൂർ', at: 0.8}], clouds: 0.5, yShift: 0});
+PLANET.frame(g, t, {cam: [{t: 0, at: 'KALLUVATHUKKAL', dist: 20.9, pitch: 56, yaw: -20}, {t: D, at: 'KALLUVATHUKKAL', dist: 11.4, pitch: 56, yaw: -5}], pins: [{en: 'KALLUVATHUKKAL', label: 'കല്ലുവാതുക്കൽ', at: 0.4}, {en: 'PARAVUR', label: 'പരവൂർ', at: 0.8}], clouds: 0, yShift: 0});
 };

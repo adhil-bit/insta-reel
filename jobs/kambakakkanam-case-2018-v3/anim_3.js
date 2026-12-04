@@ -109,7 +109,7 @@ function hillHouse(q, w, h, t, police) { const gr = q.createLinearGradient(0, 0,
 
 
 window.renderFrame = function (t) { const D = DURATION;
-PLANET.frame(g, t, {cam: [{t: 0, at: 'KAMBAKAKKANAM', dist: 3.5, pitch: 32, yaw: 265}, {t: D, at: 'KAMBAKAKKANAM', dist: 3, pitch: 30, yaw: 295}], pins: [{en: 'KAMBAKAKKANAM', at: 0}], clouds: 0.8, yShift: 0});
+PLANET.frame(g, t, {cam: [{t: 0, at: 'KAMBAKAKKANAM', dist: 8.0, pitch: 56, yaw: 265}, {t: D, at: 'KAMBAKAKKANAM', dist: 8.0, pitch: 56, yaw: 295}], pins: [{en: 'KAMBAKAKKANAM', at: 0}], clouds: 0, yShift: 0});
 PLANET.title(g, t, 'THE OLD ASSISTANT', {at: 0.2, accent: ['ASSISTANT'], y: 300, size: 80});
 PLANET.stats(g, t, [{label: 'POLICE: ARRESTED', value: '2'}, {label: 'CLAIMED LINK', value: 'SORCERY'}], {at: D * 0.4, y: 1060});
 PLANET.source(g, 'NEWS REPORTS (AUG 2018) CITING KERALA POLICE');

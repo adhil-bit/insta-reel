@@ -120,7 +120,7 @@ function fillIn(q, w, h, t, k) { const gr = q.createLinearGradient(0, 0, 0, h); 
 
 
 window.renderFrame = function (t) { const D = DURATION;
-PLANET.frame(g, t, {cam: [{t: 0, at: 'KALLUVATHUKKAL', dist: 6, pitch: 46, yaw: -5}, {t: D, at: 'KALLUVATHUKKAL', dist: 4.5, pitch: 42, yaw: 20}], pins: [{en: 'KALLUVATHUKKAL', label: 'കല്ലുവാതുക്കൽ', at: 0}], clouds: 0.3, yShift: 0});
+PLANET.frame(g, t, {cam: [{t: 0, at: 'KALLUVATHUKKAL', dist: 11.4, pitch: 58, yaw: -5}, {t: D, at: 'KALLUVATHUKKAL', dist: 8.5, pitch: 58, yaw: 20}], pins: [{en: 'KALLUVATHUKKAL', label: 'കല്ലുവാതുക്കൽ', at: 0}], clouds: 0, yShift: 0});
 PLANET.title(g, t, 'ഡിഎൻഎ പരിശോധന', {at: 0.2, accent: ['ഡിഎൻഎ'], y: 300, size: 80});
 PLANET.stats(g, t, [{label: 'കണ്ടെത്തിയത്', value: 'ജനു 2021'}, {label: 'ഡിഎൻഎ ഫലം', value: 'ജൂൺ 2021'}], {at: D * 0.4, y: 1060});
 PLANET.source(g, 'വാർത്താ റിപ്പോർട്ടുകൾ 2021 · കേരള പോലീസ്');

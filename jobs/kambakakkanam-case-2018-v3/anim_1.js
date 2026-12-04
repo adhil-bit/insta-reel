@@ -109,7 +109,7 @@ function hillHouse(q, w, h, t, police) { const gr = q.createLinearGradient(0, 0,
 
 
 window.renderFrame = function (t) { const D = DURATION;
-PLANET.frame(g, t, {cam: [{t: 0, at: 'KAMBAKAKKANAM', dist: 6, pitch: 40, yaw: 215}, {t: D, at: 'KAMBAKAKKANAM', dist: 4.5, pitch: 34, yaw: 240}], pins: [{en: 'KAMBAKAKKANAM', at: 0}], clouds: 1, yShift: 0});
+PLANET.frame(g, t, {cam: [{t: 0, at: 'KAMBAKAKKANAM', dist: 13.2, pitch: 58, yaw: 215}, {t: D, at: 'KAMBAKAKKANAM', dist: 9.9, pitch: 58, yaw: 240}], pins: [{en: 'KAMBAKAKKANAM', at: 0}], clouds: 0, yShift: 0});
 PLANET.title(g, t, 'A QUIET HOUSE', {at: 0.2, accent: ['HOUSE'], y: 300, size: 84});
 PLANET.photo(g, t, (q, w, h) => hillHouse(q, w, h, t, 0), 'FAMILY OF 4 · IDUKKI', {at: 0.5, y: 500, w: 560, h: 420, rot: -0.02});
 };
