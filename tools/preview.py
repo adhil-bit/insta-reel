@@ -30,7 +30,7 @@ with sync_playwright() as p:
         doc = animate.TEMPLATE % {"W": 1080, "H": 1920, "THREE": animate.THREE_JS, "EARTH": animate.EARTH_TEX if ("earthTex" in code or "G3." in code) else "",
                                   "SCENES": animate.SCENES_JS, "ACCENT": "#c2412d", "DURATION": D, "SEED": 1}
         hp = tmp / "pv.html"; hp.write_text(doc.replace("/*CODE*/", code), encoding="utf-8")
-        errs = []; pg.on("pageerror", lambda e: errs.append(str(e))); pg.goto(hp.as_uri()); pg.wait_for_timeout(700)
+        errs = []; pg.on("pageerror", lambda e: errs.append(str(e))); pg.goto(hp.as_uri()); pg.wait_for_load_state("load"); pg.wait_for_timeout(700)
         for t in (0.0, 2.0, D * 0.97):
             pg.evaluate("t => window.renderFrame(t)", t); pf = tmp / f"t_{f.stem}_{t}.png"; pg.screenshot(path=str(pf)); tiles.append(pf)
         print(f.name, "errors:", errs[:2])
