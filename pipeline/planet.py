@@ -40,7 +40,10 @@ def _loc(p: dict) -> dict:
     from pipeline.route import geocode
     if p.get("q"):
         try:
-            la, lo = geocode(p)
+            q = {k: v for k, v in p.items() if k not in ("lat", "lon")}
+            if "lat" in p and "near" not in q:
+                q["near"] = [p["lat"], p["lon"], 25]   # the rough position keeps a same-name place elsewhere from winning
+            la, lo = geocode(q)
             print(f"geocoded {p['q']!r} -> {la:.4f}, {lo:.4f}")
             return dict(p, lat=la, lon=lo, geocoded=True)
         except Exception as e:
