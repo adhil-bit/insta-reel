@@ -1,6 +1,6 @@
 # Posting queue
 
-_Updated Fri 04 Dec, 11:22 AM IST. Times are approximate: each reel posts within about an hour of its slot._
+_Updated Fri 04 Dec, 11:31 AM IST. Times are approximate: each reel posts within about an hour of its slot._
 
 | # | Expected slot (IST) | Reel | Voice |
 |---|---|---|---|
@@ -54,6 +54,7 @@ _Updated Fri 04 Dec, 11:22 AM IST. Times are approximate: each reel posts within
 - edakkal-caves
 - elanthoor-case-2022
 - elanthoor-case-2022-v2
+- elanthoor-case-2022-v3
 - emden-chempakaraman
 - ezhimala
 - ezhimala-marco-polo
@@ -74,6 +75,7 @@ _Updated Fri 04 Dec, 11:22 AM IST. Times are approximate: each reel posts within
 - itty-cora-5-europe
 - janmi-kudiyan
 - jatinga-birds
+- k2-kalluvathukkal-facebook-v3
 - kalari-fire
 - kalari-fire-v2
 - kalari-kungfu
