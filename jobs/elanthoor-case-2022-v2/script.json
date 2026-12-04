@@ -149,7 +149,8 @@
             "color": "#FF3B4F",
             "label": "PHONE TRAIL"
           }
-        ]
+        ],
+        "tex": 6144
       },
       {
         "name": "local",

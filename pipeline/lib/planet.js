@@ -122,7 +122,7 @@ const PLANET = (() => {
     S.mat.color.setRGB(1 - 0.55 * nt, 1 - 0.5 * nt, 1 - 0.25 * nt);
     S.r.render(S.sc, cam);
     g.fillStyle = '#0c1520'; g.fillRect(0, 0, W, H);
-    g.filter = `brightness(${1.08 - 0.25 * nt}) contrast(1.08) saturate(${1.15 - 0.4 * nt})`; g.drawImage(S.gl, 0, 0); g.filter = 'none';
+    g.filter = `brightness(${(PL.bright ?? 1.08) - 0.25 * nt}) contrast(1.08) saturate(${1.15 - 0.4 * nt})`; g.drawImage(S.gl, 0, 0); g.filter = 'none';
     if (nt > 0) { g.fillStyle = `rgba(14,30,70,${0.35 * nt})`; g.fillRect(0, 0, W, H); }
     // explain.the.planet vignette: dark top and bottom for the text
     const vg = g.createLinearGradient(0, 0, 0, H); vg.addColorStop(0, 'rgba(4,8,14,0.62)'); vg.addColorStop(0.22, 'rgba(4,8,14,0.05)'); vg.addColorStop(0.62, 'rgba(4,8,14,0.05)'); vg.addColorStop(1, 'rgba(4,8,14,0.78)');

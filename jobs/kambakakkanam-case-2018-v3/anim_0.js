@@ -109,5 +109,6 @@ function hillHouse(q, w, h, t, police) { const gr = q.createLinearGradient(0, 0,
 
 
 window.renderFrame = function (t) { const D = DURATION;
-PLANET.frame(g, t, {cam: [{t: 0, at: 'KAMBAKAKKANAM', dist: 26.4, pitch: 56, yaw: 200}, {t: D, at: 'KAMBAKAKKANAM', dist: 13.2, pitch: 56, yaw: 215}], pins: [{en: 'KAMBAKAKKANAM', at: 0.6}], clouds: 0, yShift: 0});
+// tile: region
+PLANET.frame(g, t, {cam: [{t: 0, at: 'KAMBAKAKKANAM', dist: 90, pitch: 64, yaw: 190}, {t: D * 0.8, at: 'KAMBAKAKKANAM', dist: 12, pitch: 52, yaw: 210}, {t: D, at: 'KAMBAKAKKANAM', dist: 10, pitch: 50, yaw: 214}], pins: [{en: 'THODUPUZHA', at: 0.3}, {en: 'KAMBAKAKKANAM', at: D * 0.55}], clouds: 0, yShift: 0});
 };

@@ -117,7 +117,7 @@ def build_tile(out: Path, P: dict, force=False) -> Path:
     half = max(P.get("km", 24) / 2, (max(lats) - min(lats)) * 110.57 * 0.75, (max(lons) - min(lons)) * 111.32 * cl * 0.75)
     s, n = cla - half / 110.57, cla + half / 110.57
     w, e = clo - half / (111.32 * cl), clo + half / (111.32 * cl)
-    size = (TEX_MAX, TEX_MAX)
+    size = (P.get("tex", TEX_MAX),) * 2   # "tex": 6144 for a wide tile that the camera dives through
     img, used = sentinel_mosaic((w, s, e, n), size)
     grade(img).save(out / "sat.jpg", quality=88, optimize=True)
     z = dem((w, s, e, n), (HM, HM), 30)
@@ -125,7 +125,7 @@ def build_tile(out: Path, P: dict, force=False) -> Path:
     q = np.clip(z / zmax * 65535, 0, 65535).astype(np.uint32)
     rgb = np.stack([(q >> 8).astype(np.uint8), (q & 255).astype(np.uint8), np.zeros_like(q, np.uint8)], -1)
     Image.fromarray(rgb, "RGB").save(out / "sat_h.png", optimize=True)
-    meta = {"b": [w, s, e, n], "zmax_km": zmax / 1000.0, "ex": P.get("ex", 1.8), "paths": paths, "pins": pins, "scenes_used": used, "credit": CREDIT}
+    meta = {"b": [w, s, e, n], "zmax_km": zmax / 1000.0, "ex": P.get("ex", 1.8), "bright": P.get("bright", 1.08), "paths": paths, "pins": pins, "scenes_used": used, "credit": CREDIT}
     (out / "planet.json").write_text(json.dumps(meta, ensure_ascii=False))
     print(json.dumps({"tile_km": round(2 * half, 1), "paths": [(p["label"], p["km"]) for p in paths],
                       "pins": [(p["en"], p["lat"], p["lon"]) for p in pins]}, ensure_ascii=False))

@@ -110,5 +110,5 @@ function fakePhone(q, w, h, t, stamp) { const gr = q.createLinearGradient(0, 0, 
 
 window.renderFrame = function (t) { const D = DURATION;
 // tile: route
-PLANET.frame(g, t, {cam: [{t: 0, at: 'KOCHI', dist: 34, pitch: 46, yaw: 150}, {t: D, at: 'KOCHI', dist: 22, pitch: 50, yaw: 165}], pins: [{en: 'KOCHI', at: 0.4}], clouds: 0, yShift: 0});
+PLANET.frame(g, t, {cam: [{t: 0, at: {path: 0, p: 0.45}, dist: 120, pitch: 66, yaw: 150}, {t: D * 0.8, at: 'KOCHI', dist: 26, pitch: 50, yaw: 160}, {t: D, at: 'KOCHI', dist: 22, pitch: 48, yaw: 163}], pins: [{en: 'KOCHI', at: D * 0.5}], clouds: 0, yShift: 0});
 };
