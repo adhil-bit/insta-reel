@@ -2,7 +2,9 @@
 
 script.json:
   "design": "planet",
-  "planet": {
+  "planet": {            # one tile; or {"tiles": [{"name": "route", ...same keys...}, {"name": "local", ...}]}
+                         # and each anim_*.js picks one with a comment line  // tile: local
+                         # "ex": vertical exaggeration (default 1.8; use 1.0-1.3 for a flat map look)
     "center": {"q": "Valapattanam, Kannur, Kerala"} | {"lat": 11.93, "lon": 75.35},   # optional when paths/pins given
     "km": 24,                                    # minimum tile size (km); grows to fit every path and pin
     "paths": [{"stops": [{"en": "KANNUR", "ml": "കണ്ണൂർ", "q": "Kannur, Kerala"}, ...],
@@ -21,6 +23,7 @@ from __future__ import annotations
 import base64
 import json
 import math
+import re
 import sys
 from pathlib import Path
 
@@ -33,11 +36,25 @@ CREDIT = "Contains modified Copernicus Sentinel data · Copernicus DEM · © Ope
 
 
 def _loc(p: dict) -> dict:
+    """Geocode p["q"] when given (lat/lon then only a fallback), else use lat/lon."""
     from pipeline.route import geocode
-    if "lat" in p and "lon" in p:
-        return dict(p)
-    la, lo = geocode(p)
-    return dict(p, lat=la, lon=lo)
+    if p.get("q"):
+        try:
+            la, lo = geocode(p)
+            print(f"geocoded {p['q']!r} -> {la:.4f}, {lo:.4f}")
+            return dict(p, lat=la, lon=lo, geocoded=True)
+        except Exception as e:
+            if "lat" not in p:
+                raise
+            print(f"geocode failed for {p['q']!r} ({e}); using given {p['lat']}, {p['lon']}")
+    return dict(p)
+
+
+def tiles(P: dict) -> list:
+    """[(name, spec)]: one terrain tile, or several under "tiles" (a wide one for a long route, a close one for the place)."""
+    if "tiles" in P:
+        return [(t["name"], t) for t in P["tiles"]]
+    return [(None, P)]
 
 
 def _foot(points):
@@ -61,11 +78,17 @@ def _line(points, n=24):
 
 
 def build(job: Path, force=False) -> Path:
+    script = json.loads((job / "script.json").read_text(encoding="utf-8"))
+    last = None
+    for name, P in tiles(script["planet"]):
+        last = build_tile(job / "planet" / name if name else job / "planet", P, force)
+    return last
+
+
+def build_tile(out: Path, P: dict, force=False) -> Path:
     from pipeline.relief import dem
     from pipeline.route import osrm, sentinel_mosaic, grade
-    script = json.loads((job / "script.json").read_text(encoding="utf-8"))
-    P = script["planet"]
-    out = job / "planet"; out.mkdir(exist_ok=True)
+    out.mkdir(parents=True, exist_ok=True)
     if (out / "planet.json").exists() and not force:
         return out
     paths = []
@@ -99,7 +122,7 @@ def build(job: Path, force=False) -> Path:
     q = np.clip(z / zmax * 65535, 0, 65535).astype(np.uint32)
     rgb = np.stack([(q >> 8).astype(np.uint8), (q & 255).astype(np.uint8), np.zeros_like(q, np.uint8)], -1)
     Image.fromarray(rgb, "RGB").save(out / "sat_h.png", optimize=True)
-    meta = {"b": [w, s, e, n], "zmax_km": zmax / 1000.0, "paths": paths, "pins": pins, "scenes_used": used, "credit": CREDIT}
+    meta = {"b": [w, s, e, n], "zmax_km": zmax / 1000.0, "ex": P.get("ex", 1.8), "paths": paths, "pins": pins, "scenes_used": used, "credit": CREDIT}
     (out / "planet.json").write_text(json.dumps(meta, ensure_ascii=False))
     print(json.dumps({"tile_km": round(2 * half, 1), "paths": [(p["label"], p["km"]) for p in paths],
                       "pins": [(p["en"], p["lat"], p["lon"]) for p in pins]}, ensure_ascii=False))
@@ -115,16 +138,21 @@ def apply(job: Path, script: dict, codes: list) -> None:
     if not script.get("planet") or not codes:
         return
     try:
-        out = build(job)
+        build(job)
     except Exception as e:
         print(f"planet terrain skipped ({e})"); return
-    meta = json.loads((out / "planet.json").read_text())
-    imgs = (f'<img id="pl_sat" src="{_uri(out / "sat.jpg", "image/jpeg")}" style="display:none">'
-            f'<img id="pl_h" src="{_uri(out / "sat_h.png", "image/png")}" style="display:none">')
-    head = "document.write(" + json.dumps(imgs) + ");\nwindow.PL = " + json.dumps(meta, ensure_ascii=False) + ";\n"
+    names = [n for n, _ in tiles(script["planet"])]
+    heads = {}
+    for n in names:
+        out = job / "planet" / n if n else job / "planet"
+        meta = json.loads((out / "planet.json").read_text())
+        imgs = (f'<img id="pl_sat" src="{_uri(out / "sat.jpg", "image/jpeg")}" style="display:none">'
+                f'<img id="pl_h" src="{_uri(out / "sat_h.png", "image/png")}" style="display:none">')
+        heads[n] = "document.write(" + json.dumps(imgs) + ");\nwindow.PL = " + json.dumps(meta, ensure_ascii=False) + ";\n"
     for i, c in enumerate(codes):
         if c and "PLANET." in c:
-            codes[i] = head + c
+            m = re.search(r"//\s*tile:\s*([\w-]+)", c)   # a scene picks its tile with a line like  // tile: local
+            codes[i] = heads.get(m.group(1) if m else names[0], heads[names[0]]) + c
 
 
 if __name__ == "__main__":

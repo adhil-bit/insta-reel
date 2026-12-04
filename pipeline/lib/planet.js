@@ -29,7 +29,7 @@ const PLANET = (() => {
     return {B, KX, KY, wx: lon => (lon - LON0) * KX, wz: lat => -(lat - LAT0) * KY};
   }
   function init() {
-    const G = geo(), B = G.B;
+    const G = geo(), B = G.B; EX = PL.ex ?? 1.8;
     const im = document.getElementById('pl_h'), k = document.createElement('canvas'); k.width = im.naturalWidth; k.height = im.naturalHeight;
     const x = k.getContext('2d'); x.drawImage(im, 0, 0); const d = x.getImageData(0, 0, k.width, k.height).data;
     const hw = k.width, hh = k.height, Hm = new Float32Array(hw * hh);
