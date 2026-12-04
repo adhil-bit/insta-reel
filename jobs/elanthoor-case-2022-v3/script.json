@@ -1,0 +1,183 @@
+{
+  "priority": 0,
+  "post_on": "2099-01-01",
+  "template": "explainer",
+  "style": "naadu",
+  "account": "1",
+  "category": "MYSTERY",
+  "english_sub": "ELANTHOOR · 2022",
+  "opening": {
+    "type": "none"
+  },
+  "design": "planet",
+  "topic": {
+    "title": "The Elanthoor case, 2022",
+    "category": "MYSTERY",
+    "angle": "Respectful, fact-only: missing-person complaint, phone trail Kochi → Elanthoor, police account of a 'wealth ritual' lure and a fake Facebook profile, three arrests; online theories unproven; awareness ending.",
+    "key_facts": [
+      "Two women from Kochi went missing in 2022.",
+      "Police traced phone records from a missing-person complaint to Elanthoor, Pathanamthitta, where both bodies were found (Oct 2022).",
+      "Police said a promise of wealth through a ritual and a fake Facebook profile were used.",
+      "Three people were arrested and charged with murder."
+    ],
+    "sources": [
+      "News reports, October 2022, citing Kerala Police"
+    ]
+  },
+  "headline": [
+    "2 WOMEN MISSING",
+    "ONE PHONE TRAIL"
+  ],
+  "accent_words": [
+    "TRAIL"
+  ],
+  "thumbnail_ml": "എലന്തൂർ കേസ്: ഫോൺ രേഖകൾ പറഞ്ഞ സത്യം",
+  "thumbnail_accent": [
+    "ഫോൺ"
+  ],
+  "cover_visual": "",
+  "series": "",
+  "twist_scene": 3,
+  "hook_voiceover": "2022. കൊച്ചിയിൽ നിന്ന് രണ്ട് സ്ത്രീകളെ കാണാതായി. ഉത്തരം കിട്ടിയത് നൂറ് കിലോമീറ്റർ അകലെ.",
+  "scenes": [
+    {
+      "voiceover": "ഒരാളുടെ കുടുംബം പോലീസിൽ പരാതി നൽകി. പോലീസ് ഫോൺ രേഖകൾ പിന്തുടർന്നു.",
+      "caption": "PHONE TRAIL",
+      "highlight": "TRAIL",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "വഴി എത്തിയത് പത്തനംതിട്ടയിലെ എലന്തൂരിൽ. അവിടെ രണ്ടുപേരുടെയും മൃതദേഹങ്ങൾ കണ്ടെത്തി.",
+      "caption": "ELANTHOOR",
+      "highlight": "ELANTHOOR",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "ഇത് എല്ലാവരും അറിയണം. പോലീസ് പറയുന്നത്: സമ്പത്ത് കിട്ടാനുള്ള പൂജ എന്ന വാഗ്ദാനം, പിന്നിൽ ഒരു വ്യാജ ഫേസ്ബുക്ക് പ്രൊഫൈൽ.",
+      "caption": "FAKE PROFILE",
+      "highlight": "FAKE",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "മൂന്നുപേർ അറസ്റ്റിലായി, കൊലക്കുറ്റം ചുമത്തി. ഓൺലൈനിൽ പല കഥകളുണ്ട്, പക്ഷേ ഒന്നും തെളിഞ്ഞിട്ടില്ല.",
+      "caption": "FACTS ONLY",
+      "highlight": "FACTS",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "സമ്പത്ത് വാഗ്ദാനം ചെയ്യുന്ന ആചാരങ്ങളെയും വ്യാജ പ്രൊഫൈലുകളെയും സൂക്ഷിക്കുക. ഇത്തരം ഒരു വാഗ്ദാനം നിങ്ങൾക്ക് കിട്ടിയിട്ടുണ്ടോ?",
+      "caption": "BEWARE",
+      "highlight": "BEWARE",
+      "kicker": "",
+      "labels": []
+    }
+  ],
+  "search_ml": [
+    "എലന്തൂർ കേസ്",
+    "Elanthoor case"
+  ],
+  "hashtags": [
+    "Elanthoor",
+    "KeralaCrime",
+    "Pathanamthitta",
+    "Awareness",
+    "KeralaNews"
+  ],
+  "fact_check": [
+    "No victim or accused names; no gore; no ritual details.",
+    "Online 'organ mafia' theories not presented as fact.",
+    "VERIFY before posting: current court status (trial/verdict) — script avoids stating it."
+  ],
+  "sound_plan": {
+    "drone": "A",
+    "layers": [
+      {
+        "type": "heartbeat",
+        "clip": 0,
+        "at": 0.0,
+        "count": 3,
+        "gap": 0.7
+      },
+      {
+        "type": "gong",
+        "clip": 3,
+        "at": 0.4,
+        "f": 147
+      }
+    ]
+  },
+  "reach": {
+    "relatable": "fake profiles and 'wealth pooja' offers",
+    "emotion": "surprise",
+    "useful": "beware of wealth rituals and fake profiles",
+    "identity": "family members",
+    "question": "ഇത്തരം ഒരു വാഗ്ദാനം കിട്ടിയിട്ടുണ്ടോ?",
+    "curiosity": "how the case was traced",
+    "score": 6
+  },
+  "instagram_caption": "The Elanthoor case, 2022: how a missing-person complaint was traced 🔎\n\n2022-ൽ കൊച്ചിയിൽ നിന്ന് രണ്ട് സ്ത്രീകളെ കാണാതായി. ഒരാളുടെ കുടുംബം നൽകിയ പരാതിയിൽ പോലീസ് ഫോൺ രേഖകൾ പിന്തുടർന്നു; വഴി എത്തിയത് പത്തനംതിട്ടയിലെ എലന്തൂരിൽ. പോലീസ് പറയുന്നത്: സമ്പത്ത് കിട്ടാനുള്ള 'പൂജ' എന്ന വാഗ്ദാനവും ഒരു വ്യാജ ഫേസ്ബുക്ക് പ്രൊഫൈലും. മൂന്നുപേർ അറസ്റ്റിലായി. ഓൺലൈനിൽ പ്രചരിക്കുന്ന മറ്റ് കഥകൾക്ക് തെളിവില്ല.\n\nആ രണ്ട് സ്ത്രീകൾക്ക് ആദരാഞ്ജലികൾ. അവരുടെ പേരുകളോ ചിത്രങ്ങളോ ഞങ്ങൾ ഉപയോഗിക്കുന്നില്ല.\n\nഇത്തരം ഒരു 'സമ്പത്ത് പൂജ' വാഗ്ദാനം നിങ്ങൾ കേട്ടിട്ടുണ്ടോ? അതെ / ഇല്ല 👇\nവീട്ടിലെ എല്ലാവർക്കും അയച്ചു കൊടുക്കൂ 📩\n\nSources: news reports (Oct 2022) citing Kerala Police · Accused persons are not named; the court decides guilt · Map: NASA Blue Marble · Illustrations: animated\n\n#Elanthoor #KeralaCrime #Pathanamthitta #Awareness #KeralaNews",
+  "caption_final": "The Elanthoor case, 2022: how a missing-person complaint was traced 🔎\n\n2022-ൽ കൊച്ചിയിൽ നിന്ന് രണ്ട് സ്ത്രീകളെ കാണാതായി. ഒരാളുടെ കുടുംബം നൽകിയ പരാതിയിൽ പോലീസ് ഫോൺ രേഖകൾ പിന്തുടർന്നു; വഴി എത്തിയത് പത്തനംതിട്ടയിലെ എലന്തൂരിൽ. പോലീസ് പറയുന്നത്: സമ്പത്ത് കിട്ടാനുള്ള 'പൂജ' എന്ന വാഗ്ദാനവും ഒരു വ്യാജ ഫേസ്ബുക്ക് പ്രൊഫൈലും. മൂന്നുപേർ അറസ്റ്റിലായി. ഓൺലൈനിൽ പ്രചരിക്കുന്ന മറ്റ് കഥകൾക്ക് തെളിവില്ല.\n\nആ രണ്ട് സ്ത്രീകൾക്ക് ആദരാഞ്ജലികൾ. അവരുടെ പേരുകളോ ചിത്രങ്ങളോ ഞങ്ങൾ ഉപയോഗിക്കുന്നില്ല.\n\nഇത്തരം ഒരു 'സമ്പത്ത് പൂജ' വാഗ്ദാനം നിങ്ങൾ കേട്ടിട്ടുണ്ടോ? അതെ / ഇല്ല 👇\nവീട്ടിലെ എല്ലാവർക്കും അയച്ചു കൊടുക്കൂ 📩\n\nSources: news reports (Oct 2022) citing Kerala Police · Accused persons are not named; the court decides guilt · Map: NASA Blue Marble · Illustrations: animated\n\n#Elanthoor #KeralaCrime #Pathanamthitta #Awareness #KeralaNews",
+  "planet": {
+    "tiles": [
+      {
+        "name": "route",
+        "km": 30,
+        "ex": 1.0,
+        "paths": [
+          {
+            "stops": [
+              {
+                "en": "KOCHI",
+                "ml": "കൊച്ചി",
+                "q": "Kochi, Kerala",
+                "lat": 9.9312,
+                "lon": 76.2673
+              },
+              {
+                "en": "ELANTHOOR",
+                "ml": "എലന്തൂർ",
+                "q": "Elanthoor, Pathanamthitta, Kerala",
+                "lat": 9.2785,
+                "lon": 76.7686
+              }
+            ],
+            "profile": "driving",
+            "color": "#FF3B4F",
+            "label": "PHONE TRAIL"
+          }
+        ],
+        "tex": 6144
+      },
+      {
+        "name": "local",
+        "km": 18,
+        "ex": 1.0,
+        "center": {
+          "q": "Elanthoor, Pathanamthitta, Kerala",
+          "lat": 9.2785,
+          "lon": 76.7686
+        },
+        "pins": [
+          {
+            "en": "ELANTHOOR",
+            "ml": "എലന്തൂർ",
+            "q": "Elanthoor, Pathanamthitta, Kerala",
+            "lat": 9.2785,
+            "lon": 76.7686
+          },
+          {
+            "en": "PATHANAMTHITTA",
+            "ml": "പത്തനംതിട്ട",
+            "q": "Pathanamthitta, Kerala",
+            "lat": 9.2648,
+            "lon": 76.787
+          }
+        ]
+      }
+    ]
+  }
+}

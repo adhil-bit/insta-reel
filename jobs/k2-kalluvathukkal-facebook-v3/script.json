@@ -1,0 +1,185 @@
+{
+  "priority": 0,
+  "post_on": "2099-01-01",
+  "template": "explainer",
+  "style": "naadu",
+  "account": "2",
+  "category": "PSYCHOLOGY",
+  "english_sub": "HYPERPERSONAL EFFECT",
+  "opening": {
+    "type": "none"
+  },
+  "design": "planet",
+  "voice_provider": "auto",
+  "series": "സത്യം #19",
+  "topic": {
+    "title": "കാണാത്ത ഫേസ്ബുക്ക് സുഹൃത്ത്",
+    "category": "PSYCHOLOGY",
+    "angle": "Kalluvathukkal 2021: a mother said she acted for a Facebook friend she never met; police said the profile was a prank by two relatives. Truth: the hyperpersonal effect.",
+    "key_facts": [
+      "Jan 2021: newborn found abandoned at Kalluvathukkal, Kollam; died in hospital.",
+      "June 2021: DNA test led police to the mother.",
+      "She said she did it for a Facebook friend she had never met.",
+      "Police said the profile was run by two relatives as a prank; both died before questioning.",
+      "Hyperpersonal communication: people idealise online partners by filling gaps positively (Walther 1996)."
+    ],
+    "sources": [
+      "News reports 2021 citing Kerala Police",
+      "Walther, J. B. (1996). Computer-mediated communication: impersonal, interpersonal, and hyperpersonal interaction. Communication Research 23(1)."
+    ]
+  },
+  "headline": [
+    "കാണാത്ത",
+    "ഫേസ്ബുക്ക് സുഹൃത്ത്"
+  ],
+  "accent_words": [
+    "കാണാത്ത"
+  ],
+  "thumbnail_ml": "ആ ഫേസ്ബുക്ക് സുഹൃത്ത് ഇല്ലായിരുന്നു",
+  "thumbnail_accent": [
+    "ഇല്ലായിരുന്നു"
+  ],
+  "cover_visual": "",
+  "twist_scene": 3,
+  "hook_voiceover": "2021, കൊല്ലം. ഒരു നവജാത ശിശു. ആ കഥയിലെ പ്രധാന കഥാപാത്രം, ഒരിക്കലും ഉണ്ടായിരുന്നില്ല.",
+  "scenes": [
+    {
+      "voiceover": "ആ കുഞ്ഞിനെ രക്ഷിക്കാനായില്ല. മാസങ്ങൾക്ക് ശേഷം, ഡിഎൻഎ പരിശോധന പോലീസിനെ അമ്മയിലേക്ക് എത്തിച്ചു.",
+      "caption": "ഡിഎൻഎ പരിശോധന",
+      "highlight": "ഡിഎൻഎ",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "അവർ പോലീസിനോട് പറഞ്ഞു: ഫേസ്ബുക്കിലെ ഒരു സുഹൃത്തിന് വേണ്ടി. ഒരിക്കലും നേരിൽ കാണാത്ത ആൾ.",
+      "caption": "ഫേസ്ബുക്ക് സുഹൃത്ത്",
+      "highlight": "സുഹൃത്ത്",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "പക്ഷേ ആ സുഹൃത്ത് ഇല്ലായിരുന്നു. പോലീസ് പറയുന്നത്, ആ പ്രൊഫൈൽ രണ്ട് ബന്ധുക്കളുടെ ഒരു തമാശ. ചോദ്യം ചെയ്യലിന് മുൻപ് ആ രണ്ടുപേരും ജീവനൊടുക്കി.",
+      "caption": "ഇല്ലാത്ത ഒരാൾ",
+      "highlight": "ഇല്ലാത്ത",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "സൈക്കോളജിയിൽ ഇതിന് പേരുണ്ട്. ഹൈപ്പർപേഴ്സണൽ ഇഫക്ട്. കാണാത്ത ഒരാളുടെ ബാക്കി, നമ്മുടെ മനസ്സ് തന്നെ പൂരിപ്പിക്കും. അയാൾ പൂർണ്ണനാകും.",
+      "caption": "മനസ്സ് പൂരിപ്പിക്കും",
+      "highlight": "മനസ്സ്",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "ഫേക്ക് പ്രൊഫൈൽ ഒരു തമാശയല്ല. നേരിൽ കാണാത്ത ഒരാളെ നിങ്ങൾ വിശ്വസിക്കുമോ?",
+      "caption": "തമാശയല്ല",
+      "highlight": "തമാശയല്ല",
+      "kicker": "",
+      "labels": []
+    }
+  ],
+  "search_ml": [
+    "കല്ലുവാതുക്കൽ കേസ്",
+    "ഫേക്ക് പ്രൊഫൈൽ",
+    "ഫേസ്ബുക്ക് പ്രണയം"
+  ],
+  "hashtags": [
+    "KathayumSathyangalum",
+    "FakeProfile",
+    "Psychology",
+    "CyberAwareness",
+    "MalayalamReels"
+  ],
+  "fact_check": [
+    "No names, no photos, no method details for the deaths; helpline in caption.",
+    "Guilt: police account only; court decides.",
+    "VERIFY before posting: dates (Jan/June 2021) and current court status."
+  ],
+  "sound_plan": {
+    "drone": "A",
+    "layers": [
+      {
+        "type": "heartbeat",
+        "clip": 0,
+        "at": 0.0,
+        "count": 3,
+        "gap": 0.7
+      },
+      {
+        "type": "gong",
+        "clip": 3,
+        "at": 0.3,
+        "f": 147
+      }
+    ]
+  },
+  "reach": {
+    "relatable": "everyone has online-only friends",
+    "emotion": "surprise",
+    "useful": "fake profiles are not jokes; verify",
+    "identity": "the friend who thinks fake-ID pranks are fun",
+    "question": "നേരിൽ കാണാത്ത ഒരാളെ വിശ്വസിക്കുമോ?",
+    "curiosity": "the main character never existed",
+    "score": 7
+  },
+  "instagram_caption": "കാണാത്ത ഒരു ഫേസ്ബുക്ക് സുഹൃത്ത്, നാല് ജീവിതങ്ങൾ 💔\n\n2021-ൽ കൊല്ലം കല്ലുവാതുക്കലിൽ ഒരു നവജാത ശിശുവിനെ ഉപേക്ഷിച്ച നിലയിൽ കണ്ടെത്തി; കുഞ്ഞിനെ രക്ഷിക്കാനായില്ല. മാസങ്ങൾക്ക് ശേഷം ഡിഎൻഎ പരിശോധനയിലൂടെ പോലീസ് അമ്മയെ കണ്ടെത്തി. ഒരിക്കലും നേരിൽ കാണാത്ത ഒരു ഫേസ്ബുക്ക് സുഹൃത്തിന് വേണ്ടിയാണെന്ന് അവർ പറഞ്ഞു. പോലീസ് പറയുന്നത്, ആ പ്രൊഫൈൽ രണ്ട് ബന്ധുക്കൾ ഉണ്ടാക്കിയ 'തമാശ' ആയിരുന്നു എന്നാണ്.\n\nസത്യം: ഹൈപ്പർപേഴ്സണൽ ഇഫക്ട് (Walther, 1996). ഓൺലൈനിൽ മാത്രം അറിയുന്ന ഒരാളെക്കുറിച്ചുള്ള വിടവുകൾ നമ്മുടെ മനസ്സ് നല്ല കാര്യങ്ങൾ കൊണ്ട് നിറയ്ക്കും; അതുകൊണ്ട് അയാൾ യഥാർത്ഥത്തിലുള്ളതിനേക്കാൾ പൂർണ്ണനായി തോന്നും.\n\nഞങ്ങൾ ആരുടെയും പേരോ ചിത്രമോ ഉപയോഗിക്കുന്നില്ല. കോടതിയാണ് കുറ്റം തീരുമാനിക്കുന്നത്.\n\nനേരിൽ കാണാത്ത ഒരാളെ നിങ്ങൾ വിശ്വസിക്കുമോ? അതെ / ഇല്ല 👇\nഫേക്ക് പ്രൊഫൈൽ 'തമാശ' ആണെന്ന് കരുതുന്ന ആ സുഹൃത്തിന് അയച്ചു കൊടുക്കൂ 📩\n\nമനസ്സ് വിഷമിക്കുന്നുണ്ടെങ്കിൽ ഒറ്റയ്ക്ക് സഹിക്കേണ്ട: Tele-MANAS 14416 (24x7, സൗജന്യം) · DISHA 1056\n\nSources: news reports (2021) citing Kerala Police · Walther (1996), Communication Research · Map: NASA Blue Marble · Illustrations: animated\n\n#KathayumSathyangalum #FakeProfile #Psychology #CyberAwareness #MalayalamReels",
+  "caption_final": "കാണാത്ത ഒരു ഫേസ്ബുക്ക് സുഹൃത്ത്, നാല് ജീവിതങ്ങൾ 💔\n\n2021-ൽ കൊല്ലം കല്ലുവാതുക്കലിൽ ഒരു നവജാത ശിശുവിനെ ഉപേക്ഷിച്ച നിലയിൽ കണ്ടെത്തി; കുഞ്ഞിനെ രക്ഷിക്കാനായില്ല. മാസങ്ങൾക്ക് ശേഷം ഡിഎൻഎ പരിശോധനയിലൂടെ പോലീസ് അമ്മയെ കണ്ടെത്തി. ഒരിക്കലും നേരിൽ കാണാത്ത ഒരു ഫേസ്ബുക്ക് സുഹൃത്തിന് വേണ്ടിയാണെന്ന് അവർ പറഞ്ഞു. പോലീസ് പറയുന്നത്, ആ പ്രൊഫൈൽ രണ്ട് ബന്ധുക്കൾ ഉണ്ടാക്കിയ 'തമാശ' ആയിരുന്നു എന്നാണ്.\n\nസത്യം: ഹൈപ്പർപേഴ്സണൽ ഇഫക്ട് (Walther, 1996). ഓൺലൈനിൽ മാത്രം അറിയുന്ന ഒരാളെക്കുറിച്ചുള്ള വിടവുകൾ നമ്മുടെ മനസ്സ് നല്ല കാര്യങ്ങൾ കൊണ്ട് നിറയ്ക്കും; അതുകൊണ്ട് അയാൾ യഥാർത്ഥത്തിലുള്ളതിനേക്കാൾ പൂർണ്ണനായി തോന്നും.\n\nഞങ്ങൾ ആരുടെയും പേരോ ചിത്രമോ ഉപയോഗിക്കുന്നില്ല. കോടതിയാണ് കുറ്റം തീരുമാനിക്കുന്നത്.\n\nനേരിൽ കാണാത്ത ഒരാളെ നിങ്ങൾ വിശ്വസിക്കുമോ? അതെ / ഇല്ല 👇\nഫേക്ക് പ്രൊഫൈൽ 'തമാശ' ആണെന്ന് കരുതുന്ന ആ സുഹൃത്തിന് അയച്ചു കൊടുക്കൂ 📩\n\nമനസ്സ് വിഷമിക്കുന്നുണ്ടെങ്കിൽ ഒറ്റയ്ക്ക് സഹിക്കേണ്ട: Tele-MANAS 14416 (24x7, സൗജന്യം) · DISHA 1056\n\nSources: news reports (2021) citing Kerala Police · Walther (1996), Communication Research · Map: NASA Blue Marble · Illustrations: animated\n\n#KathayumSathyangalum #FakeProfile #Psychology #CyberAwareness #MalayalamReels",
+  "planet": {
+    "tiles": [
+      {
+        "km": 26,
+        "ex": 1.0,
+        "center": {
+          "q": "Kalluvathukkal, Kollam, Kerala",
+          "lat": 8.833,
+          "lon": 76.759
+        },
+        "pins": [
+          {
+            "en": "KALLUVATHUKKAL",
+            "ml": "കല്ലുവാതുക്കൽ",
+            "q": "Kalluvathukkal, Kollam, Kerala",
+            "lat": 8.833,
+            "lon": 76.759
+          },
+          {
+            "en": "PARAVUR",
+            "ml": "പരവൂർ",
+            "q": "Paravur, Kollam, Kerala",
+            "lat": 8.8136,
+            "lon": 76.6681
+          }
+        ],
+        "name": "local"
+      },
+      {
+        "name": "region",
+        "km": 70,
+        "tex": 6144,
+        "ex": 1.0,
+        "center": {
+          "q": "Kalluvathukkal, Kollam, Kerala",
+          "lat": 8.833,
+          "lon": 76.759
+        },
+        "pins": [
+          {
+            "en": "KALLUVATHUKKAL",
+            "ml": "കല്ലുവാതുക്കൽ",
+            "q": "Kalluvathukkal, Kollam, Kerala",
+            "lat": 8.833,
+            "lon": 76.759
+          },
+          {
+            "en": "KOLLAM",
+            "ml": "കൊല്ലം",
+            "q": "Kollam, Kerala",
+            "lat": 8.8932,
+            "lon": 76.6141
+          }
+        ]
+      }
+    ]
+  }
+}
