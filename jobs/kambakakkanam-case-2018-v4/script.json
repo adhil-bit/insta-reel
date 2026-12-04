@@ -1,0 +1,188 @@
+{
+  "priority": 0,
+  "post_on": "2099-01-01",
+  "template": "explainer",
+  "style": "naadu",
+  "account": "1",
+  "category": "MYSTERY",
+  "english_sub": "IDUKKI · 2018",
+  "opening": {
+    "type": "none"
+  },
+  "design": "planet",
+  "topic": {
+    "title": "The Kambakakkanam case, 2018",
+    "category": "MYSTERY",
+    "angle": "Respectful, fact-only: family of four found behind their house; police said a former assistant believed the father had taken his 'power', plus gold and cash. Awareness about superstition.",
+    "key_facts": [
+      "Aug 2018: a family of four (father, mother, two children) at Kambakakkanam, near Thodupuzha, Idukki, found dead behind their house.",
+      "Police said the father practised sorcery.",
+      "Police arrested his former assistant and an accomplice.",
+      "Police said the motive was a belief the father had taken the assistant's 'powers', plus gold and money."
+    ],
+    "sources": [
+      "NDTV and other news reports, Aug 2018, citing Kerala Police"
+    ]
+  },
+  "headline": [
+    "FAMILY OF 4",
+    "ONE BELIEF"
+  ],
+  "accent_words": [
+    "BELIEF"
+  ],
+  "thumbnail_ml": "ഒരു വിശ്വാസം, നാല് ജീവൻ",
+  "thumbnail_accent": [
+    "വിശ്വാസം"
+  ],
+  "cover_visual": "",
+  "series": "",
+  "twist_scene": 4,
+  "hook_voiceover": "2018, ഇടുക്കി. ഒരു വീട്ടിലെ നാലുപേരെ ദിവസങ്ങളായി ആരും കണ്ടില്ല. കാരണം ഒരു വിശ്വാസമായിരുന്നു.",
+  "scenes": [
+    {
+      "voiceover": "കമ്പകക്കാനം എന്ന മലയോര ഗ്രാമം. അച്ഛനും അമ്മയും രണ്ട് മക്കളും. വീട് പൂട്ടിക്കിടന്നു.",
+      "caption": "A QUIET HOUSE",
+      "highlight": "HOUSE",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "നാട്ടുകാർ പോലീസിനെ അറിയിച്ചു. വീടിന് പിന്നിൽ, നാലുപേരുടെയും മൃതദേഹങ്ങൾ കണ്ടെത്തി.",
+      "caption": "FOUND BEHIND IT",
+      "highlight": "FOUND",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "ഇത് ആരും മറക്കരുത്. പോലീസ് പറയുന്നത്: അച്ഛൻ മന്ത്രവാദം ചെയ്തിരുന്നു. പിടിയിലായത് അയാളുടെ പഴയ സഹായിയും ഒരു കൂട്ടാളിയും.",
+      "caption": "THE OLD ASSISTANT",
+      "highlight": "ASSISTANT",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "കാരണം? തന്റെ ശക്തി അയാൾ തട്ടിയെടുത്തു എന്ന വിശ്വാസം. പിന്നെ സ്വർണ്ണവും പണവും. ഒരു വിശ്വാസം, നാല് ജീവൻ.",
+      "caption": "ONE BELIEF",
+      "highlight": "BELIEF",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "ശക്തി, നിധി, പൂജ. ഇത്തരം വിശ്വാസങ്ങൾ ഇന്നും നമ്മുടെ ചുറ്റും ഉണ്ടോ? അതെ, ഇല്ല?",
+      "caption": "STILL AROUND?",
+      "highlight": "STILL",
+      "kicker": "",
+      "labels": []
+    }
+  ],
+  "search_ml": [
+    "കമ്പകക്കാനം കേസ്",
+    "ഇടുക്കി കൂട്ടക്കൊല",
+    "മന്ത്രവാദം"
+  ],
+  "hashtags": [
+    "Idukki",
+    "KeralaCrime",
+    "Superstition",
+    "Awareness",
+    "UnexploredTruths"
+  ],
+  "fact_check": [
+    "Source: NDTV link given by owner (headline: family of 4 killed for revenge, black magic: police). Article text NOT re-read in this session.",
+    "No names, no gore; motive given as police account.",
+    "VERIFY before posting: 'two arrested' and current court status."
+  ],
+  "sound_plan": {
+    "drone": "A",
+    "layers": [
+      {
+        "type": "heartbeat",
+        "clip": 0,
+        "at": 0.0,
+        "count": 3,
+        "gap": 0.7
+      },
+      {
+        "type": "gong",
+        "clip": 4,
+        "at": 0.4,
+        "f": 147
+      }
+    ]
+  },
+  "reach": {
+    "relatable": "superstition still around us",
+    "emotion": "surprise",
+    "useful": "superstition can turn deadly",
+    "identity": "the friend who says this is all in the past",
+    "question": "ഇന്നും ഉണ്ടോ? അതെ / ഇല്ല",
+    "curiosity": "what the belief was",
+    "score": 6
+  },
+  "instagram_caption": "Idukki, 2018: a family of four, and a belief about \"power\" 🔎\n\n2018-ൽ ഇടുക്കിയിലെ കമ്പകക്കാനത്ത് ഒരു കുടുംബത്തിലെ നാലുപേരെ ദിവസങ്ങളായി കാണാതായി. നാട്ടുകാർ അറിയിച്ചതിനെത്തുടർന്ന് പോലീസ് വീടിന് പിന്നിൽ നാലുപേരുടെയും മൃതദേഹങ്ങൾ കണ്ടെത്തി. പോലീസ് പറയുന്നത്: കുടുംബനാഥൻ മന്ത്രവാദം ചെയ്തിരുന്നു; തന്റെ 'ശക്തി' അയാൾ തട്ടിയെടുത്തു എന്ന വിശ്വാസവും സ്വർണ്ണവും പണവുമായിരുന്നു അയാളുടെ പഴയ സഹായിയുടെ ലക്ഷ്യം.\n\nIn 2018 a family of four went missing in Kambakakkanam, Idukki. Police said the motive was a belief about \"stolen power\", plus gold and cash.\n\nആ കുടുംബത്തിന് ആദരാഞ്ജലികൾ. ഞങ്ങൾ ആരുടെയും പേരോ ചിത്രമോ ഉപയോഗിക്കുന്നില്ല; കുറ്റം തീരുമാനിക്കുന്നത് കോടതിയാണ്.\n\nഇത്തരം വിശ്വാസങ്ങൾ ഇന്നും നമ്മുടെ ചുറ്റും ഉണ്ടോ? അതെ / ഇല്ല 👇\n'ഇതൊക്കെ പഴയ കാര്യം' എന്ന് പറയുന്ന ആ സുഹൃത്തിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: NDTV and other news reports (Aug 2018) citing Kerala Police · Map: NASA Blue Marble · Illustrations: animated\n\n#Idukki #KeralaCrime #Superstition #Awareness #UnexploredTruths",
+  "caption_final": "Idukki, 2018: a family of four, and a belief about \"power\" 🔎\n\n2018-ൽ ഇടുക്കിയിലെ കമ്പകക്കാനത്ത് ഒരു കുടുംബത്തിലെ നാലുപേരെ ദിവസങ്ങളായി കാണാതായി. നാട്ടുകാർ അറിയിച്ചതിനെത്തുടർന്ന് പോലീസ് വീടിന് പിന്നിൽ നാലുപേരുടെയും മൃതദേഹങ്ങൾ കണ്ടെത്തി. പോലീസ് പറയുന്നത്: കുടുംബനാഥൻ മന്ത്രവാദം ചെയ്തിരുന്നു; തന്റെ 'ശക്തി' അയാൾ തട്ടിയെടുത്തു എന്ന വിശ്വാസവും സ്വർണ്ണവും പണവുമായിരുന്നു അയാളുടെ പഴയ സഹായിയുടെ ലക്ഷ്യം.\n\nIn 2018 a family of four went missing in Kambakakkanam, Idukki. Police said the motive was a belief about \"stolen power\", plus gold and cash.\n\nആ കുടുംബത്തിന് ആദരാഞ്ജലികൾ. ഞങ്ങൾ ആരുടെയും പേരോ ചിത്രമോ ഉപയോഗിക്കുന്നില്ല; കുറ്റം തീരുമാനിക്കുന്നത് കോടതിയാണ്.\n\nഇത്തരം വിശ്വാസങ്ങൾ ഇന്നും നമ്മുടെ ചുറ്റും ഉണ്ടോ? അതെ / ഇല്ല 👇\n'ഇതൊക്കെ പഴയ കാര്യം' എന്ന് പറയുന്ന ആ സുഹൃത്തിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: NDTV and other news reports (Aug 2018) citing Kerala Police · Map: NASA Blue Marble · Illustrations: animated\n\n#Idukki #KeralaCrime #Superstition #Awareness #UnexploredTruths",
+  "planet": {
+    "tiles": [
+      {
+        "km": 16,
+        "ex": 1.0,
+        "center": {
+          "q": "Vannappuram, Idukki, Kerala",
+          "lat": 9.948,
+          "lon": 76.815
+        },
+        "pins": [
+          {
+            "en": "KAMBAKAKKANAM",
+            "ml": "കമ്പകക്കാനം",
+            "q": "Kambakakkanam, Idukki, Kerala",
+            "lat": 9.948,
+            "lon": 76.815
+          },
+          {
+            "en": "VANNAPPURAM",
+            "q": "Vannappuram, Idukki, Kerala",
+            "lat": 9.948,
+            "lon": 76.815
+          },
+          {
+            "en": "THODUPUZHA",
+            "q": "Thodupuzha, Kerala",
+            "lat": 9.8959,
+            "lon": 76.7184
+          }
+        ],
+        "name": "local",
+        "bright": 1.32
+      },
+      {
+        "name": "region",
+        "km": 70,
+        "tex": 6144,
+        "ex": 1.0,
+        "bright": 1.25,
+        "center": {
+          "q": "Kambakakkanam, Idukki, Kerala",
+          "lat": 9.9738,
+          "lon": 76.8384
+        },
+        "pins": [
+          {
+            "en": "KAMBAKAKKANAM",
+            "ml": "കമ്പകക്കാനം",
+            "q": "Kambakakkanam, Idukki, Kerala",
+            "lat": 9.948,
+            "lon": 76.815
+          },
+          {
+            "en": "THODUPUZHA",
+            "q": "Thodupuzha, Kerala",
+            "lat": 9.8959,
+            "lon": 76.7184
+          }
+        ]
+      }
+    ]
+  }
+}

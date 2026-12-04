@@ -177,6 +177,26 @@
             "lon": 76.787
           }
         ]
+      },
+      {
+        "name": "region",
+        "km": 70,
+        "tex": 6144,
+        "ex": 1.0,
+        "center": {
+          "q": "Elanthoor, Pathanamthitta, Kerala",
+          "lat": 9.2886,
+          "lon": 76.7211
+        },
+        "pins": [
+          {
+            "en": "ELANTHOOR",
+            "ml": "എലന്തൂർ",
+            "q": "Elanthoor, Pathanamthitta, Kerala",
+            "lat": 9.2886,
+            "lon": 76.7211
+          }
+        ]
       }
     ]
   }

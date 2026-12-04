@@ -12,6 +12,8 @@
 //   PLANET.stats(g, t, [{label: 'BY ROAD', value: '≈1-1.5 HR'}, ...], {at, y, caption})
 //   PLANET.big(g, t, '≈40-50 KM ON FOOT', {at, y, accent: ['KM']})
 //   PLANET.source(g, 'OSRM / OPENSTREETMAP · KERALA TOURISM', {y})
+//   PLANET.note(g, t, "1 LINE SHOWN ALONG TODAY'S ROAD · ROUTE APPROXIMATE", {at, y})   small monospace strip
+//   Look (explain.the.planet): warm hazy sky + fog, golden low sun, dashed white routes (paths: [{i, dash: false}] for a glowing tube)
 //   PLANET.clock(g, t, {time: '1:30 PM', hour: 13.5, label: 'FOREST CHECK POST', at, y})
 //   PLANET.photo(g, t, draw(q, w, h), 'VAVAR MOSQUE, ERUMELI', {at, x, y, w, h, rot})   our own illustration on a card
 //   PLANET.cta(g, t, 'BUS OR FOREST PATH?', 'COMMENT 👇', {at})
@@ -36,16 +38,20 @@ const PLANET = (() => {
     for (let i = 0; i < hw * hh; i++) Hm[i] = (d[i * 4] * 256 + d[i * 4 + 1]) / 65535 * PL.zmax_km * EX;
     const gl = document.createElement('canvas'); gl.width = W; gl.height = H;
     const r = new THREE.WebGLRenderer({canvas: gl, antialias: true, preserveDrawingBuffer: true}); r.setPixelRatio(1); r.setSize(W, H, false); r.outputEncoding = THREE.sRGBEncoding;
-    const sc = new THREE.Scene(); sc.background = new THREE.Color(0x0c1520); sc.fog = new THREE.Fog(0x22303c, 20, 90);
+    const sc = new THREE.Scene();
+    // explain.the.planet look: warm hazy daylight sky; distant land fades into it, so tile edges never show
+    const sky = document.createElement('canvas'); sky.width = 4; sky.height = 256; const skx = sky.getContext('2d'), sg = skx.createLinearGradient(0, 0, 0, 256);
+    sg.addColorStop(0, '#3f6f99'); sg.addColorStop(0.5, '#9db8c8'); sg.addColorStop(1, '#dcd4bf'); skx.fillStyle = sg; skx.fillRect(0, 0, 4, 256);
+    sc.background = new THREE.CanvasTexture(sky); sc.fog = new THREE.Fog(0xdcd2bb, 20, 90);
     const img = document.getElementById('pl_sat'), tex = new THREE.Texture(img); tex.needsUpdate = true; tex.encoding = THREE.sRGBEncoding;
     tex.anisotropy = r.capabilities.getMaxAnisotropy(); tex.minFilter = THREE.LinearMipmapLinearFilter;
     const gw = (B[2] - B[0]) * G.KX, gh = (B[3] - B[1]) * G.KY;
     const pg = new THREE.PlaneGeometry(gw, gh, hw - 1, hh - 1); pg.rotateX(-Math.PI / 2);
     const pos = pg.attributes.position; for (let i = 0; i < pos.count; i++) pos.setY(i, Hm[i]); pg.computeVertexNormals();
     const mat = new THREE.MeshLambertMaterial({map: tex}); const mesh = new THREE.Mesh(pg, mat); sc.add(mesh);
-    const skirt = new THREE.Mesh(new THREE.PlaneGeometry(3000, 3000), new THREE.MeshBasicMaterial({color: 0x10222e})); skirt.rotation.x = -Math.PI / 2; skirt.position.y = -0.3; sc.add(skirt);
-    const amb = new THREE.HemisphereLight(0xdfeaff, 0x2a2418, 0.95); sc.add(amb);
-    const sun = new THREE.DirectionalLight(0xfff1dc, 0.55); sun.position.set(-40, 30, -25); sc.add(sun);
+    const skirt = new THREE.Mesh(new THREE.PlaneGeometry(3000, 3000), new THREE.MeshBasicMaterial({color: 0xdcd2bb})); skirt.rotation.x = -Math.PI / 2; skirt.position.y = -0.3; sc.add(skirt);
+    const amb = new THREE.HemisphereLight(0xe8f0ff, 0x3a3020, 0.78); sc.add(amb);
+    const sun = new THREE.DirectionalLight(0xffe0b0, 0.95); sun.position.set(-50, 22, -30); sc.add(sun);
     const cam = new THREE.PerspectiveCamera(34, W / H, 0.02, 3000);
     // soft cloud sprites (drei <Cloud>-like), drifting with t
     const cc = document.createElement('canvas'); cc.width = cc.height = 256; const cx = cc.getContext('2d'), rr = srand(5);
@@ -103,19 +109,21 @@ const PLANET = (() => {
     cam.position.set(c.tgt.x + c.dist * Math.cos(pr) * Math.sin(yw), c.tgt.y + c.dist * Math.sin(pr), c.tgt.z + c.dist * Math.cos(pr) * Math.cos(yw));
     cam.near = Math.max(0.02, c.dist * 0.08); cam.far = c.dist * 40 + 200;   // depth range follows height: no flicker with the backdrop when high up
     cam.lookAt(c.tgt); cam.setViewOffset(W, H, 0, shot.yShift ?? -60, W, H); cam.updateProjectionMatrix();
-    S.sc.fog.near = c.dist * 1.6; S.sc.fog.far = c.dist * (6 - 3 * (shot.haze || 0));
+    S.sc.fog.near = c.dist * 1.3; S.sc.fog.far = c.dist * (4.2 - 2 * (shot.haze || 0));
     // routes drawing themselves on
     const on = {}; for (const d of (shot.paths || [])) on[d.i] = d;
     S.paths.forEach((P, i) => {
       const d = on[i]; if (!d) { P.core.visible = P.glow.visible = P.dot.visible = false; return; }
       const k = cl((t - (d.at || 0)) / (d.dur || 1.6)), f = (d.from || 0) + ((d.to ?? 1) - (d.from || 0)) * io(k);
-      const cnt = Math.floor(P.n * f / 36) * 36; P.core.visible = P.glow.visible = cnt > 0;
+      const cnt = Math.floor(P.n * f / 36) * 36; P.core.visible = P.glow.visible = cnt > 0 && !(d.dash ?? shot.dash ?? true); P.f = f;
       P.core.geometry.setDrawRange(0, cnt); P.glow.geometry.setDrawRange(0, cnt);
       P.glow.material.opacity = 0.28 + 0.08 * Math.sin(t * 3 + i);
       const m = shot.marker && shot.marker.i === i ? shot.marker : null;
       if (m) { const mk = cl((t - (m.at ?? d.at ?? 0)) / (m.dur || d.dur || 1.6)); P.dot.visible = true; P.dot.position.copy(P.curve.getPointAt(cl((d.from || 0) + ((d.to ?? 1) - (d.from || 0)) * io(mk)))); P.dot.position.y += 0.05; P.dot.scale.setScalar(c.dist / 9); }
       else P.dot.visible = false;
     });
+    // dashed white routes on top
+    S.dashes = (shot.paths || []).filter(d => (d.dash ?? shot.dash ?? true)).map(d => d.i);
     // clouds drift across the valleys
     const dens = shot.clouds ?? 1;
     S.clouds.forEach((s, i) => { const u = s.userData; s.visible = i < 46 * dens; s.position.set(((u.x + t * u.v + S.gw) % (S.gw * 1.3)) - S.gw * 0.65, u.y, u.z); s.material.opacity = 0.22 * (1 - 0.6 * (shot.night || 0)); });
@@ -123,11 +131,18 @@ const PLANET = (() => {
     S.mat.color.setRGB(1 - 0.55 * nt, 1 - 0.5 * nt, 1 - 0.25 * nt);
     S.r.render(S.sc, cam);
     g.fillStyle = '#0c1520'; g.fillRect(0, 0, W, H);
-    g.filter = `brightness(${(PL.bright ?? 1.08) - 0.25 * nt}) contrast(1.08) saturate(${1.15 - 0.4 * nt})`; g.drawImage(S.gl, 0, 0); g.filter = 'none';
+    g.filter = `brightness(${(PL.bright ?? 1.16) - 0.25 * nt}) contrast(1.05) saturate(${1.14 - 0.4 * nt}) sepia(0.04)`; g.drawImage(S.gl, 0, 0); g.filter = 'none';
+    g.save(); g.globalCompositeOperation = 'soft-light'; g.fillStyle = 'rgba(255,200,130,0.18)'; g.fillRect(0, 0, W, H); g.restore();
     if (nt > 0) { g.fillStyle = `rgba(14,30,70,${0.35 * nt})`; g.fillRect(0, 0, W, H); }
     // explain.the.planet vignette: dark top and bottom for the text
-    const vg = g.createLinearGradient(0, 0, 0, H); vg.addColorStop(0, 'rgba(4,8,14,0.62)'); vg.addColorStop(0.22, 'rgba(4,8,14,0.05)'); vg.addColorStop(0.62, 'rgba(4,8,14,0.05)'); vg.addColorStop(1, 'rgba(4,8,14,0.78)');
+    const vg = g.createLinearGradient(0, 0, 0, H); vg.addColorStop(0, 'rgba(4,8,14,0.38)'); vg.addColorStop(0.22, 'rgba(4,8,14,0.0)'); vg.addColorStop(0.62, 'rgba(4,8,14,0.05)'); vg.addColorStop(1, 'rgba(4,8,14,0.78)');
     g.fillStyle = vg; g.fillRect(0, 0, W, H);
+    for (const i of (S.dashes || [])) { const P = S.paths[i]; if (!P || !(P.f > 0)) continue; const n = 260, pts = [];
+      for (let k = 0; k <= n * P.f; k++) { const v = P.curve.getPointAt(Math.min(1, k / n)).clone(); v.y += 0.02; const q = v.project(S.cam); if (q.z < 1) pts.push([(q.x + 1) / 2 * W, (1 - q.y) / 2 * H]); }
+      if (pts.length < 2) continue; g.save(); g.lineCap = 'round'; g.lineJoin = 'round';
+      g.strokeStyle = 'rgba(0,0,0,0.45)'; g.lineWidth = 11; g.setLineDash([2, 22]); g.beginPath(); pts.forEach((p, k) => k ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1])); g.stroke();
+      g.strokeStyle = '#ffffff'; g.lineWidth = 6; g.setLineDash([16, 12]); g.lineDashOffset = -t * 40; g.beginPath(); pts.forEach((p, k) => k ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1])); g.stroke();
+      const e = pts[pts.length - 1]; g.setLineDash([]); g.fillStyle = '#fff'; g.beginPath(); g.arc(e[0], e[1], 10, 0, 6.283); g.fill(); g.restore(); }
     for (const p of (shot.pins || [])) { const o = typeof p === 'string' ? {en: p} : p, P = findPin(o.en); if (!P) continue; pin(g, P.lat, P.lon, o.label || P.en, cl((t - (o.at || 0)) / 0.35)); }
     return c;
   }
@@ -154,7 +169,7 @@ const PLANET = (() => {
     const widths = ws.map(w => g.measureText(w).width + gap()), total = widths.reduce((a, b) => a + b, 0) - gap();
     let cx = align === 'center' ? x - total / 2 : x;
     ws.forEach((w, i) => { const wk = cl(k * ws.length - i); if (wk > 0) {
-      g.globalAlpha = wk; g.shadowColor = 'rgba(0,0,0,0.65)'; g.shadowBlur = 22; g.fillStyle = (accent || []).some(a => w.replace(/[^\wഀ-ൿ≈→-]/g, '').toUpperCase() === a.toUpperCase()) ? ORANGE : '#fff';
+      g.globalAlpha = wk; g.shadowColor = 'rgba(0,0,0,0.65)'; g.shadowBlur = 22; g.fillStyle = (accent || []).some(a => w.replace(/[^\wഀ-ൿ≈→-]/g, '').toUpperCase() === a.toUpperCase()) ? YELLOW : '#fff';
       g.fillText(w, cx, y + (1 - eo(wk)) * 26); } cx += widths[i]; });
     g.restore();
   }
@@ -172,10 +187,14 @@ const PLANET = (() => {
     g.restore();
   }
   function source(g, text, o = {}) {
-    const y = o.y || 1210; g.save(); g.font = '700 22px Inter, monospace'; const tw = g.measureText(text).width, tag = 'SOURCE', gw = g.measureText(tag).width + 26, w = gw + tw + 30, x = W / 2 - w / 2;
+    const y = o.y || 1210; g.save(); g.font = '700 22px "JetBrains Mono", "DejaVu Sans Mono", monospace'; text = text.toUpperCase(); const tw = g.measureText(text).width, tag = 'SOURCE', gw = g.measureText(tag).width + 26, w = gw + tw + 30, x = W / 2 - w / 2;
     g.fillStyle = INK; g.beginPath(); g.roundRect(x, y, w, 38, 6); g.fill(); g.fillStyle = ORANGE; g.beginPath(); g.roundRect(x, y, gw, 38, 6); g.fill();
     g.fillStyle = '#10151c'; g.textBaseline = 'middle'; g.fillText(tag, x + 13, y + 20); g.fillStyle = '#fff'; g.fillText(text, x + gw + 15, y + 20); g.restore();
   }
+  // small monospace caption strip, e.g. "1 LINE SHOWN ALONG TODAY'S ROAD · ROUTE APPROXIMATE"
+  function note(g, t, text, o = {}) { const k = cl((t - (o.at || 0)) / 0.4); if (k <= 0) return; const y = o.y || 1160; g.save(); g.globalAlpha = k;
+    g.font = '700 21px "JetBrains Mono", "DejaVu Sans Mono", monospace'; const tx = text.toUpperCase().split('').join(String.fromCharCode(8202)), w = g.measureText(tx).width + 28;
+    g.fillStyle = 'rgba(0,0,0,0.82)'; g.fillRect(W / 2 - w / 2, y, w, 34); g.fillStyle = '#fff'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(tx, W / 2, y + 18); g.restore(); }
   function clock(g, t, o = {}) {
     const k = eo(cl((t - (o.at || 0)) / 0.45)); if (k <= 0) return; const w = 700, h = 190, x = W / 2 - w / 2, y = (o.y || 620) + (1 - k) * 30;
     g.save(); g.globalAlpha = k; g.fillStyle = INK; g.strokeStyle = 'rgba(255,255,255,0.3)'; g.lineWidth = 2; g.beginPath(); g.roundRect(x, y, w, h, 20); g.fill(); g.stroke();
@@ -198,5 +217,5 @@ const PLANET = (() => {
     g.fillStyle = '#111'; let cf = 32; g.font = `800 ${cf}px Inter, Noto`; while (cf > 16 && g.measureText(caption.toUpperCase()).width > w) { cf -= 2; g.font = `800 ${cf}px Inter, Noto`; } g.textAlign = 'center'; g.fillText(caption.toUpperCase(), 0, h / 2 + 50); g.restore();
   }
   function cta(g, t, line1, line2, o = {}) { const k = cl((t - (o.at || 0)) / 0.5); if (k <= 0) return; words(g, line1.toUpperCase(), o.accent, W / 2, o.y || 560, 84, k); if (line2) words(g, line2.toUpperCase(), [], W / 2, (o.y || 560) + 96, 64, cl(k * 1.4 - 0.4)); }
-  return {frame: (g, t, s) => { t_now = t; return frame(g, t, s); }, title, big, stats, source, clock, photo, cta, chip, ORANGE, YELLOW};
+  return {frame: (g, t, s) => { t_now = t; return frame(g, t, s); }, title, big, stats, source, note, clock, photo, cta, chip, ORANGE, YELLOW};
 })();
