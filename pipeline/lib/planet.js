@@ -43,7 +43,7 @@ const PLANET = (() => {
     const pg = new THREE.PlaneGeometry(gw, gh, hw - 1, hh - 1); pg.rotateX(-Math.PI / 2);
     const pos = pg.attributes.position; for (let i = 0; i < pos.count; i++) pos.setY(i, Hm[i]); pg.computeVertexNormals();
     const mat = new THREE.MeshLambertMaterial({map: tex}); const mesh = new THREE.Mesh(pg, mat); sc.add(mesh);
-    const skirt = new THREE.Mesh(new THREE.PlaneGeometry(3000, 3000), new THREE.MeshBasicMaterial({color: 0x10222e})); skirt.rotation.x = -Math.PI / 2; skirt.position.y = -0.02; sc.add(skirt);
+    const skirt = new THREE.Mesh(new THREE.PlaneGeometry(3000, 3000), new THREE.MeshBasicMaterial({color: 0x10222e})); skirt.rotation.x = -Math.PI / 2; skirt.position.y = -0.3; sc.add(skirt);
     const amb = new THREE.HemisphereLight(0xdfeaff, 0x2a2418, 0.95); sc.add(amb);
     const sun = new THREE.DirectionalLight(0xfff1dc, 0.55); sun.position.set(-40, 30, -25); sc.add(sun);
     const cam = new THREE.PerspectiveCamera(34, W / H, 0.02, 3000);
@@ -101,6 +101,7 @@ const PLANET = (() => {
     const keys = shot.cam || [{t: 0, at: [(PL.b[1] + PL.b[3]) / 2, (PL.b[0] + PL.b[2]) / 2], dist: 14, pitch: 50, yaw: -8}, {t: DURATION, at: [(PL.b[1] + PL.b[3]) / 2, (PL.b[0] + PL.b[2]) / 2], dist: 12, pitch: 46, yaw: 6}];
     const c = camAt(keys, t), pr = c.pitch * Math.PI / 180, yw = c.yaw * Math.PI / 180, cam = S.cam;
     cam.position.set(c.tgt.x + c.dist * Math.cos(pr) * Math.sin(yw), c.tgt.y + c.dist * Math.sin(pr), c.tgt.z + c.dist * Math.cos(pr) * Math.cos(yw));
+    cam.near = Math.max(0.02, c.dist * 0.08); cam.far = c.dist * 40 + 200;   // depth range follows height: no flicker with the backdrop when high up
     cam.lookAt(c.tgt); cam.setViewOffset(W, H, 0, shot.yShift ?? -60, W, H); cam.updateProjectionMatrix();
     S.sc.fog.near = c.dist * 1.6; S.sc.fog.far = c.dist * (6 - 3 * (shot.haze || 0));
     // routes drawing themselves on
