@@ -70,6 +70,8 @@ def build_reel(topic: dict, script: dict, folder: Path, codes: list[str] | None 
     elif script.get("voice_provider") == "auto" and config.GEMINI_API_KEY and _try_gemini(script, scenes, work):
         provider = "gemini"                                  # same Gemini voice as the past reels
     elif script.get("voice_provider") in ("edge", "auto"):  # free Microsoft Malayalam voice (Midhun), no quota
+        if script.get("voice_provider") == "auto":
+            script["_voice_fallback"] = True                   # owner's rule: still build the video; narration.txt goes with it
         voice = dict(config.EDGE_VOICE_POOL[0], provider="edge")
         for i, s in enumerate(scenes):
             media.generate_voice(s["voiceover"], work / f"voice_{i}.mp3", voice["id"], provider="edge")
@@ -90,11 +92,18 @@ def build_reel(topic: dict, script: dict, folder: Path, codes: list[str] | None 
             media.gemini_narration([s["voiceover"] for s in scenes], [work / f"voice_{i}.mp3" for i in range(len(scenes))], voice["id"])
             print("  whole narration recorded in one Gemini take")
         except Exception as e:
-            if "daily" in str(e).lower():
-                raise RuntimeError("Gemini's free daily voice limit is used up; this reel will be voiced after the daily reset") from e
-            print(f"  one-take recording couldn't be split ({str(e)[:100]}); recording line by line with {voice['name']}")
-            for i, s in enumerate(scenes):
-                media.generate_voice(s["voiceover"], work / f"voice_{i}.mp3", voice["id"], provider="gemini")
+            if "daily" in str(e).lower() or "limit" in str(e).lower():
+                # Owner's rule: a voice limit never stops a reel. Build it with the free Microsoft voice
+                # and attach narration.txt so the owner can record and mix their own voice if they want.
+                print("  Gemini daily voice limit used up; building the video anyway with Microsoft Midhun (narration.txt attached)")
+                voice = dict(config.EDGE_VOICE_POOL[0], provider="edge")
+                for i, s in enumerate(scenes):
+                    media.generate_voice(s["voiceover"], work / f"voice_{i}.mp3", voice["id"], provider="edge")
+                provider = "edge"; script["_voice_fallback"] = True
+            else:
+                print(f"  one-take recording couldn't be split ({str(e)[:100]}); recording line by line with {voice['name']}")
+                for i, s in enumerate(scenes):
+                    media.generate_voice(s["voiceover"], work / f"voice_{i}.mp3", voice["id"], provider="gemini")
     else:
         for i, s in enumerate(scenes):
             if i == 0 and provider == "elevenlabs":
@@ -217,6 +226,13 @@ def build_reel(topic: dict, script: dict, folder: Path, codes: list[str] | None 
     except Exception as e:
         print(f"  thumbnail failed ({e}); the first frame will be used as cover")
     (folder / "caption.txt").write_text(script["instagram_caption"], encoding="utf-8")
+    # narration text always travels with the reel (owner records/mixes it when the voice was a fallback)
+    nar = ["NEEDS YOUR VOICE: the AI voice limit was reached, so this video uses the free Microsoft voice. Record the lines below and mix them in if you prefer.\n"
+           if script.get("_voice_fallback") else "", f"[Hook]\n{script.get('hook_voiceover', '')}\n"]
+    nar += [f"[Scene {i}]  on screen: {sc.get('caption', '')}\n{sc.get('voiceover', '')}\n" for i, sc in enumerate(script.get("scenes", []), 1)]
+    (folder / "narration.txt").write_text("\n".join(x for x in nar if x), encoding="utf-8")
+    if script.get("_voice_fallback"):
+        (folder / "NEEDS-VOICE").write_text("voice fallback\n")
     review = [f"## {topic['title']}  [{topic['category']}]", "",
               f"**Angle:** {topic.get('angle', '')}", "", "### Check these claims"]
     review += [f"- {c}" for c in script.get("fact_check", [])]

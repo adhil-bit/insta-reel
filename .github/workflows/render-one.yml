@@ -103,8 +103,10 @@ jobs:
             files=("$dir/reel.mp4" "$dir/cover.jpg" "$dir/caption.txt" output/render-log.txt)
             [ -f "$dir/thumbnail.jpg" ] && files+=("$dir/thumbnail.jpg")
             [ -f "$dir/script.json" ] && files+=("$dir/script.json")
+            [ -f "$dir/narration.txt" ] && files+=("$dir/narration.txt")
+            TITLE="$REEL"; [ -f "$dir/NEEDS-VOICE" ] && TITLE="$REEL · NEEDS VOICE (narration.txt attached)"
             gh release delete "$REEL" --yes --cleanup-tag 2>/dev/null || true
-            gh release create "$REEL" "${files[@]}" --title "$REEL" --notes-file "$dir/review.md"
+            gh release create "$REEL" "${files[@]}" --title "$TITLE" --notes-file "$dir/review.md"
           done < output/rendered.txt
 
       - name: Telegram alert (render)
