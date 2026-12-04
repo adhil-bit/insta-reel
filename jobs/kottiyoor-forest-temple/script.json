@@ -1,0 +1,140 @@
+{
+  "priority": 0,
+  "post_on": "2099-01-01",
+  "template": "explainer",
+  "style": "naadu",
+  "account": "1",
+  "category": "HISTORY",
+  "english_sub": "KANNUR · BAVALI RIVER",
+  "opening": {
+    "type": "none"
+  },
+  "design": "planet",
+  "topic": {
+    "title": "Kottiyoor: the forest temple",
+    "category": "HISTORY",
+    "angle": "Akkare Kottiyoor has no permanent building; it exists only for the ~27-day Vaisakha festival, then returns to the forest.",
+    "key_facts": [
+      "Kottiyoor, Kannur district, on the Bavali river: Ikkare (permanent) and Akkare (festival-only) Kottiyoor.",
+      "Akkare Kottiyoor shrine built of thatch and bamboo for the Vaisakha Mahotsavam.",
+      "Festival around 27-28 days in May-June; draws lakhs of devotees."
+    ],
+    "sources": [
+      "Kerala Tourism; Malabar Devaswom; news reports"
+    ]
+  },
+  "planet": {
+    "km": 60,
+    "tex": 6144,
+    "ex": 1.15,
+    "center": {
+      "q": "Kottiyoor, Kannur, Kerala",
+      "lat": 11.875,
+      "lon": 75.86
+    },
+    "pins": [
+      {
+        "en": "KOTTIYOOR",
+        "q": "Kottiyoor, Kannur, Kerala",
+        "lat": 11.875,
+        "lon": 75.86
+      },
+      {
+        "en": "KANNUR",
+        "q": "Kannur, Kerala",
+        "lat": 11.8745,
+        "lon": 75.3704
+      }
+    ]
+  },
+  "headline": [
+    "27 DAYS",
+    "A YEAR"
+  ],
+  "accent_words": [
+    "27"
+  ],
+  "thumbnail_ml": "വർഷത്തിൽ 27 ദിവസം മാത്രം തുറക്കുന്ന ക്ഷേത്രം",
+  "thumbnail_accent": [
+    "27"
+  ],
+  "cover_visual": "",
+  "series": "",
+  "twist_scene": 3,
+  "hook_voiceover": "വർഷത്തിൽ 27 ദിവസം മാത്രം തുറക്കുന്ന ഒരു ക്ഷേത്രം. അതും കാടിനുള്ളിൽ, പുഴയുടെ അക്കരെ.",
+  "scenes": [
+    {
+      "voiceover": "കണ്ണൂരിലെ കൊട്ടിയൂർ. ബാവലിപ്പുഴയുടെ രണ്ട് കരകളിലായി രണ്ട് ക്ഷേത്രങ്ങൾ. ഇക്കരെ കൊട്ടിയൂരും, അക്കരെ കൊട്ടിയൂരും.",
+      "caption": "TWO BANKS, TWO TEMPLES",
+      "highlight": "TWO",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "അക്കരെ കൊട്ടിയൂരിന് സ്ഥിരം കെട്ടിടമില്ല. ഉത്സവത്തിന് ഓലയും മുളയും കൊണ്ട് ഒരു താൽക്കാലിക ശ്രീകോവിൽ ഉയരും.",
+      "caption": "NO PERMANENT BUILDING",
+      "highlight": "PERMANENT",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "ഇത് അറിയാമോ? ഉത്സവം കഴിഞ്ഞാൽ, അടുത്ത വർഷം വരെ ആ സ്ഥലം വീണ്ടും കാടിന് വിട്ടുകൊടുക്കും.",
+      "caption": "BACK TO THE FOREST",
+      "highlight": "FOREST",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "മെയ്, ജൂൺ മാസങ്ങളിൽ, മഴയുടെ തുടക്കത്തിൽ, ലക്ഷക്കണക്കിന് ഭക്തർ പുഴ കടന്ന് എത്തുന്നു.",
+      "caption": "LAKHS CROSS THE RIVER",
+      "highlight": "RIVER",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "വർഷത്തിൽ 27 ദിവസം മാത്രം. നിങ്ങൾ കൊട്ടിയൂരിൽ പോയിട്ടുണ്ടോ? അതെ, ഇല്ല?",
+      "caption": "BEEN TO KOTTIYOOR?",
+      "highlight": "KOTTIYOOR?",
+      "kicker": "",
+      "labels": []
+    }
+  ],
+  "search_ml": [
+    "കൊട്ടിയൂർ",
+    "വൈശാഖ മഹോത്സവം",
+    "അക്കരെ കൊട്ടിയൂർ"
+  ],
+  "hashtags": [
+    "Kottiyoor",
+    "Kannur",
+    "KeralaTemples",
+    "UnexploredTruths",
+    "NorthMalabar"
+  ],
+  "fact_check": [
+    "VERIFY before posting: festival length (27 or 28 days) for the coming season.",
+    "Bavali river and the two shrines: Kerala Tourism / Malabar Devaswom."
+  ],
+  "sound_plan": {
+    "drone": "A",
+    "layers": [
+      {
+        "type": "gong",
+        "clip": 3,
+        "at": 0.3,
+        "f": 147
+      }
+    ]
+  },
+  "reach": {
+    "relatable": "temple trips with family",
+    "emotion": "surprise",
+    "useful": "when the festival happens",
+    "identity": "the friend who plans temple trips",
+    "question": "കൊട്ടിയൂരിൽ പോയിട്ടുണ്ടോ?",
+    "curiosity": "which temple opens 27 days",
+    "score": 6
+  },
+  "instagram_caption": "വർഷത്തിൽ 27 ദിവസം മാത്രം തുറക്കുന്ന ക്ഷേത്രം 🌿\nA temple in Kerala that opens only about 27 days a year\n\nകണ്ണൂരിലെ കൊട്ടിയൂരിൽ ബാവലിപ്പുഴയുടെ രണ്ട് കരകളിലായി രണ്ട് ക്ഷേത്രങ്ങൾ: ഇക്കരെ കൊട്ടിയൂരും അക്കരെ കൊട്ടിയൂരും. അക്കരെ കൊട്ടിയൂരിന് സ്ഥിരം കെട്ടിടമില്ല; വൈശാഖ മഹോത്സവത്തിന് ഓലയും മുളയും കൊണ്ട് താൽക്കാലിക ശ്രീകോവിൽ ഉയരും. ഉത്സവം കഴിഞ്ഞാൽ ആ സ്ഥലം വീണ്ടും കാടിന്.\nAt Kottiyoor in Kannur, two temples face each other across the Bavali river. Akkare Kottiyoor has no permanent building: a thatch-and-bamboo shrine goes up for the Vaisakha festival (May–June), then the forest takes the site back.\n\nനിങ്ങൾ കൊട്ടിയൂരിൽ പോയിട്ടുണ്ടോ? അതെ / ഇല്ല 👇\nHave you been? Send this to the friend who plans every temple trip 📩\n\nSources: Kerala Tourism · Malabar temple records · news reports · Map: Copernicus Sentinel-2, Copernicus DEM, © OpenStreetMap\n\n#Kottiyoor #Kannur #KeralaTemples #UnexploredTruths #NorthMalabar",
+  "caption_final": "വർഷത്തിൽ 27 ദിവസം മാത്രം തുറക്കുന്ന ക്ഷേത്രം 🌿\nA temple in Kerala that opens only about 27 days a year\n\nകണ്ണൂരിലെ കൊട്ടിയൂരിൽ ബാവലിപ്പുഴയുടെ രണ്ട് കരകളിലായി രണ്ട് ക്ഷേത്രങ്ങൾ: ഇക്കരെ കൊട്ടിയൂരും അക്കരെ കൊട്ടിയൂരും. അക്കരെ കൊട്ടിയൂരിന് സ്ഥിരം കെട്ടിടമില്ല; വൈശാഖ മഹോത്സവത്തിന് ഓലയും മുളയും കൊണ്ട് താൽക്കാലിക ശ്രീകോവിൽ ഉയരും. ഉത്സവം കഴിഞ്ഞാൽ ആ സ്ഥലം വീണ്ടും കാടിന്.\nAt Kottiyoor in Kannur, two temples face each other across the Bavali river. Akkare Kottiyoor has no permanent building: a thatch-and-bamboo shrine goes up for the Vaisakha festival (May–June), then the forest takes the site back.\n\nനിങ്ങൾ കൊട്ടിയൂരിൽ പോയിട്ടുണ്ടോ? അതെ / ഇല്ല 👇\nHave you been? Send this to the friend who plans every temple trip 📩\n\nSources: Kerala Tourism · Malabar temple records · news reports · Map: Copernicus Sentinel-2, Copernicus DEM, © OpenStreetMap\n\n#Kottiyoor #Kannur #KeralaTemples #UnexploredTruths #NorthMalabar"
+}

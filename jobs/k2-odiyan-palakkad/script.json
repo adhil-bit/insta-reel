@@ -1,0 +1,136 @@
+{
+  "priority": 0,
+  "post_on": "2099-01-01",
+  "template": "explainer",
+  "style": "naadu",
+  "account": "2",
+  "category": "PSYCHOLOGY",
+  "english_sub": "AGENT DETECTION",
+  "opening": {
+    "type": "none"
+  },
+  "design": "planet",
+  "topic": {
+    "title": "ഒടിയൻ: ഇരുട്ടിലെ രൂപങ്ങൾ",
+    "category": "PSYCHOLOGY",
+    "angle": "Odiyan legends of Palakkad/Valluvanad: shape-shifters at night; told mostly before electricity. Truth: hyperactive agent detection.",
+    "key_facts": [
+      "Odiyan: folklore of Palakkad and Valluvanad, men said to shape-shift into animals at night.",
+      "Stories were common before rural electrification.",
+      "Agent detection: under ambiguity the brain over-detects agents, a bias thought to have survival value."
+    ],
+    "sources": [
+      "Kerala folklore",
+      "Cognitive science of religion (agent detection)"
+    ]
+  },
+  "planet": {
+    "km": 60,
+    "tex": 6144,
+    "ex": 1.15,
+    "center": {
+      "q": "Palakkad, Kerala",
+      "lat": 10.7867,
+      "lon": 76.6548
+    },
+    "pins": [
+      {
+        "en": "PALAKKAD",
+        "q": "Palakkad, Kerala",
+        "lat": 10.7867,
+        "lon": 76.6548
+      }
+    ]
+  },
+  "headline": [
+    "ഒടിയൻ",
+    "കഥകൾ"
+  ],
+  "accent_words": [
+    "ഒടിയൻ"
+  ],
+  "thumbnail_ml": "ഇരുട്ടിൽ കണ്ട ആ രൂപം ഒടിയനായിരുന്നോ?",
+  "thumbnail_accent": [
+    "ഒടിയനായിരുന്നോ?"
+  ],
+  "cover_visual": "",
+  "series": "സത്യം #21",
+  "twist_scene": 3,
+  "hook_voiceover": "രാത്രി ഇരുട്ടിൽ, ഒരു കാള. അടുത്തു ചെന്നപ്പോൾ, അത് ഒരു മനുഷ്യൻ. ഒടിയൻ കഥകൾ കേട്ടിട്ടുണ്ടോ?",
+  "scenes": [
+    {
+      "voiceover": "പാലക്കാട്ടെയും വള്ളുവനാട്ടെയും പഴയ കഥകളിൽ, ഒടിയൻ രാത്രിയിൽ മൃഗമായി രൂപം മാറുമായിരുന്നു. കാളയായി, പൂച്ചയായി.",
+      "caption": "ഒടിയൻ",
+      "highlight": "ഒടിയൻ",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "വൈദ്യുതി വരുന്നതിന് മുമ്പ്, വയലിലെ ഇരുട്ടിലൂടെ ഒറ്റയ്ക്ക് നടന്നവരാണ് ഈ കഥകൾ കൂടുതലും പറഞ്ഞത്.",
+      "caption": "വൈദ്യുതിക്ക് മുമ്പ്",
+      "highlight": "വൈദ്യുതിക്ക്",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "സത്യം: ഇരുട്ടിൽ കണ്ണിന് വിവരം കുറയുമ്പോൾ, ബാക്കി മനസ്സ് നിറയ്ക്കും. ഒരു നിഴൽ, ഒരു ജീവിയായി തോന്നും.",
+      "caption": "മനസ്സ് നിറയ്ക്കും",
+      "highlight": "മനസ്സ്",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "അപകടം ഉണ്ടെന്ന് കരുതി ഓടിയവർ രക്ഷപ്പെട്ടു. അതുകൊണ്ട് ഇന്നും നമ്മുടെ തലച്ചോർ, ആദ്യം ഭയപ്പെടും. പിന്നെ ചിന്തിക്കും.",
+      "caption": "ആദ്യം ഭയം",
+      "highlight": "ഭയം",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "വൈദ്യുതി വന്നപ്പോൾ ഒടിയൻ കഥകളും കുറഞ്ഞു. നിങ്ങളുടെ നാട്ടിൽ ഒടിയൻ കഥ ഉണ്ടായിരുന്നോ?",
+      "caption": "നിങ്ങളുടെ നാട്ടിൽ?",
+      "highlight": "നാട്ടിൽ",
+      "kicker": "",
+      "labels": []
+    }
+  ],
+  "search_ml": [
+    "ഒടിയൻ",
+    "ഒടിയൻ കഥ",
+    "പാലക്കാട്"
+  ],
+  "hashtags": [
+    "KathayumSathyangalum",
+    "Odiyan",
+    "Palakkad",
+    "Psychology",
+    "MalayalamReels"
+  ],
+  "fact_check": [
+    "Folklore presented as stories, not fact.",
+    "Agent detection: Barrett (2000) and later work; framed as a widely discussed idea."
+  ],
+  "sound_plan": {
+    "drone": "A",
+    "layers": [
+      {
+        "type": "gong",
+        "clip": 3,
+        "at": 0.3,
+        "f": 147
+      }
+    ]
+  },
+  "reach": {
+    "relatable": "grandmother's ghost stories",
+    "emotion": "nostalgia",
+    "useful": "why we fear the dark",
+    "identity": "the friend who remembers grandma's Odiyan stories",
+    "question": "നാട്ടിൽ ഒടിയൻ കഥ ഉണ്ടായിരുന്നോ?",
+    "curiosity": "bull turns into a man",
+    "score": 7
+  },
+  "instagram_caption": "രാത്രി ഇരുട്ടിൽ ഒരു കാള... അടുത്തു ചെന്നപ്പോൾ ഒരു മനുഷ്യൻ 🌑\n\nപാലക്കാട്ടെയും വള്ളുവനാട്ടെയും പഴയ കഥകളിൽ, ഒടിയൻ രാത്രിയിൽ കാളയായും പൂച്ചയായും രൂപം മാറുമായിരുന്നു. വൈദ്യുതി വരുന്നതിന് മുമ്പ്, ഇരുട്ടിൽ വയലുകളിലൂടെ ഒറ്റയ്ക്ക് നടന്നവരാണ് ഈ കഥകൾ കൂടുതലും പറഞ്ഞത്.\n\nസത്യം: ഏജന്റ് ഡിറ്റക്ഷൻ (agent detection). കണ്ണിന് വിവരം കുറയുമ്പോൾ, തലച്ചോർ ഒരു നിഴലിനെയോ ശബ്ദത്തെയോ 'ആരോ ഉണ്ട്' എന്ന് വായിക്കും. അപകടം ഉണ്ടെന്ന് കരുതി ഓടിയവർ രക്ഷപ്പെട്ടു; അതുകൊണ്ട് നമ്മുടെ തലച്ചോർ ഇന്നും ആദ്യം ഭയപ്പെടും, പിന്നെ ചിന്തിക്കും.\n\nനിങ്ങളുടെ നാട്ടിൽ ഒടിയൻ കഥകൾ ഉണ്ടായിരുന്നോ? അതെ / ഇല്ല 👇\nമുത്തശ്ശിയുടെ ഒടിയൻ കഥകൾ ഓർമ്മയുള്ള ആ സുഹൃത്തിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: Kerala folklore (oral tradition) · research on agent detection in cognitive science of religion · Map: Copernicus Sentinel-2, Copernicus DEM, © OpenStreetMap\n\n#KathayumSathyangalum #Odiyan #Palakkad #Psychology #MalayalamReels",
+  "caption_final": "രാത്രി ഇരുട്ടിൽ ഒരു കാള... അടുത്തു ചെന്നപ്പോൾ ഒരു മനുഷ്യൻ 🌑\n\nപാലക്കാട്ടെയും വള്ളുവനാട്ടെയും പഴയ കഥകളിൽ, ഒടിയൻ രാത്രിയിൽ കാളയായും പൂച്ചയായും രൂപം മാറുമായിരുന്നു. വൈദ്യുതി വരുന്നതിന് മുമ്പ്, ഇരുട്ടിൽ വയലുകളിലൂടെ ഒറ്റയ്ക്ക് നടന്നവരാണ് ഈ കഥകൾ കൂടുതലും പറഞ്ഞത്.\n\nസത്യം: ഏജന്റ് ഡിറ്റക്ഷൻ (agent detection). കണ്ണിന് വിവരം കുറയുമ്പോൾ, തലച്ചോർ ഒരു നിഴലിനെയോ ശബ്ദത്തെയോ 'ആരോ ഉണ്ട്' എന്ന് വായിക്കും. അപകടം ഉണ്ടെന്ന് കരുതി ഓടിയവർ രക്ഷപ്പെട്ടു; അതുകൊണ്ട് നമ്മുടെ തലച്ചോർ ഇന്നും ആദ്യം ഭയപ്പെടും, പിന്നെ ചിന്തിക്കും.\n\nനിങ്ങളുടെ നാട്ടിൽ ഒടിയൻ കഥകൾ ഉണ്ടായിരുന്നോ? അതെ / ഇല്ല 👇\nമുത്തശ്ശിയുടെ ഒടിയൻ കഥകൾ ഓർമ്മയുള്ള ആ സുഹൃത്തിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: Kerala folklore (oral tradition) · research on agent detection in cognitive science of religion · Map: Copernicus Sentinel-2, Copernicus DEM, © OpenStreetMap\n\n#KathayumSathyangalum #Odiyan #Palakkad #Psychology #MalayalamReels",
+  "voice_provider": "auto"
+}

@@ -2,138 +2,147 @@
   "priority": 0,
   "post_on": "2099-01-01",
   "template": "explainer",
-  "opening": {
-    "type": "hero"
-  },
-  "voice_lock": "Despina",
+  "style": "naadu",
+  "account": "1",
   "category": "HISTORY",
+  "english_sub": "PATTANAM · ERNAKULAM",
+  "opening": {
+    "type": "none"
+  },
+  "design": "planet",
   "topic": {
-    "title": "Muziris: Rome's lost pepper port in Kerala",
+    "title": "Muziris: the lost port",
     "category": "HISTORY",
-    "angle": "Gold in, pepper out; vanished port; Pattanam dig; open question",
+    "angle": "A Roman-era trading port vanished from the map; Pattanam excavations since 2007 found Roman amphora shards.",
     "key_facts": [
-      "Muziris was an ancient port near the Periyar mouth, generally placed near today's Kodungallur",
-      "Roman ships traded gold for pepper; Sangam poems describe Yavanas bringing gold and taking pepper",
-      "Pliny the Elder complained about Roman money flowing east",
-      "The Muziris papyrus (2nd c. CE, Vienna) records a shipment linked to Muziris",
-      "A great Periyar flood of 1341 is widely believed to have silted the old harbour",
-      "Excavations at Pattanam found Roman amphora fragments; many scholars link it to Muziris"
+      "Muziris traded pepper and spices with Rome and Greece.",
+      "KCHR excavations at Pattanam (Ernakulam) from 2007 found Roman amphora fragments; many historians link Pattanam to Muziris.",
+      "A 1341 Periyar flood is widely said to have silted the port; Kochi rose after."
     ],
     "sources": [
-      "Periplus of the Erythraean Sea; Pliny, Natural History",
-      "Muziris papyrus (Austrian National Library)",
-      "KCHR Pattanam excavations"
+      "Kerala Council for Historical Research",
+      "Muziris Heritage Project"
+    ]
+  },
+  "planet": {
+    "km": 50,
+    "tex": 6144,
+    "ex": 1.1,
+    "center": {
+      "q": "Pattanam, North Paravur, Kerala",
+      "lat": 10.157,
+      "lon": 76.21
+    },
+    "pins": [
+      {
+        "en": "PATTANAM",
+        "q": "Pattanam, North Paravur, Kerala",
+        "lat": 10.157,
+        "lon": 76.21
+      },
+      {
+        "en": "KODUNGALLUR",
+        "q": "Kodungallur, Kerala",
+        "lat": 10.2263,
+        "lon": 76.196
+      },
+      {
+        "en": "KOCHI",
+        "q": "Fort Kochi, Kerala",
+        "lat": 9.9658,
+        "lon": 76.2421
+      }
     ]
   },
   "headline": [
-    "ROME'S",
-    "LOST PORT."
+    "A LOST",
+    "ROMAN PORT"
   ],
   "accent_words": [
-    "LOST"
+    "ROMAN"
   ],
-  "thumbnail_ml": "റോമിന്റെ സ്വർണ്ണം ഒഴുകിയ കേരള തുറമുഖം എവിടെ?",
+  "thumbnail_ml": "റോമൻ കപ്പലുകൾ വന്ന കേരളത്തിലെ തുറമുഖം",
   "thumbnail_accent": [
-    "എവിടെ?"
+    "റോമൻ"
   ],
-  "cover_visual": "A Roman ship with a square sail at dusk off the Kerala coast, gold glints, a fading port",
-  "hook_voiceover": "റോമൻ സാമ്രാജ്യത്തിന്റെ സ്വർണ്ണം ഒഴുകിയെത്തിയ ഒരു കേരള തുറമുഖം... ഒരു ദിവസം അത് ഭൂപടത്തിൽ നിന്ന് മാഞ്ഞുപോയി!",
+  "cover_visual": "",
+  "series": "",
+  "twist_scene": 3,
+  "hook_voiceover": "റോമൻ കപ്പലുകൾ വന്നിരുന്ന ഒരു തുറമുഖം കേരളത്തിലുണ്ടായിരുന്നു. പക്ഷേ അത് മാപ്പിൽ നിന്ന് മാഞ്ഞുപോയി.",
   "scenes": [
     {
-      "voiceover": "മുസിരിസ്. പെരിയാറിന്റെ അഴിമുഖത്ത്, ഇന്നത്തെ കൊടുങ്ങല്ലൂരിനടുത്ത് ഉണ്ടായിരുന്നു എന്ന് കരുതപ്പെടുന്ന പുരാതന തുറമുഖം.",
-      "caption": "MUZIRIS · PERIYAR",
+      "voiceover": "പേര്, മുസിരിസ്. കുരുമുളകിനും സുഗന്ധവ്യഞ്ജനങ്ങൾക്കും വേണ്ടി, റോമിൽ നിന്നും ഗ്രീസിൽ നിന്നും കച്ചവടക്കാർ വന്നു.",
+      "caption": "MUZIRIS",
       "highlight": "MUZIRIS",
-      "kicker": "2000 YEARS AGO",
-      "labels": [],
-      "visual": ""
+      "kicker": "",
+      "labels": []
     },
     {
-      "voiceover": "റോമൻ കപ്പലുകൾ സ്വർണ്ണവുമായി വന്നു, കുരുമുളക് നിറച്ച് മടങ്ങി. യവനർ സ്വർണ്ണം കൊണ്ടുവന്ന് കുരുമുളക് കൊണ്ടുപോയെന്ന് സംഘകാല കവിതകൾ പറയുന്നു.",
-      "caption": "GOLD IN · PEPPER OUT",
-      "highlight": "PEPPER",
-      "kicker": "BLACK GOLD",
-      "labels": [],
-      "visual": ""
+      "voiceover": "പക്ഷേ ആ നഗരം എവിടെയായിരുന്നു? നൂറ്റാണ്ടുകളോളം ആർക്കും ഉറപ്പില്ലായിരുന്നു.",
+      "caption": "WHERE WAS IT?",
+      "highlight": "WHERE",
+      "kicker": "",
+      "labels": []
     },
     {
-      "voiceover": "റോമിന്റെ പണം കിഴക്കോട്ട് ഒഴുകുന്നെന്ന് റോമൻ എഴുത്തുകാരനായ പ്ലിനി പോലും പരാതിപ്പെട്ടു. വിയന്നയിലെ ഒരു പുരാതന പാപ്പിറസിൽ മുസിരിസുമായി ബന്ധപ്പെട്ട ഒരു കപ്പൽച്ചരക്കിന്റെ കണക്കുമുണ്ട്.",
-      "caption": "THE MUZIRIS PAPYRUS",
-      "highlight": "PAPYRUS",
-      "kicker": "PROOF IN VIENNA",
-      "labels": [],
-      "visual": ""
+      "voiceover": "2007 മുതൽ പട്ടണത്ത് നടന്ന ഖനനത്തിൽ, റോമൻ ഭരണികളുടെ കഷണങ്ങൾ കിട്ടി. മുസിരിസ് ഇവിടെയായിരുന്നു എന്ന് പല ചരിത്രകാരന്മാരും കരുതുന്നു.",
+      "caption": "THE PATTANAM DIG",
+      "highlight": "PATTANAM",
+      "kicker": "",
+      "labels": []
     },
     {
-      "voiceover": "പിന്നെ മുസിരിസ് മാഞ്ഞുപോയി. 1341-ലെ പെരിയാർ പ്രളയം തുറമുഖം മണ്ണിട്ട് മൂടിയെന്നാണ് പ്രധാന വിശ്വാസം. പട്ടണത്ത് നടന്ന ഖനനത്തിൽ റോമൻ ഭരണികളുടെ കഷണങ്ങൾ കണ്ടെത്തി.",
-      "caption": "LOST · THEN FOUND?",
-      "highlight": "FOUND?",
-      "kicker": "PATTANAM DIG",
-      "labels": [],
-      "visual": ""
+      "voiceover": "1341-ലെ പെരിയാർ വെള്ളപ്പൊക്കം തുറമുഖം അടച്ചു എന്നാണ് പരക്കെയുള്ള വിശ്വാസം. പിന്നെ വളർന്നത്, കൊച്ചി.",
+      "caption": "1341 FLOOD → KOCHI",
+      "highlight": "KOCHI",
+      "kicker": "",
+      "labels": []
     },
     {
-      "voiceover": "പട്ടണം തന്നെയാണോ പഴയ മുസിരിസ്? നിങ്ങൾ എന്ത് കരുതുന്നു? കൊടുങ്ങല്ലൂരുകാരൻ ചങ്കിനെ മെൻഷൻ ചെയ്യൂ!",
-      "caption": "IS PATTANAM MUZIRIS?",
+      "voiceover": "ഇന്ന് അത് ഒരു ശാന്തമായ ഗ്രാമം. മുസിരിസിനെക്കുറിച്ച് മുമ്പ് കേട്ടിട്ടുണ്ടോ? അതെ, ഇല്ല?",
+      "caption": "HEARD OF MUZIRIS?",
       "highlight": "MUZIRIS?",
-      "kicker": "TAG YOUR ചങ്ക്",
-      "labels": [],
-      "visual": ""
+      "kicker": "",
+      "labels": []
     }
   ],
-  "instagram_caption": "റോമിന്റെ സ്വർണ്ണം ഒഴുകിയെത്തിയ കേരള തുറമുഖം, മുസിരിസ്! 🏺⛵\nRome's lost pepper port in Kerala.\n\nസ്വർണ്ണം വന്നു, കുരുമുളക് പോയി. പിന്നെ 1341-ലെ പ്രളയത്തിൽ തുറമുഖം മാഞ്ഞെന്ന് വിശ്വാസം. പട്ടണത്ത് റോമൻ ഭരണിക്കഷണങ്ങൾ കിട്ടി.\n\nപട്ടണം തന്നെയാണോ മുസിരിസ്? കമന്റ് ചെയ്യൂ 👇 കൊടുങ്ങല്ലൂരുകാരൻ ചങ്കിനെ മെൻഷൻ ചെയ്യൂ!\n\n#Muziris #Kodungallur #Pattanam #KeralaHistory #Periyar",
   "search_ml": [
     "മുസിരിസ്",
-    "കൊടുങ്ങല്ലൂർ",
-    "പട്ടണം",
+    "പട്ടണം ഖനനം",
     "കേരള ചരിത്രം"
   ],
   "hashtags": [
     "Muziris",
-    "Kodungallur",
     "Pattanam",
-    "KeralaHistory"
+    "KeralaHistory",
+    "UnexploredTruths",
+    "Kodungallur"
   ],
   "fact_check": [
-    "Location given as 'believed to be near Kodungallur'",
-    "1341 flood link framed as the main belief",
-    "Pattanam = Muziris left as an open question"
+    "Pattanam = Muziris is presented as 'many historians think', not fact.",
+    "1341 flood presented as 'widely held view'.",
+    "KCHR excavation start 2007."
   ],
   "sound_plan": {
-    "drone": "D",
+    "drone": "A",
     "layers": [
       {
-        "type": "river",
-        "clips": [
-          0,
-          1,
-          2
-        ]
-      },
-      {
-        "type": "shimmer",
-        "clip": 2,
-        "from": 0.0
-      },
-      {
-        "type": "rumble",
-        "clip": 4,
-        "at": [
-          0.1,
-          0.35
-        ]
-      },
-      {
-        "type": "heartbeat",
-        "clip": 4,
-        "at": 0.5,
-        "count": 3
-      },
-      {
         "type": "gong",
-        "clip": 5,
-        "at": 0.1,
-        "f": 196
+        "clip": 3,
+        "at": 0.3,
+        "f": 147
       }
     ]
-  }
+  },
+  "reach": {
+    "relatable": "Kerala's own Roman connection",
+    "emotion": "surprise",
+    "useful": "a Kerala history fact to share",
+    "identity": "the history-loving friend",
+    "question": "മുസിരിസിനെക്കുറിച്ച് കേട്ടിട്ടുണ്ടോ?",
+    "curiosity": "where the port went",
+    "score": 6
+  },
+  "instagram_caption": "റോമൻ കപ്പലുകൾ വന്നിരുന്ന കേരളത്തിലെ ഒരു തുറമുഖം 🏺\nMuziris: the lost port Roman traders sailed to\n\nകുരുമുളകിനും സുഗന്ധവ്യഞ്ജനങ്ങൾക്കും വേണ്ടി റോമിൽ നിന്നും ഗ്രീസിൽ നിന്നും കച്ചവടക്കാർ എത്തിയ മുസിരിസ്. 2007 മുതൽ എറണാകുളത്തെ പട്ടണത്ത് KCHR നടത്തിയ ഖനനത്തിൽ റോമൻ ഭരണികളുടെ കഷണങ്ങൾ ലഭിച്ചു; മുസിരിസ് ഇവിടെയായിരുന്നു എന്ന് പല ചരിത്രകാരന്മാരും കരുതുന്നു. 1341-ലെ പെരിയാർ വെള്ളപ്പൊക്കം തുറമുഖം അടച്ചു എന്നാണ് പരക്കെയുള്ള വിശ്വാസം.\nTraders came for pepper. Excavations at Pattanam since 2007 found Roman amphora shards; many historians link the site to Muziris. A 1341 Periyar flood is widely said to have closed the port.\n\nമുസിരിസിനെക്കുറിച്ച് മുമ്പ് കേട്ടിട്ടുണ്ടോ? അതെ / ഇല്ല 👇\nSend this to the friend who loves Kerala history 📩\n\nSources: Kerala Council for Historical Research (Pattanam excavations) · Muziris Heritage Project · Map: Copernicus Sentinel-2, Copernicus DEM, © OpenStreetMap\n\n#Muziris #Pattanam #KeralaHistory #UnexploredTruths #Kodungallur",
+  "caption_final": "റോമൻ കപ്പലുകൾ വന്നിരുന്ന കേരളത്തിലെ ഒരു തുറമുഖം 🏺\nMuziris: the lost port Roman traders sailed to\n\nകുരുമുളകിനും സുഗന്ധവ്യഞ്ജനങ്ങൾക്കും വേണ്ടി റോമിൽ നിന്നും ഗ്രീസിൽ നിന്നും കച്ചവടക്കാർ എത്തിയ മുസിരിസ്. 2007 മുതൽ എറണാകുളത്തെ പട്ടണത്ത് KCHR നടത്തിയ ഖനനത്തിൽ റോമൻ ഭരണികളുടെ കഷണങ്ങൾ ലഭിച്ചു; മുസിരിസ് ഇവിടെയായിരുന്നു എന്ന് പല ചരിത്രകാരന്മാരും കരുതുന്നു. 1341-ലെ പെരിയാർ വെള്ളപ്പൊക്കം തുറമുഖം അടച്ചു എന്നാണ് പരക്കെയുള്ള വിശ്വാസം.\nTraders came for pepper. Excavations at Pattanam since 2007 found Roman amphora shards; many historians link the site to Muziris. A 1341 Periyar flood is widely said to have closed the port.\n\nമുസിരിസിനെക്കുറിച്ച് മുമ്പ് കേട്ടിട്ടുണ്ടോ? അതെ / ഇല്ല 👇\nSend this to the friend who loves Kerala history 📩\n\nSources: Kerala Council for Historical Research (Pattanam excavations) · Muziris Heritage Project · Map: Copernicus Sentinel-2, Copernicus DEM, © OpenStreetMap\n\n#Muziris #Pattanam #KeralaHistory #UnexploredTruths #Kodungallur"
 }
