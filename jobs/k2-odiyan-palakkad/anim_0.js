@@ -127,5 +127,5 @@ function odiyanCard(q, w, h, t, k) { bg(q, w, h, '#0e1630', '#060912'); q.fillSt
   q.fillStyle = 'rgba(255,240,170,0.9)'; q.beginPath(); q.arc(x + (m < 0.5 ? 104 : -8), y - (m < 0.5 ? 84 : 154), 3, 0, 6.283); q.arc(x + (m < 0.5 ? 116 : 8), y - (m < 0.5 ? 82 : 154), 3, 0, 6.283); q.fill(); }
 
 window.renderFrame = function (t) { const D = DURATION;
-PLANET.frame(g, t, {cam: [{t: 0, at: 'PALAKKAD', dist: 55, pitch: 64, yaw: 250}, {t: D * 0.8, at: 'PALAKKAD', dist: 12, pitch: 30, yaw: 265}, {t: D, at: 'PALAKKAD', dist: 10, pitch: 24, yaw: 268}], pins: [{en: 'PALAKKAD', label: 'പാലക്കാട്', at: D * 0.5}], night: 0.35, yShift: 0});
+PLANET.frame(g, t, {cam: [{t: 0, at: 'PALAKKAD', dist: 28, pitch: 60, yaw: 250}, {t: D * 0.8, at: 'PALAKKAD', dist: 12, pitch: 30, yaw: 265}, {t: D, at: 'PALAKKAD', dist: 10, pitch: 24, yaw: 268}], pins: [{en: 'PALAKKAD', label: 'പാലക്കാട്', at: D * 0.5}], night: 0.35, yShift: 0});
 };
