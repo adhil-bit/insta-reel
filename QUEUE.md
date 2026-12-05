@@ -1,6 +1,6 @@
 # Posting queue
 
-_Updated Fri 04 Dec, 04:48 PM IST. Times are approximate: each reel posts within about an hour of its slot._
+_Updated Sat 05 Dec, 07:02 AM IST. Times are approximate: each reel posts within about an hour of its slot._
 
 | # | Expected slot (IST) | Reel | Voice |
 |---|---|---|---|
@@ -168,6 +168,7 @@ _Updated Fri 04 Dec, 04:48 PM IST. Times are approximate: each reel posts within
 
 | Reel | Posted (UTC) |
 |---|---|
+| കാണാത്ത ഫേസ്ബുക്ക് സുഹൃത്ത് | 2026-12-05T01:32 |
 | കണ്ണൂരിലെ രാത്രിക്കഥകൾ | 2026-12-04T01:32 |
 | IFFK ക്യൂ: സീറ്റ് കുറയുമ്പോൾ സിനിമ ഇഷ്ടം കൂടും? | 2026-11-30T11:32 |
 | രോമാഞ്ചം: ഓജോ ബോർഡ് എങ്ങനെ 'നീങ്ങുന്നു'? | 2026-12-01T01:32 |
@@ -177,4 +178,3 @@ _Updated Fri 04 Dec, 04:48 PM IST. Times are approximate: each reel posts within
 | കോട്ടുവായ് പകരുന്നത് എന്തുകൊണ്ട്? | 2026-11-28T11:32 |
 | കമന്റിൽ സിംഹം, നേരിൽ മൗനം | 2026-11-30T01:32 |
 | ദശമൂലം ദാമു: ഇത്ര വർഷം കഴിഞ്ഞിട്ടും ചിരിക്കുന്നത് എന്തുകൊണ്ട്? | 2026-11-27T01:32 |
-| മഞ്ഞുമ്മൽ ബോയ്സ്: കൂട്ടുകാർ കയർ വിടാത്തത് എന്തുകൊണ്ട്? | 2026-11-28T01:32 |
