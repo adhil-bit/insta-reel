@@ -1675,10 +1675,12 @@
     "title": "The Kambakakkanam case, 2018",
     "category": "MYSTERY",
     "folder": "kambakakkanam-case-2018-v5",
-    "status": "pending",
+    "status": "posted",
     "voice": "Puck",
     "post_on": "2099-01-01",
-    "created": "2026-12-04T08:46"
+    "created": "2026-12-04T08:46",
+    "media_id": "18145130053536014",
+    "posted": "2026-12-07T01:36"
   },
   {
     "title": "Kottiyoor: the forest temple",
