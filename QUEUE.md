@@ -1,6 +1,6 @@
 # Posting queue
 
-_Updated Tue 08 Dec, 02:42 PM IST. Times are approximate: each reel posts within about an hour of its slot._
+_Updated Tue 08 Dec, 03:08 PM IST. Times are approximate: each reel posts within about an hour of its slot._
 
 | # | Expected slot (IST) | Reel | Voice |
 |---|---|---|---|
@@ -77,7 +77,11 @@ _Updated Tue 08 Dec, 02:42 PM IST. Times are approximate: each reel posts within
 - itty-cora-5-europe
 - janmi-kudiyan
 - jatinga-birds
+- k2-deja-vu-vagamon-v2
+- k2-gafoor-ka-dost-v2
 - k2-kalluvathukkal-facebook-v3
+- k2-red-car-everywhere-v2
+- k2-task-scam-balussery-v2
 - kalari-fire
 - kalari-fire-v2
 - kalari-kungfu
@@ -124,10 +128,12 @@ _Updated Tue 08 Dec, 02:42 PM IST. Times are approximate: each reel posts within
 - mananchira-ink-v2
 - mary-celeste
 - mooshikavamsam-ezhimala
+- mooshikavamsam-ezhimala-v2
 - muniyara-ink
 - muniyara-ink-v2
 - munnar-lost-railway
 - muthappan-dogs
+- muthappan-dogs-v2
 - muziris-lost-port
 - mv-kairali
 - padmanabhapuram-palace
@@ -170,6 +176,7 @@ _Updated Tue 08 Dec, 02:42 PM IST. Times are approximate: each reel posts within
 
 | Reel | Posted (UTC) |
 |---|---|
+| രാത്രി 3 മണി: നെഞ്ചിൽ ആരോ ഇരിക്കുന്നു | 2026-12-08T09:38 |
 | ഒടിയൻ: ഇരുട്ടിലെ രൂപങ്ങൾ | 2026-12-08T08:41 |
 | കാണാത്ത ഫേസ്ബുക്ക് സുഹൃത്ത് | 2026-12-05T01:32 |
 | പ്രവാസിയുടെ ലീവ് | 2026-12-07T01:32 |
@@ -179,4 +186,3 @@ _Updated Tue 08 Dec, 02:42 PM IST. Times are approximate: each reel posts within
 | രോമാഞ്ചം: ഓജോ ബോർഡ് എങ്ങനെ 'നീങ്ങുന്നു'? | 2026-12-01T01:32 |
 | ഉറങ്ങാൻ തുടങ്ങുമ്പോൾ ഒരു വീഴ്ച! | 2026-12-01T11:32 |
 | എല്ലാവരും എന്നെ നോക്കുന്നു! | 2026-11-29T01:32 |
-| പ്രേമം കണ്ടപ്പോൾ സ്കൂൾ ഓർമ്മ വന്നത് എന്തുകൊണ്ട്? | 2026-11-29T11:32 |
