@@ -77,7 +77,6 @@ _Updated Tue 08 Dec, 03:29 PM IST. Times are approximate: each reel posts within
 - itty-cora-5-europe
 - janmi-kudiyan
 - jatinga-birds
-- k2-deja-vu-vagamon-v2
 - k2-gafoor-ka-dost-v2
 - k2-kalluvathukkal-facebook-v3
 - kalari-fire
