@@ -267,7 +267,27 @@ const PLANET = (() => {
     const dens = shot.clouds ?? 1;
     S.clouds.forEach((s, i) => { const u = s.userData; s.visible = i < 46 * dens; s.position.set(((u.x + t * u.v + S.gw) % (S.gw * 1.3)) - S.gw * 0.65, u.y, u.z); s.material.opacity = 0.22 * (1 - 0.6 * (shot.night || 0)); });
     S.r.render(S.sc, cam);
-    g.drawImage(S.gl, 0, 0);   // light, haze and the colour grade are done in the shader: no costly 2D filter pass
+    // lens pass (owner, 8 Dec 2026: the map looked flat and noisy): a small contrast/saturation lift; shot.dof blurs the whole
+    // map behind a card; otherwise a tilt-shift focus band (soft far top and near bottom) makes the terrain read as a 3D model
+    // and hides the 10 m pixel noise. tilt: 0 turns it off.
+    const dof = shot.dof || 0, tilt = shot.tilt ?? 1;
+    g.save(); g.filter = `contrast(1.07) saturate(1.14)${dof ? ` blur(${dof}px)` : ''}`; g.drawImage(S.gl, 0, 0); g.restore();
+    if (tilt > 0 && dof < 3) {
+      if (!S.tb) { S.tb = document.createElement('canvas'); S.tb.width = W; S.tb.height = H; }
+      const b = S.tb.getContext('2d'); b.globalCompositeOperation = 'source-over'; b.clearRect(0, 0, W, H); b.filter = 'blur(8px) contrast(1.07) saturate(1.14)'; b.drawImage(S.gl, 0, 0); b.filter = 'none';
+      const m = b.createLinearGradient(0, 0, 0, H); m.addColorStop(0, '#000'); m.addColorStop(0.18, 'rgba(0,0,0,0.85)'); m.addColorStop(0.36, 'rgba(0,0,0,0)');
+      m.addColorStop(0.6, 'rgba(0,0,0,0)'); m.addColorStop(0.8, 'rgba(0,0,0,0.85)'); m.addColorStop(1, '#000');
+      b.globalCompositeOperation = 'destination-in'; b.fillStyle = m; b.fillRect(0, 0, W, H); b.globalCompositeOperation = 'source-over';
+      g.save(); g.globalAlpha = Math.min(1, tilt); g.drawImage(S.tb, 0, 0); g.restore();
+    }
+    // light dust drifting up through the frame: constant gentle motion and depth (shot.dust: 0 turns it off)
+    const du = shot.dust ?? 1;
+    if (du > 0) { if (!S.dust) { const rd = srand(21); S.dust = Array.from({length: 26}, () => ({x: rd(), y: rd(), r: 2 + rd() * 6, v: 0.4 + rd(), p: rd() * 6.28, a: 0.05 + rd() * 0.12})); }
+      g.save(); g.globalCompositeOperation = 'lighter';
+      for (const d of S.dust) { const px = d.x * W + Math.sin(t * 0.35 + d.p) * 40, py = ((d.y * H - t * d.v * 38) % H + H) % H, rr = d.r * (1 + 0.3 * Math.sin(t * 1.7 + d.p));
+        const gd = g.createRadialGradient(px, py, 0, px, py, rr * 3); gd.addColorStop(0, `rgba(255,236,200,${d.a * du})`); gd.addColorStop(1, 'rgba(255,236,200,0)');
+        g.fillStyle = gd; g.beginPath(); g.arc(px, py, rr * 3, 0, 6.283); g.fill(); }
+      g.restore(); }
     if (nt > 0) { g.fillStyle = `rgba(14,30,70,${0.35 * nt})`; g.fillRect(0, 0, W, H); }
     // explain.the.planet vignette: darker top band and bottom so white titles and subtitles stay readable over the pale haze
     const vg = g.createLinearGradient(0, 0, 0, H); vg.addColorStop(0, 'rgba(40,28,14,0.24)'); vg.addColorStop(0.19, 'rgba(40,28,14,0.20)'); vg.addColorStop(0.32, 'rgba(30,22,14,0.03)'); vg.addColorStop(0.62, 'rgba(4,8,14,0.04)'); vg.addColorStop(1, 'rgba(4,8,14,0.74)');
@@ -361,12 +381,23 @@ const PLANET = (() => {
     g.restore();
   }
   const PH = {};
+  // a printed photo card: flips up into view (rotation about its horizontal axis, faked with a squash and skew), floats,
+  // tilts gently, casts a deep soft shadow that moves with it, and catches one light sweep after it lands
   function photo(g, t, draw, caption, o = {}) {
-    const k = eo(cl((t - (o.at || 0)) / 0.5)); if (k <= 0) return; const w = o.w || 640, h = o.h || 420, x = o.x ?? W / 2 - w / 2, y = (o.y || 560) + (1 - k) * 60;
+    const s = t - (o.at || 0), k = eo(cl(s / 0.7)); if (k <= 0) return; const w = o.w || 640, h = o.h || 420, x = o.x ?? W / 2 - w / 2;
+    const fl = Math.sin(s * 1.3) * 7 * k, y = (o.y || 560) + (1 - k) * 110 + fl;
     const key = caption + w + 'x' + h; if (!PH[key]) { const c = document.createElement('canvas'); c.width = w; c.height = h; PH[key] = c; }
     const pc = PH[key], q = pc.getContext('2d'); q.save(); q.clearRect(0, 0, w, h); draw(q, w, h, t); q.restore();
-    g.save(); g.globalAlpha = k; g.translate(x + w / 2, y + h / 2); g.rotate((o.rot || -0.02) * k); g.shadowColor = 'rgba(0,0,0,0.6)'; g.shadowBlur = 30; g.shadowOffsetY = 14;
+    g.save(); g.globalAlpha = cl(k * 1.5); g.translate(x + w / 2, y + h / 2);
+    g.rotate((o.rot || -0.02) * k + Math.sin(s * 0.8) * 0.01 * k);
+    g.transform(1, 0, -0.22 * (1 - k), 1, 0, 0); g.scale(1 + 0.06 * (1 - k), 0.18 + 0.82 * k);
+    g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowBlur = 46; g.shadowOffsetX = 10; g.shadowOffsetY = 26 + fl * 0.6;
     g.fillStyle = '#f7f5ef'; g.fillRect(-w / 2 - 14, -h / 2 - 14, w + 28, h + 86); g.shadowColor = 'transparent'; g.drawImage(pc, -w / 2, -h / 2);
+    const gl = g.createLinearGradient(0, -h / 2, 0, -h / 2 + h * 0.45); gl.addColorStop(0, 'rgba(255,255,255,0.16)'); gl.addColorStop(1, 'rgba(255,255,255,0)');   // glass top light
+    g.fillStyle = gl; g.fillRect(-w / 2, -h / 2, w, h * 0.45);
+    const sw = cl((s - 0.55) / 0.9); if (sw > 0 && sw < 1) { g.save(); g.beginPath(); g.rect(-w / 2 - 14, -h / 2 - 14, w + 28, h + 86); g.clip();
+      const bx = -w + sw * w * 2.2, sg = g.createLinearGradient(bx - 90, -h / 2, bx + 90, h / 2); sg.addColorStop(0, 'rgba(255,255,255,0)'); sg.addColorStop(0.5, 'rgba(255,255,255,0.38)'); sg.addColorStop(1, 'rgba(255,255,255,0)');
+      g.globalCompositeOperation = 'lighter'; g.fillStyle = sg; g.fillRect(-w / 2 - 14, -h / 2 - 14, w + 28, h + 86); g.restore(); }
     g.fillStyle = '#111'; let cf = 32; g.font = `800 ${cf}px Inter, Noto`; while (cf > 16 && g.measureText(caption.toUpperCase()).width > w) { cf -= 2; g.font = `800 ${cf}px Inter, Noto`; } g.textAlign = 'center'; g.fillText(caption.toUpperCase(), 0, h / 2 + 50); g.restore();
   }
   function cta(g, t, line1, line2, o = {}) { const k = cl((t - (o.at || 0)) / 0.5); if (k <= 0) return; words(g, line1.toUpperCase(), o.accent, W / 2, o.y || 560, 84, k); if (line2) words(g, line2.toUpperCase(), [], W / 2, (o.y || 560) + 96, 64, cl(k * 1.4 - 0.4)); }

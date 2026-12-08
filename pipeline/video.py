@@ -62,8 +62,10 @@ def add_music(video: Path, out: Path, bed: Path | None = None) -> Path:
     """Mix a random track from /music under the voice; otherwise the generated sound bed."""
     tracks = [p for p in config.MUSIC_DIR.glob("*") if p.suffix.lower() in {".mp3", ".wav", ".m4a"}]
     if not tracks and bed:
+        # the bed ducks about 8 dB under the voice and comes back up in the pauses
         run(["ffmpeg", "-y", "-i", str(video), "-i", str(bed), "-filter_complex",
-             f"[0:a][1:a]amix=inputs=2:duration=first:dropout_transition=0:normalize=0,{LOUDNORM}[a]",
+             "[0:a]asplit=2[v][sc];[1:a][sc]sidechaincompress=threshold=0.02:ratio=6:attack=25:release=450[m];"
+             f"[v][m]amix=inputs=2:duration=first:dropout_transition=0:normalize=0,{LOUDNORM}[a]",
              "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
              "-movflags", "+faststart", str(out)])
         print("  sound: generated pad + transitions")

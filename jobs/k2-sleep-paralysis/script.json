@@ -1,0 +1,138 @@
+{
+  "priority": 0,
+  "post_on": "2099-01-01",
+  "template": "explainer",
+  "style": "naadu",
+  "account": "2",
+  "category": "PSYCHOLOGY",
+  "english_sub": "SLEEP PARALYSIS",
+  "opening": {
+    "type": "none"
+  },
+  "design": "planet",
+  "topic": {
+    "title": "രാത്രി 3 മണി: നെഞ്ചിൽ ആരോ ഇരിക്കുന്നു",
+    "category": "PSYCHOLOGY",
+    "angle": "Waking at night unable to move, a figure in the room, weight on the chest: sleep paralysis. REM muscle atonia carries over into waking; 28% of students, 7.6% of people overall.",
+    "key_facts": [
+      "Sleep paralysis: voluntary muscles stay inhibited while awareness is clear (REM activity persisting into sleep-wake transitions).",
+      "Common hallucinations: an intruder in the room, pressure on the chest, out-of-body feelings.",
+      "Lifetime prevalence across studies (N = 36,533): 7.6% general population, 28.3% students, 31.9% psychiatric patients (Sharpless & Barber 2011)."
+    ],
+    "sources": [
+      "Sharpless & Barber (2011), Sleep Medicine Reviews",
+      "Penn State news, 2011"
+    ]
+  },
+  "planet": {
+    "km": 40,
+    "tex": 6144,
+    "ex": 1.6,
+    "center": {
+      "q": "Thrissur, Kerala",
+      "lat": 10.5276,
+      "lon": 76.2144
+    },
+    "pins": [
+      {
+        "en": "THRISSUR",
+        "q": "Thrissur, Kerala",
+        "lat": 10.5276,
+        "lon": 76.2144
+      }
+    ]
+  },
+  "headline": [
+    "രാത്രി",
+    "3 മണി"
+  ],
+  "accent_words": [
+    "3"
+  ],
+  "thumbnail_ml": "ഉണർന്നു. അനങ്ങാൻ പറ്റുന്നില്ല. നെഞ്ചിൽ ആരോ.",
+  "thumbnail_accent": [
+    "ആരോ."
+  ],
+  "cover_visual": "",
+  "series": "സത്യം #21",
+  "twist_scene": 3,
+  "hook_voiceover": "രാത്രി 3 മണി. ഉണർന്നു. അനങ്ങാൻ പറ്റുന്നില്ല. നെഞ്ചിൽ ആരോ. അത് ആരാണെന്ന് നിങ്ങൾക്കറിയാമോ?",
+  "scenes": [
+    {
+      "voiceover": "തൃശ്ശൂരിലെ ഒരു ഹോസ്റ്റൽ മുറി. കണ്ണ് തുറന്നു, പക്ഷേ ശബ്ദിക്കാൻ പോലും പറ്റുന്നില്ല.",
+      "caption": "രാത്രി 3 മണി",
+      "highlight": "3",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "മുറിയുടെ മൂലയിൽ ഒരു രൂപം. പലരും പറയും, പ്രേതം.",
+      "caption": "മൂലയിൽ ഒരു രൂപം",
+      "highlight": "രൂപം",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "സത്യം: ഇത് സ്ലീപ് പാരാലിസിസ്. സ്വപ്നത്തിൽ തലച്ചോർ ശരീരം പൂട്ടിവെക്കും. മനസ്സ് ആദ്യം ഉണർന്നു, ശരീരം ഉണർന്നില്ല.",
+      "caption": "സ്ലീപ് പാരാലിസിസ്",
+      "highlight": "പാരാലിസിസ്",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "വിദ്യാർത്ഥികളിൽ നൂറിൽ 28 പേർക്ക് ഇത് വന്നിട്ടുണ്ട്. ഹോസ്റ്റൽ ഗ്യാങ്ങിന് അയയ്ക്കൂ.",
+      "caption": "നൂറിൽ 28 പേർ",
+      "highlight": "28",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "ഏതാനും നിമിഷം, പിന്നെ മാറും. ഉറക്കം കുറയുമ്പോൾ കൂടും. നിങ്ങൾക്ക് വന്നിട്ടുണ്ടോ? അതെ, ഇല്ല?",
+      "caption": "പ്രേതമല്ല, ഉറക്കം",
+      "highlight": "ഉറക്കം",
+      "kicker": "",
+      "labels": []
+    }
+  ],
+  "search_ml": [
+    "സ്ലീപ് പാരാലിസിസ്",
+    "ഉറക്കത്തിൽ അനങ്ങാൻ പറ്റാത്തത്",
+    "നെഞ്ചിൽ ഭാരം രാത്രി"
+  ],
+  "hashtags": [
+    "KathayumSathyangalum",
+    "SleepParalysis",
+    "Psychology",
+    "SleepScience",
+    "MalayalamReels"
+  ],
+  "fact_check": [
+    "The hostel story is an illustrative composite, not a real person.",
+    "Prevalence: Sharpless & Barber 2011 systematic review (N = 36,533): 7.6% general, 28.3% students.",
+    "'Sleep loss raises the risk' and 'see a doctor if frequent' are general guidance, said softly."
+  ],
+  "sound_plan": {
+    "drone": "D",
+    "layers": [
+      {
+        "type": "heartbeat",
+        "clip": 1,
+        "at": 0.2,
+        "count": 3,
+        "gap": 0.9
+      }
+    ]
+  },
+  "reach": {
+    "relatable": "hostel nights, many have had it",
+    "emotion": "fear then relief",
+    "useful": "it is harmless and has a name",
+    "identity": "the hostel gang",
+    "question": "വന്നിട്ടുണ്ടോ?",
+    "curiosity": "who sits on your chest at 3 AM",
+    "score": 7
+  },
+  "instagram_caption": "രാത്രി 3 മണി. ഉണർന്നു. അനങ്ങാൻ പറ്റുന്നില്ല. നെഞ്ചിൽ ആരോ ഇരിക്കുന്നു 😨\n\nശബ്ദിക്കാൻ പോലും പറ്റുന്നില്ല, മുറിയുടെ മൂലയിൽ ഒരു രൂപം. പലരും ഇതിനെ പ്രേതം എന്ന് വിളിക്കും.\n\nസത്യം: സ്ലീപ് പാരാലിസിസ് (sleep paralysis). സ്വപ്നം കാണുമ്പോൾ നമ്മൾ അനങ്ങാതിരിക്കാൻ തലച്ചോർ ശരീരത്തെ 'പൂട്ടി'വെക്കും. ചിലപ്പോൾ മനസ്സ് ആദ്യം ഉണരും, ശരീരം ഉണരാൻ ഏതാനും നിമിഷം വൈകും. ആ ഇടവേളയിൽ സ്വപ്നം കണ്ണുതുറന്ന് കാണും: മുറിയിൽ ഒരാൾ, നെഞ്ചിൽ ഭാരം. 36,000-ലധികം പേരുടെ പഠനങ്ങൾ ഒന്നിച്ചു നോക്കിയപ്പോൾ: വിദ്യാർത്ഥികളിൽ നൂറിൽ 28 പേർക്കും, പൊതുവെ നൂറിൽ 7-8 പേർക്കും ഇത് ഒരിക്കലെങ്കിലും വന്നിട്ടുണ്ട്. ഏതാനും നിമിഷങ്ങൾക്കുള്ളിൽ മാറും. ഉറക്കക്കുറവ് സാധ്യത കൂട്ടും. പതിവായി വന്നാൽ ഡോക്ടറെ കാണാം.\n\nനിങ്ങൾക്ക് ഇത് വന്നിട്ടുണ്ടോ? അതെ / ഇല്ല 👇\nഹോസ്റ്റൽ ഗ്യാങ്ങിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: Sharpless & Barber (2011), Sleep Medicine Reviews · Map: Copernicus Sentinel-2, Copernicus DEM, © OpenStreetMap\n\n#KathayumSathyangalum #SleepParalysis #Psychology #SleepScience #MalayalamReels",
+  "caption_final": "രാത്രി 3 മണി. ഉണർന്നു. അനങ്ങാൻ പറ്റുന്നില്ല. നെഞ്ചിൽ ആരോ ഇരിക്കുന്നു 😨\n\nശബ്ദിക്കാൻ പോലും പറ്റുന്നില്ല, മുറിയുടെ മൂലയിൽ ഒരു രൂപം. പലരും ഇതിനെ പ്രേതം എന്ന് വിളിക്കും.\n\nസത്യം: സ്ലീപ് പാരാലിസിസ് (sleep paralysis). സ്വപ്നം കാണുമ്പോൾ നമ്മൾ അനങ്ങാതിരിക്കാൻ തലച്ചോർ ശരീരത്തെ 'പൂട്ടി'വെക്കും. ചിലപ്പോൾ മനസ്സ് ആദ്യം ഉണരും, ശരീരം ഉണരാൻ ഏതാനും നിമിഷം വൈകും. ആ ഇടവേളയിൽ സ്വപ്നം കണ്ണുതുറന്ന് കാണും: മുറിയിൽ ഒരാൾ, നെഞ്ചിൽ ഭാരം. 36,000-ലധികം പേരുടെ പഠനങ്ങൾ ഒന്നിച്ചു നോക്കിയപ്പോൾ: വിദ്യാർത്ഥികളിൽ നൂറിൽ 28 പേർക്കും, പൊതുവെ നൂറിൽ 7-8 പേർക്കും ഇത് ഒരിക്കലെങ്കിലും വന്നിട്ടുണ്ട്. ഏതാനും നിമിഷങ്ങൾക്കുള്ളിൽ മാറും. ഉറക്കക്കുറവ് സാധ്യത കൂട്ടും. പതിവായി വന്നാൽ ഡോക്ടറെ കാണാം.\n\nനിങ്ങൾക്ക് ഇത് വന്നിട്ടുണ്ടോ? അതെ / ഇല്ല 👇\nഹോസ്റ്റൽ ഗ്യാങ്ങിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: Sharpless & Barber (2011), Sleep Medicine Reviews · Map: Copernicus Sentinel-2, Copernicus DEM, © OpenStreetMap\n\n#KathayumSathyangalum #SleepParalysis #Psychology #SleepScience #MalayalamReels",
+  "voice_provider": "auto"
+}
