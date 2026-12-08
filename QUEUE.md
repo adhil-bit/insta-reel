@@ -1,6 +1,6 @@
 # Posting queue
 
-_Updated Mon 07 Dec, 07:06 AM IST. Times are approximate: each reel posts within about an hour of its slot._
+_Updated Tue 08 Dec, 01:38 PM IST. Times are approximate: each reel posts within about an hour of its slot._
 
 | # | Expected slot (IST) | Reel | Voice |
 |---|---|---|---|
@@ -24,12 +24,14 @@ _Updated Mon 07 Dec, 07:06 AM IST. Times are approximate: each reel posts within
 - k2-comment-lion
 - k2-contagious-yawn
 - k2-damu-meme-laugh
+- k2-deja-vu-vagamon
 - k2-digital-arrest-scam
 - k2-doorway-effect
 - k2-drishyam-memory
 - k2-exam-testing-effect
 - k2-exam-testing-effect-v2
 - k2-flood-99-v2
+- k2-gafoor-ka-dost
 - k2-gundert-1847
 - k2-gundert-1847-v2
 - k2-hypnic-jerk
@@ -51,6 +53,7 @@ _Updated Mon 07 Dec, 07:06 AM IST. Times are approximate: each reel posts within
 - k2-manjummel-bystander
 - k2-munnar-peak-end
 - k2-odiyan-palakkad
+- k2-odiyan-palakkad-v2
 - k2-pazhassi-1805
 - k2-pazhassi-1805-v2
 - k2-pravasi-leave
@@ -59,6 +62,7 @@ _Updated Mon 07 Dec, 07:06 AM IST. Times are approximate: each reel posts within
 - k2-romancham-ideomotor
 - k2-romancham-ideomotor-v2
 - k2-spotlight-effect
+- k2-task-scam-balussery
 - k2-thalakkal-chandu
 - k2-thalakkal-chandu-v2
 - k2-thalassery-circus
@@ -77,6 +81,7 @@ _Updated Mon 07 Dec, 07:06 AM IST. Times are approximate: each reel posts within
 
 | Reel | Posted (UTC) |
 |---|---|
+| Kottiyoor: the forest temple | 2026-12-08T08:08 |
 | The Kambakakkanam case, 2018 | 2026-12-07T01:36 |
 | The Elanthoor case, 2022 | 2026-12-05T01:36 |
 | Arakkal and Lakshadweep | 2026-12-06T01:35 |
@@ -86,4 +91,3 @@ _Updated Mon 07 Dec, 07:06 AM IST. Times are approximate: each reel posts within
 | Akkamma Cheriyan: 'shoot me first' (1938) | 2026-12-04T01:36 |
 | Velu Thampi and the Kundara Proclamation, 1809 | 2026-12-01T01:36 |
 | Roopkund, the skeleton lake | 2026-11-29T09:32 |
-| Pathiramanal: the island that rose at midnight | 2026-11-28T09:32 |
