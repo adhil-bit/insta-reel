@@ -297,7 +297,7 @@ const PLANET = (() => {
     const grp = new THREE.Group(), items = [], n = spec.n || 8, R = spec.r ?? 0.6, sz = spec.size || 1;
     for (let i = 0, tries = 0; i < n && tries < n * 20; tries++) {
       const a = rnd() * 6.283, rr = R * Math.sqrt(rnd()), lat = c.lat - Math.sin(a) * rr / S.G.KY, lon = c.lon + Math.cos(a) * rr / S.G.KX;
-      const h = hAt(lat, lon); if (spec.kind !== 'boat' && h <= 0.0005) continue;
+      const h = hAt(lat, lon); if ((spec.kind !== 'boat') === (h <= 0.0005)) continue;   // boats on water only, everything else on land only
       const m = propMesh(spec.kind, sz, rnd); m.position.set(S.G.wx(lon), spec.kind === 'boat' ? 0.002 : h, S.G.wz(lat)); m.rotation.y = rnd() * 6.283;
       m.userData.d = i * (spec.stagger ?? 0.06); grp.add(m); items.push(m); i++; }
     grp.userData.items = items; S.sc.add(grp); S.props[key] = grp; return grp;

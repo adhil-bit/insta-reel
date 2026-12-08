@@ -1,0 +1,143 @@
+{
+  "priority": 0,
+  "post_on": "2099-01-01",
+  "template": "explainer",
+  "style": "naadu",
+  "account": "1",
+  "category": "HISTORY",
+  "english_sub": "EZHIMALA · PART 2",
+  "opening": {
+    "type": "none"
+  },
+  "design": "planet",
+  "topic": {
+    "title": "Mushikavamsa: the poem that chronicled Ezhimala's kings",
+    "category": "HISTORY",
+    "angle": "Follow-up to the Ezhimala / Mushika dynasty reel (71K views). An 11th-century Sanskrit poem by Atula, court poet of the Mushika king, lists the dynasty; some historians think it predates Kashmir's Rajatarangini by a few decades.",
+    "key_facts": [
+      "Mushika-vamsha: Sanskrit dynastic chronicle composed in the 11th century by the poet Atula.",
+      "Atula was court poet of the Mushaka king Srikantha alias Rajadharma (Ezhimala kingdom, north Kerala).",
+      "It names 97 kings who followed Nandana, son of the founder king.",
+      "If its dating holds, it may be the earliest known historical Sanskrit mahakavya, a few decades before Kalhana's Rajatarangini (c. 1148)."
+    ],
+    "sources": [
+      "Mushikavamsa (Atula, 11th c.)",
+      "Cracow Indological Studies (2013)"
+    ]
+  },
+  "planet": {
+    "km": 44,
+    "tex": 6144,
+    "ex": 1.4,
+    "center": {
+      "lat": 12.0291,
+      "lon": 75.216
+    },
+    "pins": [
+      {
+        "en": "EZHIMALA",
+        "q": "Ezhimala, Kannur, Kerala",
+        "lat": 12.0291,
+        "lon": 75.216
+      },
+      {
+        "en": "PAYYANUR",
+        "q": "Payyanur, Kannur, Kerala",
+        "lat": 12.1033,
+        "lon": 75.2036
+      }
+    ]
+  },
+  "headline": [
+    "EZHIMALA'S",
+    "LOST POEM"
+  ],
+  "accent_words": [
+    "POEM"
+  ],
+  "thumbnail_ml": "രാജതരംഗിണിക്കും മുമ്പ്, ഏഴിമലയിൽ ഒരു ചരിത്ര കാവ്യം?",
+  "thumbnail_accent": [
+    "ഏഴിമലയിൽ"
+  ],
+  "cover_visual": "",
+  "series": "ഏഴിമല #2",
+  "twist_scene": 3,
+  "hook_voiceover": "രാജതരംഗിണിക്കും മുമ്പ്, ഒരു ചരിത്ര കാവ്യം. കശ്മീരിലല്ല, നമ്മുടെ ഏഴിമലയിൽ. നിങ്ങൾക്കറിയാമോ?",
+  "scenes": [
+    {
+      "voiceover": "പതിനൊന്നാം നൂറ്റാണ്ട്. ഏഴിമലയിലെ മൂഷിക രാജാവിന്റെ കൊട്ടാരത്തിൽ, അതുലൻ എന്ന കവി ഒരു സംസ്കൃത കാവ്യം എഴുതി.",
+      "caption": "EZHIMALA · 11TH CENTURY",
+      "highlight": "11TH",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "പേര്, മൂഷികവംശം. ഏഴിമല ഭരിച്ച രാജവംശത്തിന്റെ കഥ, ഒരു മഹാകാവ്യമായി.",
+      "caption": "MUSHIKAVAMSA",
+      "highlight": "MUSHIKAVAMSA",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "ഇത് അറിയാമോ? സ്ഥാപകന്റെ മകൻ നന്ദനന് ശേഷം, 97 രാജാക്കന്മാരുടെ പേരുകൾ ഇതിലുണ്ട്.",
+      "caption": "97 KINGS",
+      "highlight": "97",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "കശ്മീരിലെ രാജതരംഗിണിയെക്കാൾ ഏതാനും പതിറ്റാണ്ട് പഴയതാകാം ഇതെന്ന് ചില ചരിത്രകാരന്മാർ. പയ്യന്നൂരിലെ സുഹൃത്തുക്കൾക്ക് അയയ്ക്കൂ.",
+      "caption": "OLDER THAN RAJATARANGINI?",
+      "highlight": "OLDER",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "ഏഴിമലയുടെ കഥ, ഭാഗം രണ്ട്. മൂഷികവംശം എന്ന കാവ്യത്തെക്കുറിച്ച് മുമ്പ് കേട്ടിട്ടുണ്ടോ? അതെ, ഇല്ല?",
+      "caption": "EZHIMALA · PART 2",
+      "highlight": "PART",
+      "kicker": "",
+      "labels": []
+    }
+  ],
+  "search_ml": [
+    "മൂഷികവംശം",
+    "ഏഴിമല ചരിത്രം",
+    "അതുലൻ"
+  ],
+  "hashtags": [
+    "Ezhimala",
+    "Payyanur",
+    "Kannur",
+    "UnexploredTruths",
+    "NorthMalabar"
+  ],
+  "fact_check": [
+    "'Older than Rajatarangini' is told as what some historians think, with a question mark on screen.",
+    "97 kings after Nandana, son of the founder: as in the Wikipedia summary of the text; legendary early genealogy.",
+    "Follow-up to the posted Ezhimala / Mushika dynasty reel (10 Nov); different subject (the poem), no reused footage.",
+    "Sources (full): https://en.wikipedia.org/wiki/Mushika-vamsha · https://en.wikipedia.org/wiki/Athula · https://journals.akademicka.pl/cis/article/view/1546 (Cracow Indological Studies, Dec 2013)"
+  ],
+  "sound_plan": {
+    "drone": "A",
+    "layers": [
+      {
+        "type": "gong",
+        "clip": 3,
+        "at": 0.3,
+        "f": 147
+      }
+    ]
+  },
+  "reach": {
+    "relatable": "Payyanur and Ezhimala people",
+    "emotion": "pride",
+    "useful": "a Kerala first most people never heard of",
+    "identity": "Payyanur friends",
+    "question": "കേട്ടിട്ടുണ്ടോ?",
+    "curiosity": "older than Rajatarangini?",
+    "score": 6
+  },
+  "instagram_caption": "രാജതരംഗിണിക്കും മുമ്പ്, ഏഴിമലയിൽ ഒരു ചരിത്ര കാവ്യം? 📜\nA history poem from Ezhimala that may be older than Rajatarangini.\n\nപതിനൊന്നാം നൂറ്റാണ്ടിൽ ഏഴിമലയിലെ മൂഷിക രാജാവിന്റെ ആസ്ഥാന കവി അതുലൻ എഴുതിയ സംസ്കൃത മഹാകാവ്യം: മൂഷികവംശം. സ്ഥാപകന്റെ മകൻ നന്ദനന് ശേഷം 97 രാജാക്കന്മാരുടെ പേരുകൾ ഇതിലുണ്ട്. കശ്മീരിലെ രാജതരംഗിണിയെക്കാൾ ഏതാനും പതിറ്റാണ്ട് പഴയതാകാം ഇതെന്ന് ചില ചരിത്രകാരന്മാർ കരുതുന്നു.\nIn the 11th century, Atula, court poet of Ezhimala's Mushika king, wrote the Mushikavamsa, a Sanskrit poem naming 97 kings. Some historians think it predates Kashmir's Rajatarangini by a few decades.\n\nഏഴിമലയുടെ കഥ, ഭാഗം 2. മൂഷികവംശത്തെക്കുറിച്ച് മുമ്പ് കേട്ടിട്ടുണ്ടോ? അതെ / ഇല്ല 👇\nപയ്യന്നൂരിലെ ആ സുഹൃത്തിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: Mushika-vamsha (Wikipedia) · Cracow Indological Studies (2013) · Map: Copernicus Sentinel-2, Copernicus DEM, © OpenStreetMap\n\n#Ezhimala #Payyanur #Kannur #UnexploredTruths #NorthMalabar",
+  "caption_final": "രാജതരംഗിണിക്കും മുമ്പ്, ഏഴിമലയിൽ ഒരു ചരിത്ര കാവ്യം? 📜\nA history poem from Ezhimala that may be older than Rajatarangini.\n\nപതിനൊന്നാം നൂറ്റാണ്ടിൽ ഏഴിമലയിലെ മൂഷിക രാജാവിന്റെ ആസ്ഥാന കവി അതുലൻ എഴുതിയ സംസ്കൃത മഹാകാവ്യം: മൂഷികവംശം. സ്ഥാപകന്റെ മകൻ നന്ദനന് ശേഷം 97 രാജാക്കന്മാരുടെ പേരുകൾ ഇതിലുണ്ട്. കശ്മീരിലെ രാജതരംഗിണിയെക്കാൾ ഏതാനും പതിറ്റാണ്ട് പഴയതാകാം ഇതെന്ന് ചില ചരിത്രകാരന്മാർ കരുതുന്നു.\nIn the 11th century, Atula, court poet of Ezhimala's Mushika king, wrote the Mushikavamsa, a Sanskrit poem naming 97 kings. Some historians think it predates Kashmir's Rajatarangini by a few decades.\n\nഏഴിമലയുടെ കഥ, ഭാഗം 2. മൂഷികവംശത്തെക്കുറിച്ച് മുമ്പ് കേട്ടിട്ടുണ്ടോ? അതെ / ഇല്ല 👇\nപയ്യന്നൂരിലെ ആ സുഹൃത്തിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: Mushika-vamsha (Wikipedia) · Cracow Indological Studies (2013) · Map: Copernicus Sentinel-2, Copernicus DEM, © OpenStreetMap\n\n#Ezhimala #Payyanur #Kannur #UnexploredTruths #NorthMalabar"
+}

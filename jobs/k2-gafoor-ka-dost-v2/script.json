@@ -1,0 +1,139 @@
+{
+  "priority": 0,
+  "post_on": "2099-01-01",
+  "template": "explainer",
+  "style": "naadu",
+  "account": "2",
+  "category": "PSYCHOLOGY",
+  "english_sub": "MERE EXPOSURE",
+  "opening": {
+    "type": "none"
+  },
+  "design": "planet",
+  "topic": {
+    "title": "ഗഫൂർ കാ ദോസ്ത്: 1987ലെ ഡയലോഗ് ഇന്നും ചിരിപ്പിക്കുന്നത്",
+    "category": "PSYCHOLOGY",
+    "angle": "Why a 1987 line still works: familiarity makes it easy to process (mere exposure), but repetition alone wears a joke out; the line lives because we reuse it in new situations.",
+    "key_facts": [
+      "Nadodikkattu (1987): Gafoor takes money promising to take Dasan and Vijayan to the Gulf, tells them to say 'Gafoor ka dost' if caught, and leaves them near Marina Beach, Madras.",
+      "Mere exposure effect: Zajonc (1968).",
+      "Liking rises with repetition and then falls: Bornstein (1989) meta-analysis.",
+      "The new situation supplies the surprise (claim as corrected in docs/kathayum-sathyangalum/ideas.md #13)."
+    ],
+    "sources": [
+      "Nadodikkattu (1987), in words only",
+      "Zajonc (1968)",
+      "Bornstein (1989)"
+    ]
+  },
+  "planet": {
+    "km": 44,
+    "tex": 6144,
+    "ex": 1.4,
+    "center": {
+      "lat": 13.05,
+      "lon": 80.2824
+    },
+    "pins": [
+      {
+        "en": "MARINA",
+        "q": "Marina Beach, Chennai",
+        "lat": 13.05,
+        "lon": 80.2824
+      }
+    ]
+  },
+  "headline": [
+    "ഗഫൂർ കാ",
+    "ദോസ്ത്"
+  ],
+  "accent_words": [
+    "ദോസ്ത്"
+  ],
+  "thumbnail_ml": "1987ലെ ഡയലോഗ്. ഇന്നും ചിരി. എന്തുകൊണ്ട്?",
+  "thumbnail_accent": [
+    "ഇന്നും"
+  ],
+  "cover_visual": "",
+  "series": "സത്യം #23",
+  "twist_scene": 3,
+  "hook_voiceover": "ഗഫൂർ കാ ദോസ്ത്. 1987ലെ ഒരു ഡയലോഗ്. ഇന്നും ചിരി. എന്തുകൊണ്ട് എന്ന് നിങ്ങൾക്കറിയാമോ?",
+  "scenes": [
+    {
+      "voiceover": "നാടോടിക്കാറ്റിൽ, ദാസനെയും വിജയനെയും ഗൾഫിൽ എത്തിക്കാമെന്ന് പറഞ്ഞ്, ഗഫൂർ പണം വാങ്ങി.",
+      "caption": "നാടോടിക്കാറ്റ് · 1987",
+      "highlight": "1987",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "പിടിച്ചാൽ പറയാൻ ഒരു വാക്ക്: ഗഫൂർ കാ ദോസ്ത്. പക്ഷേ ഇറക്കിവിട്ടത്, മദ്രാസിലെ മറീന ബീച്ചിൽ.",
+      "caption": "ഗഫൂർ കാ ദോസ്ത്",
+      "highlight": "ദോസ്ത്",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "സത്യം: പലതവണ കേട്ടത് തലച്ചോറിന് എളുപ്പമാണ്. ആ പരിചയം, ഇഷ്ടമായി തോന്നും. ആ ദോസ്തിന് അയയ്ക്കൂ.",
+      "caption": "പരിചയം, ഇഷ്ടം",
+      "highlight": "ഇഷ്ടം",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "പക്ഷേ ഒരേ തമാശ പലതവണ കേട്ടാൽ മടുക്കും. ഇത് ജീവിക്കുന്നത്, നമ്മൾ ഇതിനെ പുതിയ സന്ദർഭങ്ങളിൽ ഉപയോഗിക്കുന്നതുകൊണ്ടാണ്.",
+      "caption": "പുതിയ സന്ദർഭം",
+      "highlight": "പുതിയ",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "പരിചയം ചിരി തുടങ്ങും, പുതിയ സന്ദർഭം അത് പുതുക്കും. ഈ ഡയലോഗ് ഇന്നും നിങ്ങൾ ഉപയോഗിക്കാറുണ്ടോ? അതെ, ഇല്ല?",
+      "caption": "ഇന്നും ഉപയോഗിക്കാറുണ്ടോ?",
+      "highlight": "ഇന്നും",
+      "kicker": "",
+      "labels": []
+    }
+  ],
+  "search_ml": [
+    "ഗഫൂർ കാ ദോസ്ത്",
+    "നാടോടിക്കാറ്റ്",
+    "മാമുക്കോയ"
+  ],
+  "hashtags": [
+    "KathayumSathyangalum",
+    "GafoorKaDost",
+    "Nadodikkattu",
+    "Psychology",
+    "MalayalamReels"
+  ],
+  "fact_check": [
+    "Film referenced in words only: no stills, clips, posters, actor photos or songs.",
+    "Scene facts (Gafoor, the code line, Marina Beach): The News Minute pieces on Nadodikkattu and Mamukkoya.",
+    "Do not claim the joke gets funnier with each viewing: Bornstein 1989 shows liking rises then falls.",
+    "Sources (full): https://www.thenewsminute.com/kerala/thug-life-mamukkoya-veteran-comedian-malayalis-adore-154360 · https://www.thenewsminute.com/article/pavanayi-shavamaayi-why-we-love-evergreen-characters-nadodikattu-71463 · Zajonc, R. B. (1968); Bornstein, R. F. (1989), Psychological Bulletin"
+  ],
+  "sound_plan": {
+    "drone": "A",
+    "layers": [
+      {
+        "type": "gong",
+        "clip": 3,
+        "at": 0.3,
+        "f": 147
+      }
+    ]
+  },
+  "reach": {
+    "relatable": "everyone has used the line",
+    "emotion": "nostalgia + laughter",
+    "useful": "why some jokes never die",
+    "identity": "the friend you call 'dost'",
+    "question": "ഇന്നും ഉപയോഗിക്കാറുണ്ടോ?",
+    "curiosity": "why a 1987 line still works",
+    "score": 6
+  },
+  "voice_provider": "auto",
+  "instagram_caption": "ഗഫൂർ കാ ദോസ്ത് 😄 1987ലെ ഒരു ഡയലോഗ്, ഇന്നും ചിരി.\n\nനാടോടിക്കാറ്റിൽ ദാസനെയും വിജയനെയും ഗൾഫിൽ എത്തിക്കാമെന്ന് പറഞ്ഞ് ഗഫൂർ പണം വാങ്ങി. പിടിച്ചാൽ പറയാൻ ഒരു വാക്ക് കൊടുത്തു: 'ഗഫൂർ കാ ദോസ്ത്'. ഇറക്കിവിട്ടത് മദ്രാസിലെ മറീന ബീച്ചിൽ.\n\nസത്യം: മിയർ എക്സ്പോഷർ (mere exposure). പലതവണ കേട്ട വാക്ക് തലച്ചോറിന് എളുപ്പമാണ്; ആ പരിചയം ഇഷ്ടമായി തോന്നും. പക്ഷേ ഒരേ തമാശ പലതവണ കേട്ടാൽ മടുക്കും. ഈ ഡയലോഗ് ഇന്നും ജീവിക്കുന്നത്, നമ്മൾ അതിനെ പുതിയ പുതിയ സന്ദർഭങ്ങളിൽ ഉപയോഗിക്കുന്നതുകൊണ്ടാണ്.\n\nഓർമ്മയിൽ മാമുക്കോയ 🤍\n\nഈ ഡയലോഗ് നിങ്ങൾ ഇന്നും ഉപയോഗിക്കാറുണ്ടോ? അതെ / ഇല്ല 👇\nനിങ്ങളുടെ ആ ദോസ്തിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: The News Minute (Nadodikkattu, Mamukkoya) · Zajonc (1968) · Bornstein (1989) · Map: Copernicus Sentinel-2, Copernicus DEM, © OpenStreetMap\n\n#KathayumSathyangalum #GafoorKaDost #Nadodikkattu #Psychology #MalayalamReels",
+  "caption_final": "ഗഫൂർ കാ ദോസ്ത് 😄 1987ലെ ഒരു ഡയലോഗ്, ഇന്നും ചിരി.\n\nനാടോടിക്കാറ്റിൽ ദാസനെയും വിജയനെയും ഗൾഫിൽ എത്തിക്കാമെന്ന് പറഞ്ഞ് ഗഫൂർ പണം വാങ്ങി. പിടിച്ചാൽ പറയാൻ ഒരു വാക്ക് കൊടുത്തു: 'ഗഫൂർ കാ ദോസ്ത്'. ഇറക്കിവിട്ടത് മദ്രാസിലെ മറീന ബീച്ചിൽ.\n\nസത്യം: മിയർ എക്സ്പോഷർ (mere exposure). പലതവണ കേട്ട വാക്ക് തലച്ചോറിന് എളുപ്പമാണ്; ആ പരിചയം ഇഷ്ടമായി തോന്നും. പക്ഷേ ഒരേ തമാശ പലതവണ കേട്ടാൽ മടുക്കും. ഈ ഡയലോഗ് ഇന്നും ജീവിക്കുന്നത്, നമ്മൾ അതിനെ പുതിയ പുതിയ സന്ദർഭങ്ങളിൽ ഉപയോഗിക്കുന്നതുകൊണ്ടാണ്.\n\nഓർമ്മയിൽ മാമുക്കോയ 🤍\n\nഈ ഡയലോഗ് നിങ്ങൾ ഇന്നും ഉപയോഗിക്കാറുണ്ടോ? അതെ / ഇല്ല 👇\nനിങ്ങളുടെ ആ ദോസ്തിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: The News Minute (Nadodikkattu, Mamukkoya) · Zajonc (1968) · Bornstein (1989) · Map: Copernicus Sentinel-2, Copernicus DEM, © OpenStreetMap\n\n#KathayumSathyangalum #GafoorKaDost #Nadodikkattu #Psychology #MalayalamReels"
+}

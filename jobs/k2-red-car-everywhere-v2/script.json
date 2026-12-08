@@ -1,0 +1,135 @@
+{
+  "priority": 0,
+  "post_on": "2099-01-01",
+  "template": "explainer",
+  "style": "naadu",
+  "account": "2",
+  "category": "PSYCHOLOGY",
+  "english_sub": "FREQUENCY ILLUSION",
+  "opening": {
+    "type": "none"
+  },
+  "design": "planet",
+  "topic": {
+    "title": "വാങ്ങാൻ തീരുമാനിച്ചു. ഇപ്പോൾ എല്ലായിടത്തും അത്.",
+    "category": "PSYCHOLOGY",
+    "angle": "Decide to buy a red car and suddenly Kochi's roads are full of them. Truth: frequency illusion, a name Arnold Zwicky gave it in 2005; selective attention plus confirmation bias.",
+    "key_facts": [
+      "'Frequency illusion' was named by linguist Arnold Zwicky in a 2005 Language Log post.",
+      "Zwicky described it as a result of selective attention and confirmation bias.",
+      "Also called the Baader-Meinhof phenomenon (1994 newspaper letter)."
+    ],
+    "sources": [
+      "Arnold Zwicky, Language Log (2005)"
+    ]
+  },
+  "planet": {
+    "km": 44,
+    "tex": 6144,
+    "ex": 1.4,
+    "center": {
+      "lat": 9.9667,
+      "lon": 76.3183
+    },
+    "pins": [
+      {
+        "en": "VYTTILA",
+        "q": "Vyttila, Kochi, Kerala",
+        "lat": 9.9667,
+        "lon": 76.3183
+      }
+    ]
+  },
+  "headline": [
+    "എല്ലായിടത്തും",
+    "അത്"
+  ],
+  "accent_words": [
+    "എല്ലായിടത്തും"
+  ],
+  "thumbnail_ml": "വാങ്ങാൻ തീരുമാനിച്ചു. ഇപ്പോൾ എല്ലായിടത്തും അത്.",
+  "thumbnail_accent": [
+    "എല്ലായിടത്തും"
+  ],
+  "cover_visual": "",
+  "series": "സത്യം #25",
+  "twist_scene": 3,
+  "hook_voiceover": "ഒരു ചുവന്ന കാർ വാങ്ങാൻ തീരുമാനിച്ചു. പിറ്റേന്ന്, റോഡ് നിറയെ ചുവന്ന കാറുകൾ. എന്തുകൊണ്ടെന്ന് നിങ്ങൾക്കറിയാമോ?",
+  "scenes": [
+    {
+      "voiceover": "കൊച്ചി, വൈറ്റില. ഷോറൂമിൽ നിന്ന് ഇറങ്ങിയതേയുള്ളൂ. സിഗ്നലിൽ ഒന്ന്, പാലത്തിൽ രണ്ട്, പാർക്കിങ്ങിൽ മൂന്ന്.",
+      "caption": "ചുവന്ന കാർ",
+      "highlight": "ചുവന്ന",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "ചുവന്ന കാറുകൾ പെട്ടെന്ന് കൂടിയോ? ഇല്ല. അവ എന്നും അവിടെ ഉണ്ടായിരുന്നു.",
+      "caption": "എണ്ണം കൂടിയോ? ഇല്ല",
+      "highlight": "ഇല്ല",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "സത്യം: തലച്ചോർ ഇപ്പോൾ ചുവന്ന കാർ തിരയുകയാണ്. കണ്ടത് ശ്രദ്ധിക്കും, ബാക്കി വിട്ടുകളയും. ഇതാണ് ഫ്രീക്വൻസി ഇല്യൂഷൻ.",
+      "caption": "തലച്ചോർ തിരയുന്നു",
+      "highlight": "തിരയുന്നു",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "ഒരു ഭാഷാശാസ്ത്രജ്ഞൻ, ആർനോൾഡ് സ്വിക്കി, 2005ൽ ഇട്ട പേര്. പുതിയ ഫോൺ വാങ്ങിയ സുഹൃത്തിന് അയയ്ക്കൂ.",
+      "caption": "ശ്രദ്ധ + വിശ്വാസം",
+      "highlight": "ശ്രദ്ധ",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "പുതിയ വാക്ക്, പുതിയ പാട്ട്, പുതിയ കാർ. നിങ്ങൾക്ക് ഇത് സംഭവിച്ചിട്ടുണ്ടോ? അതെ, ഇല്ല?",
+      "caption": "നിങ്ങൾക്കും സംഭവിച്ചോ?",
+      "highlight": "സംഭവിച്ചോ?",
+      "kicker": "",
+      "labels": []
+    }
+  ],
+  "search_ml": [
+    "ഫ്രീക്വൻസി ഇല്യൂഷൻ",
+    "ബാഡർ മെയിൻഹോഫ്",
+    "എല്ലായിടത്തും കാണുന്നു"
+  ],
+  "hashtags": [
+    "KathayumSathyangalum",
+    "FrequencyIllusion",
+    "Kochi",
+    "Psychology",
+    "MalayalamReels"
+  ],
+  "fact_check": [
+    "The car story is an illustrative everyday story, not a real person; no car brands named or drawn.",
+    "Zwicky named it in 2005 in a blog post (Language Log), not a study: said as 'ഒരു ഭാഷാശാസ്ത്രജ്ഞൻ ഇട്ട പേര്'.",
+    "Sources (full): https://en.wikipedia.org/wiki/Frequency_illusion · https://languagelog.ldc.upenn.edu/nll/?p=42180 · docs/kathayum-sathyangalum/ideas.md #19 (title and framing)"
+  ],
+  "sound_plan": {
+    "drone": "A",
+    "layers": [
+      {
+        "type": "gong",
+        "clip": 3,
+        "at": 0.3,
+        "f": 147
+      }
+    ]
+  },
+  "reach": {
+    "relatable": "everyone who bought a phone or car",
+    "emotion": "surprise",
+    "useful": "why things feel everywhere",
+    "identity": "the friend with a new phone",
+    "question": "സംഭവിച്ചിട്ടുണ്ടോ?",
+    "curiosity": "road suddenly full of red cars",
+    "score": 7
+  },
+  "voice_provider": "auto",
+  "instagram_caption": "ഒരു ചുവന്ന കാർ വാങ്ങാൻ തീരുമാനിച്ചു... പിറ്റേന്ന് റോഡ് നിറയെ ചുവന്ന കാറുകൾ 🚗\n\nകൊച്ചി, വൈറ്റില. സിഗ്നലിൽ ഒന്ന്, പാലത്തിൽ രണ്ട്, പാർക്കിങ്ങിൽ മൂന്ന്. ചുവന്ന കാറുകൾ പെട്ടെന്ന് കൂടിയോ? ഇല്ല. അവ എന്നും അവിടെ ഉണ്ടായിരുന്നു.\n\nസത്യം: ഫ്രീക്വൻസി ഇല്യൂഷൻ (frequency illusion). തലച്ചോർ ഇപ്പോൾ ചുവന്ന കാർ തിരയുകയാണ്; കണ്ടത് ശ്രദ്ധിക്കും, ബാക്കി വിട്ടുകളയും, പിന്നെ 'എല്ലായിടത്തും ഉണ്ട്' എന്ന് ഉറപ്പിക്കും. ഭാഷാശാസ്ത്രജ്ഞൻ ആർനോൾഡ് സ്വിക്കി 2005ൽ ഇട്ട പേരാണിത്.\n\nനിങ്ങൾക്ക് ഇത് സംഭവിച്ചിട്ടുണ്ടോ? അതെ / ഇല്ല 👇\nപുതിയ ഫോൺ വാങ്ങിയ ആ സുഹൃത്തിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: Arnold Zwicky, Language Log (2005) · Map: Copernicus Sentinel-2, Copernicus DEM, © OpenStreetMap\n\n#KathayumSathyangalum #FrequencyIllusion #Kochi #Psychology #MalayalamReels",
+  "caption_final": "ഒരു ചുവന്ന കാർ വാങ്ങാൻ തീരുമാനിച്ചു... പിറ്റേന്ന് റോഡ് നിറയെ ചുവന്ന കാറുകൾ 🚗\n\nകൊച്ചി, വൈറ്റില. സിഗ്നലിൽ ഒന്ന്, പാലത്തിൽ രണ്ട്, പാർക്കിങ്ങിൽ മൂന്ന്. ചുവന്ന കാറുകൾ പെട്ടെന്ന് കൂടിയോ? ഇല്ല. അവ എന്നും അവിടെ ഉണ്ടായിരുന്നു.\n\nസത്യം: ഫ്രീക്വൻസി ഇല്യൂഷൻ (frequency illusion). തലച്ചോർ ഇപ്പോൾ ചുവന്ന കാർ തിരയുകയാണ്; കണ്ടത് ശ്രദ്ധിക്കും, ബാക്കി വിട്ടുകളയും, പിന്നെ 'എല്ലായിടത്തും ഉണ്ട്' എന്ന് ഉറപ്പിക്കും. ഭാഷാശാസ്ത്രജ്ഞൻ ആർനോൾഡ് സ്വിക്കി 2005ൽ ഇട്ട പേരാണിത്.\n\nനിങ്ങൾക്ക് ഇത് സംഭവിച്ചിട്ടുണ്ടോ? അതെ / ഇല്ല 👇\nപുതിയ ഫോൺ വാങ്ങിയ ആ സുഹൃത്തിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: Arnold Zwicky, Language Log (2005) · Map: Copernicus Sentinel-2, Copernicus DEM, © OpenStreetMap\n\n#KathayumSathyangalum #FrequencyIllusion #Kochi #Psychology #MalayalamReels"
+}
