@@ -20,7 +20,8 @@ THREE_JS = (config.ROOT / "vendor" / "three.min.js").resolve().as_uri()
 EXTRA_JS = "".join(f'<script src="{u}"></script>' for u in [
     (config.ROOT / "vendor" / "gsap.min.js").resolve().as_uri(), (config.ROOT / "vendor" / "geo_lines.js").resolve().as_uri(),
     (Path(__file__).resolve().parent / "lib" / "globe3d.js").as_uri(), (Path(__file__).resolve().parent / "lib" / "cartoon.js").as_uri(),
-    (Path(__file__).resolve().parent / "lib" / "planet.js").as_uri()])
+    (Path(__file__).resolve().parent / "lib" / "planet.js").as_uri(),
+    (config.ROOT / "vendor" / "maplibre-gl.js").resolve().as_uri(), (Path(__file__).resolve().parent / "lib" / "vmap.js").as_uri()])   # VMAP: 3D vector maps
 
 
 class AnimationError(Exception):
@@ -145,7 +146,7 @@ def render(js_code: str, accent: str, duration: float, seed: int,
             page.wait_for_load_state("load")
 
             def frame(t: float) -> None:
-                page.evaluate("t => { window.renderFrame(t); if (window.overlayFrame) window.overlayFrame(t); }", t)
+                page.evaluate("async t => { await window.renderFrame(t); if (window.overlayFrame) await window.overlayFrame(t); }", t)
                 if errors:
                     raise AnimationError(f"At t={t:.2f}s: " + "; ".join(errors[:3]))
 
@@ -167,7 +168,7 @@ def render(js_code: str, accent: str, duration: float, seed: int,
             fast = not wrap and page.evaluate("document.querySelectorAll('canvas').length") == 1
             if fast:
                 import base64, io
-                b64 = page.evaluate("t => { window.renderFrame(t); return document.querySelector('canvas').toDataURL('image/jpeg', 0.97).split(',')[1]; }", duration / 2)
+                b64 = page.evaluate("async t => { await window.renderFrame(t); return document.querySelector('canvas').toDataURL('image/jpeg', 0.97).split(',')[1]; }", duration / 2)
                 img = Image.open(io.BytesIO(base64.b64decode(b64))).convert("L")
                 fast = max(ImageStat.Stat(img).stddev) >= 4 and img.size == (W, H)
             ffmpeg = subprocess.Popen(
@@ -180,7 +181,7 @@ def render(js_code: str, accent: str, duration: float, seed: int,
             for start in range(0, frames, BATCH):
                 ts = [i / FPS for i in range(start, min(frames, start + BATCH))]
                 if fast:
-                    batch = page.evaluate("ts => ts.map(t => { window.renderFrame(t); return document.querySelector('canvas').toDataURL('image/jpeg', 0.97).split(',')[1]; })", ts)
+                    batch = page.evaluate("async ts => { const out = []; for (const t of ts) { await window.renderFrame(t); out.push(document.querySelector('canvas').toDataURL('image/jpeg', 0.97).split(',')[1]); } return out; }", ts)
                     if errors:
                         raise AnimationError(f"At t={ts[0]:.2f}s: " + "; ".join(errors[:3]))
                     for b in batch:

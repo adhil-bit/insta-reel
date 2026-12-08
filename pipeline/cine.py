@@ -65,7 +65,7 @@ JS = r"""
   const CINE = window.CINE = { e: 0, layer(depth, fn) {
     g.save(); const z = 1.06 + C.push * CINE.e * depth * (C.dir > 0 ? 1 : -1) + (C.dir > 0 ? 0 : C.push * depth);
     g.translate(540 + C.pan * (CINE.e - 0.5) * depth * C.dir, 1000); g.scale(z, z); g.translate(-540, -1000); fn(); g.restore(); } };
-  window.renderFrame = function (t) {
+  window.renderFrame = async function (t) {   // async: a scene may wait for map tiles (VMAP); sync scenes are unaffected
     const D = DURATION, k = cl(t / D);
     const e = C.i === 0 ? 1 - Math.pow(1 - k, 2) : (k < 0.5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2);
     CINE.e = e;
@@ -77,7 +77,7 @@ JS = r"""
     if (C.layered) { g.translate(540 + wx, 1000); g.scale(1 + kick, 1 + kick); g.translate(-540, -1000); }
     else { const z = 1.06 + kick + C.push * (C.dir > 0 ? e : 1 - e), px = C.pan * (e - 0.5) * C.dir;
       g.translate(540 + px + wx, 1000); g.scale(z, z); g.translate(-540, -1000); }
-    orig(t);
+    await orig(t);
     g.restore();
     const T = t + C.t0;
     g.save(); g.setTransform(1, 0, 0, 1, 0, 0);
