@@ -88,10 +88,13 @@ def sentinel_mosaic(bounds, shape, fill=None):
     if items:   # same-day passes first (one orbit = one light and season), then the rest by cloud cover
         day = items[0]["properties"].get("datetime", "")[:10]
         items = sorted(items, key=lambda it: (it["properties"].get("datetime", "")[:10] != day, it["properties"].get("eo:cloud_cover", 99)))
-    with rasterio.Env(**env):
-        for it in items[:12]:
+    def take(cands, cap):
+        nonlocal have
+        for it in cands[:cap]:
             if have.mean() > 0.995:
                 break
+            if it.get("id") in used:
+                continue
             try:
                 vis = it["assets"]["visual"]["href"]; scl = it["assets"]["scl"]["href"]
                 with rasterio.open(vis) as src, WarpedVRT(src, crs=dst, transform=tr, width=wd, height=h, resampling=Resampling.bilinear) as v:
@@ -101,21 +104,48 @@ def sentinel_mosaic(bounds, shape, fill=None):
             except Exception as ex:
                 print("skip scene", it.get("id"), ex); continue
             good = (rgb.sum(-1) > 0) & ~np.isin(c, [0, 1, 3, 8, 9, 10])
-            take = good & ~have
+            new = good & ~have
+            if not new.any():
+                continue
             ov = good & have
             if ov.sum() > 2000:   # colour-match this pass to the mosaic where they overlap, so no seam shows
                 for ch in range(3):
                     a, b = rgb[..., ch][ov], out[..., ch][ov]
                     rgb[..., ch] = (rgb[..., ch] - a.mean()) * (b.std() / max(a.std(), 1e-3)) + b.mean()
-            out[take] = rgb[take]; have |= take; used.append(it["id"])
+            out[new] = rgb[new]; have |= new; used.append(it["id"])
             print(f"scene {it['id']} cloud {it['properties'].get('eo:cloud_cover')}: filled {have.mean():.3f}")
+    with rasterio.Env(**env):
+        take(items, 30)
+        if have.mean() < 0.995:   # a granule still missing: search again with more cloud allowed and a wider date range
+            body2 = dict(body, limit=80, datetime="2023-01-01T00:00:00Z/2026-11-30T23:59:59Z", query={"eo:cloud_cover": {"lt": 60}})
+            more = _get("https://earth-search.aws.element84.com/v1/search", data=body2).get("features", [])
+            print(f"gaps left ({1 - have.mean():.1%}); second search: {len(more)} scenes")
+            take(sorted(more, key=lambda it: it["properties"].get("eo:cloud_cover", 99)), 40)
     if fill is not None and not have.all():                 # caller's fallback image for gaps (e.g. open sea)
         soft = np.asarray(Image.fromarray((have * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(6)), np.float32)[..., None] / 255
         out = out * soft + np.asarray(fill, np.float32) * (1 - soft)
-    elif not have.all():                                      # any gaps: blur-fill from neighbours
-        fill = np.asarray(Image.fromarray(out.astype(np.uint8)).filter(ImageFilter.GaussianBlur(25)), np.float32)
-        out[~have] = fill[~have]
+    elif not have.all():                                      # any gaps left: push-pull fill from the surrounding land (never black)
+        print(f"filling {1 - have.mean():.1%} gaps from neighbours")
+        out = _pushpull(out, have)
     return np.clip(out, 0, 255).astype(np.uint8), used
+
+
+def _pushpull(img, mask):
+    """Fill holes with the average of the nearest known pixels, coarse to fine: big holes get the colour of the land around them."""
+    a, m, levels = img * mask[..., None], mask.astype(np.float32), []
+    while min(m.shape) > 4:
+        levels.append((a, m))
+        H2, W2 = m.shape[0] // 2, m.shape[1] // 2
+        a = a[:H2 * 2, :W2 * 2].reshape(H2, 2, W2, 2, 3).sum((1, 3)); m = m[:H2 * 2, :W2 * 2].reshape(H2, 2, W2, 2).sum((1, 3))
+    filled = a / np.maximum(m, 1e-6)[..., None]
+    for a, m in reversed(levels):
+        up = np.repeat(np.repeat(filled, 2, 0), 2, 1)
+        up = np.pad(up, ((0, m.shape[0] - up.shape[0]), (0, m.shape[1] - up.shape[1]), (0, 0)), mode="edge")
+        pu = np.pad(up, ((1, 1), (1, 1), (0, 0)), mode="edge")             # 3x3 smoothing: no blocky steps from the coarse levels
+        up = sum(pu[i:i + up.shape[0], j:j + up.shape[1]] for i in range(3) for j in range(3)) / 9
+        w = np.clip(m, 0, 1)[..., None]
+        filled = (a / np.maximum(m, 1e-6)[..., None]) * w + up * (1 - w)
+    return filled
 
 
 def grade(img):

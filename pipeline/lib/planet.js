@@ -102,7 +102,7 @@ const PLANET = (() => {
       gl_FragColor = vec4(grade(haze(c, V, d, vW.y)), 1.0);
     }`;
   const FLAT = `varying vec3 vW; uniform vec3 uGain, uFlat;` + GLSL + `
-    void main() { vec3 V = vW - cameraPosition; float d = length(V); V /= d; vec3 c = uFlat * uFlat * uGain * (uSunC * 0.56 + uSkyC * 0.44) * mix(vec3(1.0), vec3(0.34, 0.40, 0.62), uNight); gl_FragColor = vec4(grade(haze(c, V, d, 0.0)), 1.0); }`;
+    void main() { vec3 V = vW - cameraPosition; float d = length(V); V /= d; vec3 c = (uFlat * uFlat * 1.9 + 0.035) * uGain * (uSunC * 0.56 + uSkyC * 0.44)   /* brighter: the squared average read as a dark slab past the tile edge */ * mix(vec3(1.0), vec3(0.34, 0.40, 0.62), uNight); gl_FragColor = vec4(grade(haze(c, V, d, 0.0)), 1.0); }`;
   const SKY = `varying vec3 vW;` + GLSL + `
     void main() {
       vec3 d = normalize(vW - cameraPosition), c = skyCol(d);
@@ -181,7 +181,38 @@ const PLANET = (() => {
     for (let i = 0; i < 46; i++) { const sp = new THREE.Sprite(new THREE.SpriteMaterial({map: ctex, transparent: true, depthWrite: false, opacity: 0.55, fog: false}));
       const s = gw * (0.06 + r3() * 0.09); sp.scale.set(s, s * 0.5, 1);
       sp.userData = {x: (r3() - 0.5) * gw * 1.3, z: (r3() - 0.5) * gh * 1.3, y: PL.zmax_km * EX + 0.35 + r3() * 1.4, v: 0.08 + r3() * 0.12}; sc.add(sp); clouds.push(sp); }
-    S = {r, gl, sc, cam, Hm, hw, hh, G, mat, U, dome, clouds, paths: [], gw, gh};
+    // diorama block walls (shot.block): the tile as a slab of land cut out of the earth, soil and rock strata on its sides
+    const DEP = Math.max(gw, gh) * 0.07, wv = [], wi = [], ws = [], wsea = [];
+    const edge = (n, at, shade) => { const b0 = wv.length / 3;
+      for (let j = 0; j < n; j++) { const [x, z, h] = at(j), top = Math.max(h, 0); wv.push(x, top, z, x, -DEP, z); ws.push(shade, shade); wsea.push(h <= 0 ? 1 : 0, h <= 0 ? 1 : 0); }
+      for (let j = 0; j < n - 1; j++) { const a = b0 + j * 2; wi.push(a, a + 1, a + 2, a + 1, a + 3, a + 2); } };
+    const sxw = gw / (hw - 1), szw = gh / (hh - 1);
+    edge(hw, j => [-gw / 2 + j * sxw, -gh / 2, Hm[j]], 0.72);                                   // north
+    edge(hw, j => [-gw / 2 + j * sxw, gh / 2, Hm[(hh - 1) * hw + j]], 1.0);                   // south (sunlit)
+    edge(hh, j => [-gw / 2, -gh / 2 + j * szw, Hm[j * hw]], 0.84);                            // west
+    edge(hh, j => [gw / 2, -gh / 2 + j * szw, Hm[j * hw + hw - 1]], 0.95);                    // east
+    const wg = new THREE.BufferGeometry(); wg.setAttribute('position', new THREE.Float32BufferAttribute(wv, 3));
+    wg.setAttribute('shade', new THREE.Float32BufferAttribute(ws, 1)); wg.setAttribute('sea', new THREE.Float32BufferAttribute(wsea, 1)); wg.setIndex(wi);
+    const walls = new THREE.Mesh(wg, new THREE.ShaderMaterial({side: THREE.DoubleSide, uniforms: {uD: {value: DEP}},
+      vertexShader: 'attribute float shade; attribute float sea; varying float vS; varying float vSea; varying vec3 vP; void main(){ vS = shade; vSea = sea; vP = position; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
+      fragmentShader: `uniform float uD; varying float vS; varying float vSea; varying vec3 vP;
+        float h1(vec2 p){ return fract(sin(dot(p, vec2(12.9898, 78.233))) * 43758.5453); }
+        void main(){ float d = clamp(-vP.y / uD, 0.0, 1.0); vec3 c;
+          if (vP.y > 0.0) c = vec3(0.44, 0.24, 0.13);
+          else if (vSea > 0.5 && d < 0.10) c = vec3(0.10, 0.30, 0.40);
+          else if (d < 0.20) c = vec3(0.56, 0.31, 0.17);
+          else if (d < 0.45) c = vec3(0.74, 0.60, 0.40);
+          else if (d < 0.72) c = vec3(0.46, 0.44, 0.42);
+          else c = vec3(0.26, 0.23, 0.21);
+          float g = h1(floor(vec2(vP.x + vP.z, vP.y) * vec2(9.0, 60.0))); c *= 0.9 + 0.12 * g;
+          float b = min(fract(d * 3.6), 1.0 - fract(d * 3.6)); c *= 0.82 + 0.18 * smoothstep(0.0, 0.03, b);
+          c *= 0.9 + 0.1 * smoothstep(0.0, 1.0, 1.0 - d);
+          gl_FragColor = vec4(c * vS, 1.0); }`}));
+    walls.visible = false; sc.add(walls);
+    // lights for the diorama props and the water (the land has its own shader light)
+    sc.add(new THREE.HemisphereLight(0xdfe9ff, 0x3a4a2a, 0.9));
+    const sun = new THREE.DirectionalLight(0xfff0d6, 1.05); sun.position.set(31, 25, 30); sc.add(sun);
+    S = {r, gl, sc, cam, Hm, hw, hh, G, mat, U, dome, clouds, paths: [], gw, gh, props: {}, waters: {}, walls, skirt};
     for (const p of (PL.paths || [])) S.paths.push(buildPath(p));
   }
   function hAt(lat, lon) {
@@ -235,6 +266,53 @@ const PLANET = (() => {
     c.pitch = cl(c.pitch, 4, 89.5); return c;
   }
 
+  // ---- diorama layer (explain.the.planet-style "3D illustration, not to scale"): low-poly props stood on the terrain ----
+  // shot.props: [{kind: 'house' | 'palm' | 'temple' | 'boat', at: 'PIN' | [lat, lon], n, r (km radius), size, t0, seed}]
+  const PM = {};
+  function pmat(c) { return PM[c] || (PM[c] = new THREE.MeshStandardMaterial({color: c, roughness: 0.85, metalness: 0, flatShading: true})); }
+  function propMesh(kind, sz, rnd) {
+    const o = new THREE.Group(), walls = ['#f3eee2', '#f2d9a6', '#e9e4d8', '#d8e6ee', '#f0c9a8'], roofs = ['#b4492c', '#8f3a22', '#c0632a'];
+    if (kind === 'house') {
+      const w = 0.11 * sz, h = 0.07 * sz, d = 0.08 * sz;
+      const b = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), pmat(walls[Math.floor(rnd() * walls.length)])); b.position.y = h / 2; o.add(b);
+      const r = new THREE.Mesh(new THREE.ConeGeometry(Math.hypot(w, d) * 0.62, h * 0.9, 4), pmat(roofs[Math.floor(rnd() * roofs.length)])); r.position.y = h + h * 0.45; r.rotation.y = Math.PI / 4; o.add(r);
+    } else if (kind === 'palm') {
+      const h = (0.16 + rnd() * 0.06) * sz, tr = new THREE.Mesh(new THREE.CylinderGeometry(0.005 * sz, 0.009 * sz, h, 5), pmat('#6b4a2c')); tr.position.y = h / 2; tr.rotation.z = (rnd() - 0.5) * 0.25; o.add(tr);
+      for (let i = 0; i < 7; i++) { const lg = new THREE.BoxGeometry(0.085 * sz, 0.004 * sz, 0.024 * sz); lg.translate(0.0425 * sz, 0, 0);   // a frond pivots at the crown and droops
+        const piv = new THREE.Group(); piv.position.set(Math.sin(tr.rotation.z) * -h * 0.5, h, 0); piv.rotation.y = i * 0.9 + rnd() * 0.3;
+        const f = new THREE.Mesh(lg, pmat(i % 2 ? '#3f7a3a' : '#2f6a2e')); f.rotation.z = -0.35 - rnd() * 0.3; piv.add(f); o.add(piv); }
+    } else if (kind === 'temple') {
+      const base = new THREE.Mesh(new THREE.BoxGeometry(0.2 * sz, 0.08 * sz, 0.2 * sz), pmat('#e9dcc0')); base.position.y = 0.04 * sz; o.add(base);
+      [[0.26, 0.08, 0.12], [0.18, 0.07, 0.19]].forEach(([wd, ht, y]) => { const r = new THREE.Mesh(new THREE.ConeGeometry(wd * sz * 0.75, ht * sz, 4), pmat('#7a3a1c')); r.position.y = y * sz; r.rotation.y = Math.PI / 4; o.add(r); });
+      const fin = new THREE.Mesh(new THREE.ConeGeometry(0.012 * sz, 0.06 * sz, 6), pmat('#e0b040')); fin.position.y = 0.26 * sz; o.add(fin);
+    } else if (kind === 'boat') {
+      const hull = new THREE.Mesh(new THREE.BoxGeometry(0.16 * sz, 0.025 * sz, 0.045 * sz), pmat('#5a3a22')); hull.position.y = 0.012 * sz; o.add(hull);
+      const roof = new THREE.Mesh(new THREE.CylinderGeometry(0.03 * sz, 0.03 * sz, 0.07 * sz, 8, 1, false, 0, Math.PI), pmat('#c9a45a')); roof.rotation.z = Math.PI / 2; roof.position.y = 0.03 * sz; o.add(roof);
+    }
+    return o;
+  }
+  function propsFor(spec) {
+    const key = JSON.stringify(spec); if (S.props[key]) return S.props[key];
+    const rnd = srand(spec.seed || 11), c = typeof spec.at === 'string' ? findPin(spec.at) : {lat: spec.at[0], lon: spec.at[1]};
+    const grp = new THREE.Group(), items = [], n = spec.n || 8, R = spec.r ?? 0.6, sz = spec.size || 1;
+    for (let i = 0, tries = 0; i < n && tries < n * 20; tries++) {
+      const a = rnd() * 6.283, rr = R * Math.sqrt(rnd()), lat = c.lat - Math.sin(a) * rr / S.G.KY, lon = c.lon + Math.cos(a) * rr / S.G.KX;
+      const h = hAt(lat, lon); if (spec.kind !== 'boat' && h <= 0.0005) continue;
+      const m = propMesh(spec.kind, sz, rnd); m.position.set(S.G.wx(lon), spec.kind === 'boat' ? 0.002 : h, S.G.wz(lat)); m.rotation.y = rnd() * 6.283;
+      m.userData.d = i * (spec.stagger ?? 0.06); grp.add(m); items.push(m); i++; }
+    grp.userData.items = items; S.sc.add(grp); S.props[key] = grp; return grp;
+  }
+  // shot.water: {at: 'PIN' | [lat, lon], size (km), from (km), to (km), t0, dur}: a wave surface with sun glints that can rise
+  function waterFor(spec) {
+    const key = JSON.stringify([spec.at, spec.size]); if (S.waters[key]) return S.waters[key];
+    const c = typeof spec.at === 'string' ? findPin(spec.at) : {lat: spec.at[0], lon: spec.at[1]}, sz = spec.size || 3;
+    const geo = new THREE.PlaneGeometry(sz, sz, 80, 80); geo.rotateX(-Math.PI / 2);
+    if (!S.wAlpha) { const ac = document.createElement('canvas'); ac.width = ac.height = 256; const ax = ac.getContext('2d'), ag = ax.createRadialGradient(128, 128, 60, 128, 128, 127);
+      ag.addColorStop(0, '#fff'); ag.addColorStop(0.75, '#fff'); ag.addColorStop(1, '#000'); ax.fillStyle = ag; ax.fillRect(0, 0, 256, 256); S.wAlpha = new THREE.CanvasTexture(ac); }   // soft round shore, no square sheet
+    const mat = new THREE.MeshPhongMaterial({color: 0x0a2c36, emissive: 0x041418, specular: 0xfff1d0, shininess: 220, reflectivity: 1, transparent: true, opacity: 0.95, alphaMap: S.wAlpha, flatShading: true, depthWrite: false});
+    const m = new THREE.Mesh(geo, mat); m.position.set(S.G.wx(c.lon), 0, S.G.wz(c.lat)); m.renderOrder = 3; S.sc.add(m);
+    m.userData.base = Float32Array.from(geo.attributes.position.array); S.waters[key] = m; return m;
+  }
   function frame(g, t, shot = {}) {
     if (typeof PL === 'undefined' || !document.getElementById('pl_sat')) { g.fillStyle = '#0c1520'; g.fillRect(0, 0, W, H); return; }
     if (!S) init();
@@ -244,9 +322,12 @@ const PLANET = (() => {
     cam.near = Math.max(0.02, c.dist * 0.08); cam.far = c.dist * 40 + 200;   // depth range follows height: no flicker with the backdrop when high up
     cam.lookAt(c.tgt); cam.setViewOffset(W, H, 0, shot.yShift ?? -60, W, H); cam.updateProjectionMatrix();
     S.pitch = pr; S.dist = c.dist;
+    // block shot: the whole tile seen from outside as a slab of land on a clean backdrop (no outer ground, sky dome or clouds)
+    const blk = shot.block || 0; S.walls.visible = blk > 0; S.skirt.visible = !blk; S.dome.visible = !blk;
+    if (blk) S.r.setClearColor(shot.bg ?? 0x0e1620, 1);
     // aerial perspective scales with the camera height: clear foreground, land dissolving into the pale horizon
     const hz = shot.haze || 0;
-    U.uHz.value.set(c.dist * (0.9 - 0.3 * hz), c.dist * (2.2 - 1.0 * hz), 0.045 + 0.08 * hz, Math.max(0.5, PL.zmax_km * EX * 1.4));
+    U.uHz.value.set(c.dist * (blk ? 2.6 : 0.9 - 0.3 * hz), c.dist * (blk ? 5 : 2.2 - 1.0 * hz), blk ? 0.02 : 0.045 + 0.08 * hz, Math.max(0.5, PL.zmax_km * EX * 1.4));
     U.uT.value = t; U.uNight.value = nt; U.uP.value.w = shot.shadows ?? 1; U.uP.value.x = shot.sharp ?? 0.9;
     S.dome.position.copy(cam.position); S.dome.scale.setScalar(cam.far * 0.9);
     // routes drawing themselves on
@@ -264,8 +345,20 @@ const PLANET = (() => {
     // dashed white routes on top
     S.dashes = (shot.paths || []).filter(d => (d.dash ?? shot.dash ?? true)).map(d => d.i);
     // clouds drift across the valleys
-    const dens = shot.clouds ?? 1;
+    const dens = blk ? 0 : (shot.clouds ?? 1);
     S.clouds.forEach((s, i) => { const u = s.userData; s.visible = i < 46 * dens; s.position.set(((u.x + t * u.v + S.gw) % (S.gw * 1.3)) - S.gw * 0.65, u.y, u.z); s.material.opacity = 0.22 * (1 - 0.6 * (shot.night || 0)); });
+    // diorama props pop up one by one with a small bounce; props and water not named in this shot are hidden
+    const showP = new Set();
+    for (const sp of (shot.props || [])) { const grp = propsFor(sp); showP.add(grp); const t0 = sp.t0 || 0;
+      for (const m of grp.userData.items) { const k = eo(cl((t - t0 - m.userData.d) / 0.45)); m.visible = k > 0; m.scale.setScalar(Math.max(0.001, k * (1 + 0.15 * Math.sin(Math.PI * k)))); } }
+    for (const grp of Object.values(S.props)) grp.visible = showP.has(grp);
+    const showW = new Set();
+    if (shot.water) { const w = shot.water, m = waterFor(w), f0 = w.from ?? 0.01; showW.add(m);
+      m.position.y = f0 + ((w.to ?? f0) - f0) * io(cl((t - (w.t0 || 0)) / (w.dur || 3)));
+      const p = m.geometry.attributes.position, b = m.userData.base;
+      for (let i = 0; i < p.count; i++) { const x = b[i * 3], z = b[i * 3 + 2]; const k = (w.wave ?? 1) * 0.006; p.array[i * 3 + 1] = k * Math.sin(x * 14 + t * 1.6) + k * 0.7 * Math.sin(z * 19 - t * 1.2) + k * 0.5 * Math.sin((x + z) * 31 + t * 2.3); }
+      p.needsUpdate = true; m.geometry.computeVertexNormals(); }
+    for (const m of Object.values(S.waters)) m.visible = showW.has(m);
     S.r.render(S.sc, cam);
     // lens pass (owner, 8 Dec 2026: the map looked flat and noisy): a small contrast/saturation lift; shot.dof blurs the whole
     // map behind a card; otherwise a tilt-shift focus band (soft far top and near bottom) makes the terrain read as a 3D model
@@ -287,6 +380,13 @@ const PLANET = (() => {
       for (const d of S.dust) { const px = d.x * W + Math.sin(t * 0.35 + d.p) * 40, py = ((d.y * H - t * d.v * 38) % H + H) % H, rr = d.r * (1 + 0.3 * Math.sin(t * 1.7 + d.p));
         const gd = g.createRadialGradient(px, py, 0, px, py, rr * 3); gd.addColorStop(0, `rgba(255,236,200,${d.a * du})`); gd.addColorStop(1, 'rgba(255,236,200,0)');
         g.fillStyle = gd; g.beginPath(); g.arc(px, py, rr * 3, 0, 6.283); g.fill(); }
+      g.restore(); }
+    // sun shafts falling from the top of the frame (shot.rays: 0..1)
+    const ry = shot.rays || 0;
+    if (ry > 0) { g.save(); g.globalCompositeOperation = 'screen';
+      for (let i = 0; i < 5; i++) { const x0 = W * (0.12 + i * 0.17) + Math.sin(t * 0.3 + i) * 30, sp = 60 + i * 20, a = ry * (0.07 + 0.04 * Math.sin(t * 0.7 + i * 1.3));
+        const gr = g.createLinearGradient(0, 0, 0, H * 0.78); gr.addColorStop(0, `rgba(255,226,170,${a})`); gr.addColorStop(1, 'rgba(255,226,170,0)');
+        g.fillStyle = gr; g.beginPath(); g.moveTo(x0 - 24, 0); g.lineTo(x0 + 24, 0); g.lineTo(x0 + sp * 2 + 90, H * 0.78); g.lineTo(x0 + sp * 2 - 90, H * 0.78); g.closePath(); g.fill(); }
       g.restore(); }
     if (nt > 0) { g.fillStyle = `rgba(14,30,70,${0.35 * nt})`; g.fillRect(0, 0, W, H); }
     // explain.the.planet vignette: darker top band and bottom so white titles and subtitles stay readable over the pale haze
