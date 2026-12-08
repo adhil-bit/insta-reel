@@ -1,0 +1,137 @@
+{
+  "priority": 0,
+  "post_on": "2099-01-01",
+  "template": "explainer",
+  "style": "naadu",
+  "account": "2",
+  "category": "PSYCHOLOGY",
+  "english_sub": "DÉJÀ VU",
+  "opening": {
+    "type": "none"
+  },
+  "design": "planet",
+  "topic": {
+    "title": "ദേജാ വു: ആദ്യമായി വന്ന സ്ഥലം, പക്ഷേ മുൻപ് കണ്ടതുപോലെ",
+    "category": "PSYCHOLOGY",
+    "angle": "First trip to Vagamon, but this bend feels known. Truth: a new scene whose layout resembles a forgotten one gives a familiarity signal without recall.",
+    "key_facts": [
+      "About two in three people report having had déjà vu (Brown 2003 review).",
+      "Cleary et al. (2012), virtual reality: déjà vu was more likely when a new scene's spatial layout matched an earlier scene that people did not recall.",
+      "Déjà vu means 'already seen' in French."
+    ],
+    "sources": [
+      "Brown, A. S. (2003). A review of the déjà vu experience. Psychological Bulletin 129(3)",
+      "Cleary, A. M. et al. (2012). Consciousness and Cognition 21",
+      "https://newsmediarelations.colostate.edu/2012/05/23/spatial-configuration-can-spark-deja-vu-colorado-state-university-psychology-study-reveals/"
+    ]
+  },
+  "planet": {
+    "km": 30,
+    "tex": 6144,
+    "ex": 1.3,
+    "center": {
+      "q": "Vagamon, Idukki, Kerala",
+      "lat": 9.6864,
+      "lon": 76.9053
+    },
+    "pins": [
+      {
+        "en": "VAGAMON",
+        "q": "Vagamon, Idukki, Kerala",
+        "lat": 9.6864,
+        "lon": 76.9053
+      }
+    ]
+  },
+  "headline": [
+    "ദേജാ",
+    "വു"
+  ],
+  "accent_words": [
+    "ദേജാ"
+  ],
+  "thumbnail_ml": "ആദ്യമായി വന്ന സ്ഥലം. പക്ഷേ മുൻപ് കണ്ടതുപോലെ.",
+  "thumbnail_accent": [
+    "മുൻപ്"
+  ],
+  "cover_visual": "",
+  "series": "സത്യം #24",
+  "twist_scene": 3,
+  "hook_voiceover": "ആദ്യമായി വാഗമണ്ണിൽ. പക്ഷേ ഈ വളവ്, മുൻപ് കണ്ടതുപോലെ. എന്താണിത്, നിങ്ങൾക്കറിയാമോ?",
+  "scenes": [
+    {
+      "voiceover": "ആദ്യമായി വന്ന സ്ഥലം. പെട്ടെന്ന് ഒരു തോന്നൽ: ഇതെല്ലാം മുൻപ് നടന്നതാണ്.",
+      "caption": "ആദ്യ യാത്ര",
+      "highlight": "ആദ്യ",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "ഇതാണ് ദേജാ വു. മൂന്നിൽ രണ്ടു പേർക്ക് ഇത് വന്നിട്ടുണ്ടെന്നാണ് പഠനങ്ങൾ.",
+      "caption": "ദേജാ വു",
+      "highlight": "ദേജാ",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "സത്യം: മുൻപ് കണ്ട ഒരു സ്ഥലത്തിന്റെ അതേ രൂപം. ആ ഓർമ്മ മറന്നു, പക്ഷേ പരിചയം എന്ന തോന്നൽ ബാക്കി.",
+      "caption": "രൂപം ഓർമ്മയുണ്ട്",
+      "highlight": "ഓർമ്മയുണ്ട്",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "ഗവേഷക ആൻ ക്ലിയറി, വെർച്വൽ റിയാലിറ്റിയിൽ ഇത് പരീക്ഷിച്ചു. ഒരേ ലേഔട്ട്, കൂടുതൽ ദേജാ വു. യാത്രാ ഗ്യാങ്ങിന് അയയ്ക്കൂ.",
+      "caption": "VR പരീക്ഷണം",
+      "highlight": "പരീക്ഷണം",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "അത് പ്രേതമല്ല, മുൻജന്മവുമല്ല. ഓർമ്മയുടെ ഒരു കളി. നിങ്ങൾക്ക് ദേജാ വു വന്നിട്ടുണ്ടോ? അതെ, ഇല്ല?",
+      "caption": "പ്രേതമല്ല, ഓർമ്മ",
+      "highlight": "ഓർമ്മ",
+      "kicker": "",
+      "labels": []
+    }
+  ],
+  "search_ml": [
+    "ദേജാ വു",
+    "മുൻപ് കണ്ടതുപോലെ",
+    "വാഗമൺ"
+  ],
+  "hashtags": [
+    "KathayumSathyangalum",
+    "DejaVu",
+    "Vagamon",
+    "Psychology",
+    "MalayalamReels"
+  ],
+  "fact_check": [
+    "'Two in three' is the commonly cited estimate from Brown (2003); framed as 'പഠനങ്ങൾ' not a fixed fact.",
+    "Cleary et al. 2012 VR layout finding: one contributing factor, not the only explanation."
+  ],
+  "sound_plan": {
+    "drone": "A",
+    "layers": [
+      {
+        "type": "gong",
+        "clip": 3,
+        "at": 0.3,
+        "f": 147
+      }
+    ]
+  },
+  "reach": {
+    "relatable": "everyone has felt it on a trip",
+    "emotion": "wonder",
+    "useful": "what déjà vu really is",
+    "identity": "the travel gang",
+    "question": "ദേജാ വു വന്നിട്ടുണ്ടോ?",
+    "curiosity": "first visit, yet familiar",
+    "score": 7
+  },
+  "voice_provider": "auto",
+  "instagram_caption": "ആദ്യമായി വന്ന സ്ഥലം... പക്ഷേ മുൻപ് കണ്ടതുപോലെ 🌫️\n\nവാഗമണ്ണിലേക്കുള്ള ആദ്യ യാത്ര. ഒരു വളവ് തിരിഞ്ഞപ്പോൾ പെട്ടെന്ന് ഒരു തോന്നൽ: ഇതെല്ലാം മുൻപ് നടന്നതാണ്. ഇതാണ് ദേജാ വു (déjà vu, 'മുൻപ് കണ്ടത്'). മൂന്നിൽ രണ്ടു പേർക്ക് ഇത് വന്നിട്ടുണ്ടെന്നാണ് പഠനങ്ങൾ.\n\nസത്യം: മുൻപ് എവിടെയോ കണ്ട ഒരു സ്ഥലത്തിന്റെ അതേ രൂപം (ലേഔട്ട്). ആ ഓർമ്മ മറന്നുപോയി, പക്ഷേ 'പരിചയം' എന്ന തോന്നൽ മാത്രം ബാക്കി. ഗവേഷക ആൻ ക്ലിയറി വെർച്വൽ റിയാലിറ്റിയിൽ ഇത് പരീക്ഷിച്ചു: ഒരേ ലേഔട്ടുള്ള രംഗങ്ങൾ കൂടുതൽ ദേജാ വു ഉണ്ടാക്കി.\n\nനിങ്ങൾക്ക് ദേജാ വു വന്നിട്ടുണ്ടോ? അതെ / ഇല്ല 👇\nനിങ്ങളുടെ യാത്രാ ഗ്യാങ്ങിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: Brown (2003), Psychological Bulletin · Cleary et al. (2012), Consciousness and Cognition · Map: Copernicus Sentinel-2, Copernicus DEM, © OpenStreetMap\n\n#KathayumSathyangalum #DejaVu #Vagamon #Psychology #MalayalamReels",
+  "caption_final": "ആദ്യമായി വന്ന സ്ഥലം... പക്ഷേ മുൻപ് കണ്ടതുപോലെ 🌫️\n\nവാഗമണ്ണിലേക്കുള്ള ആദ്യ യാത്ര. ഒരു വളവ് തിരിഞ്ഞപ്പോൾ പെട്ടെന്ന് ഒരു തോന്നൽ: ഇതെല്ലാം മുൻപ് നടന്നതാണ്. ഇതാണ് ദേജാ വു (déjà vu, 'മുൻപ് കണ്ടത്'). മൂന്നിൽ രണ്ടു പേർക്ക് ഇത് വന്നിട്ടുണ്ടെന്നാണ് പഠനങ്ങൾ.\n\nസത്യം: മുൻപ് എവിടെയോ കണ്ട ഒരു സ്ഥലത്തിന്റെ അതേ രൂപം (ലേഔട്ട്). ആ ഓർമ്മ മറന്നുപോയി, പക്ഷേ 'പരിചയം' എന്ന തോന്നൽ മാത്രം ബാക്കി. ഗവേഷക ആൻ ക്ലിയറി വെർച്വൽ റിയാലിറ്റിയിൽ ഇത് പരീക്ഷിച്ചു: ഒരേ ലേഔട്ടുള്ള രംഗങ്ങൾ കൂടുതൽ ദേജാ വു ഉണ്ടാക്കി.\n\nനിങ്ങൾക്ക് ദേജാ വു വന്നിട്ടുണ്ടോ? അതെ / ഇല്ല 👇\nനിങ്ങളുടെ യാത്രാ ഗ്യാങ്ങിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: Brown (2003), Psychological Bulletin · Cleary et al. (2012), Consciousness and Cognition · Map: Copernicus Sentinel-2, Copernicus DEM, © OpenStreetMap\n\n#KathayumSathyangalum #DejaVu #Vagamon #Psychology #MalayalamReels"
+}

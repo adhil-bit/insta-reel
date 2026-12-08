@@ -1,0 +1,147 @@
+{
+  "priority": 0,
+  "post_on": "2099-01-01",
+  "template": "explainer",
+  "style": "naadu",
+  "account": "2",
+  "category": "PSYCHOLOGY",
+  "english_sub": "FOOT-IN-THE-DOOR",
+  "opening": {
+    "type": "none"
+  },
+  "design": "planet",
+  "topic": {
+    "title": "ടാസ്ക് തട്ടിപ്പ്: ആദ്യം 1,077, പിന്നെ രണ്ടര ലക്ഷം",
+    "category": "PSYCHOLOGY",
+    "angle": "Online 'task' job scams pay a small amount first, then ask for deposits. Truth: foot-in-the-door (a small yes makes the big yes easier) plus chasing lost money.",
+    "key_facts": [
+      "A woman from Balussery was paid Rs 1,077 for a first task and later lost Rs 2.5 lakh (Onmanorama, 7 Apr 2024).",
+      "Kerala Police warn that task scams pay small rewards first to build trust, then demand deposits.",
+      "Foot-in-the-door: Freedman & Fraser (1966).",
+      "Report cyber fraud: call 1930 or cybercrime.gov.in."
+    ],
+    "sources": [
+      "https://www.onmanorama.com/news/kerala/2024/04/07/woman-duped-lakhs-balussery-police-begin-probe.html",
+      "https://www.onmanorama.com/news/kerala/2023/07/31/new-online-scam-in-kerala-scamsters-cheated-four-cr-in-one-month.html",
+      "Freedman, J. L. & Fraser, S. C. (1966), Journal of Personality and Social Psychology"
+    ]
+  },
+  "planet": {
+    "km": 40,
+    "tex": 6144,
+    "ex": 1.15,
+    "center": {
+      "q": "Balussery, Kozhikode, Kerala",
+      "lat": 11.4497,
+      "lon": 75.8296
+    },
+    "pins": [
+      {
+        "en": "BALUSSERY",
+        "q": "Balussery, Kozhikode, Kerala",
+        "lat": 11.4497,
+        "lon": 75.8296
+      },
+      {
+        "en": "KOZHIKODE",
+        "q": "Kozhikode, Kerala",
+        "lat": 11.2588,
+        "lon": 75.7804
+      }
+    ]
+  },
+  "headline": [
+    "ടാസ്ക്",
+    "തട്ടിപ്പ്"
+  ],
+  "accent_words": [
+    "തട്ടിപ്പ്"
+  ],
+  "thumbnail_ml": "ആദ്യം 1,077 കിട്ടി. പിന്നെ രണ്ടര ലക്ഷം പോയി.",
+  "thumbnail_accent": [
+    "രണ്ടര",
+    "ലക്ഷം"
+  ],
+  "cover_visual": "",
+  "series": "സത്യം #22",
+  "twist_scene": 3,
+  "hook_voiceover": "ആദ്യം കിട്ടി, 1,077 രൂപ. പിന്നെ പോയി, രണ്ടര ലക്ഷം. എങ്ങനെ എന്ന് നിങ്ങൾക്കറിയാമോ?",
+  "scenes": [
+    {
+      "voiceover": "ബാലുശ്ശേരിയിലെ ഒരു സ്ത്രീക്ക്, ഓൺലൈൻ ജോലി ഓഫർ. ചെറിയ ടാസ്കുകൾ. ചെയ്തപ്പോൾ, പണം കിട്ടി.",
+      "caption": "ആദ്യം പണം കിട്ടി",
+      "highlight": "കിട്ടി",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "പിന്നെ വലിയ ടാസ്ക്. ആദ്യം പണം അടയ്ക്കണം. ലാഭം കൂടെ തിരിച്ചു തരാം എന്ന്.",
+      "caption": "ആദ്യം അടയ്ക്കണം",
+      "highlight": "അടയ്ക്കണം",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "സത്യം: ഒരു ചെറിയ അതെ കിട്ടിയാൽ, വലിയ അതെ എളുപ്പമാണ്. ഇതിന് പേര്, ഫൂട്ട് ഇൻ ദ ഡോർ.",
+      "caption": "ചെറിയ അതെ, വലിയ അതെ",
+      "highlight": "വലിയ",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "പിൻവലിക്കാൻ നോക്കിയാൽ, ഇനിയും അടയ്ക്കണം. പോയ പണം ഓർത്ത്, പലരും വീണ്ടും അടയ്ക്കും. ജോലി തേടുന്ന സുഹൃത്തിന് അയയ്ക്കൂ.",
+      "caption": "വീണ്ടും അടയ്ക്കും",
+      "highlight": "വീണ്ടും",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "പണം അടച്ചു ചെയ്യുന്ന ജോലി, ജോലിയല്ല. പെട്ടാൽ ഉടൻ 1930. ഇങ്ങനെ മെസേജ് വന്നിട്ടുണ്ടോ? അതെ, ഇല്ല?",
+      "caption": "1930",
+      "highlight": "1930",
+      "kicker": "",
+      "labels": []
+    }
+  ],
+  "search_ml": [
+    "ടാസ്ക് തട്ടിപ്പ്",
+    "ഓൺലൈൻ ജോലി തട്ടിപ്പ്",
+    "സൈബർ തട്ടിപ്പ്"
+  ],
+  "hashtags": [
+    "KathayumSathyangalum",
+    "TaskScam",
+    "CyberSafety",
+    "Psychology",
+    "MalayalamReels"
+  ],
+  "fact_check": [
+    "Rs 1,077 first payment and Rs 2.5 lakh loss: Onmanorama, 7 Apr 2024 (Balussery). No name used.",
+    "Middle amounts on the steps card (10,000 / 50,000) are illustrative; marked on screen.",
+    "1930 and cybercrime.gov.in: national cyber fraud helpline and portal.",
+    "Foot-in-the-door: Freedman & Fraser 1966."
+  ],
+  "sound_plan": {
+    "drone": "A",
+    "layers": [
+      {
+        "type": "gong",
+        "clip": 3,
+        "at": 0.3,
+        "f": 147
+      }
+    ]
+  },
+  "reach": {
+    "relatable": "everyone has had a 'part-time job' message",
+    "emotion": "alarm",
+    "useful": "how the scam works + 1930",
+    "identity": "the friend who is looking for a job",
+    "question": "ഇങ്ങനെ മെസേജ് വന്നിട്ടുണ്ടോ?",
+    "curiosity": "how 1,077 became 2.5 lakh",
+    "score": 7
+  },
+  "voice_provider": "auto",
+  "instagram_caption": "ആദ്യം 1,077 രൂപ കിട്ടി... പിന്നെ രണ്ടര ലക്ഷം പോയി 📱\n\nബാലുശ്ശേരിയിലെ ഒരു സ്ത്രീക്ക് ഓൺലൈൻ ജോലി ഓഫർ വന്നു. ചെറിയ ടാസ്കുകൾ, ചെറിയ പ്രതിഫലം. പിന്നെ വലിയ ടാസ്ക്: ആദ്യം പണം അടയ്ക്കണം, ലാഭം കൂടെ തിരിച്ചു തരാം എന്ന്. പിൻവലിക്കാൻ നോക്കിയപ്പോൾ ഇനിയും അടയ്ക്കണം എന്നായി.\n\nസത്യം: ഫൂട്ട് ഇൻ ദ ഡോർ (foot-in-the-door). ചെറിയ ഒരു 'അതെ' പറഞ്ഞാൽ, അടുത്ത വലിയ 'അതെ' എളുപ്പമാകും. പോയ പണം തിരിച്ചു പിടിക്കാൻ പലരും വീണ്ടും അടയ്ക്കും. പണം അടച്ചു ചെയ്യുന്ന ജോലി, ജോലിയല്ല.\n\nതട്ടിപ്പിൽ പെട്ടാൽ ഉടൻ 1930 വിളിക്കൂ, അല്ലെങ്കിൽ cybercrime.gov.in ൽ പരാതി നൽകൂ.\n\nഇങ്ങനെ ഒരു മെസേജ് നിങ്ങൾക്ക് വന്നിട്ടുണ്ടോ? അതെ / ഇല്ല 👇\nജോലി തേടുന്ന ആ സുഹൃത്തിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: Onmanorama, 7 Apr 2024 · Kerala Police advisories · Freedman & Fraser (1966) · Map: Copernicus Sentinel-2, Copernicus DEM, © OpenStreetMap\n\n#KathayumSathyangalum #TaskScam #CyberSafety #Psychology #MalayalamReels",
+  "caption_final": "ആദ്യം 1,077 രൂപ കിട്ടി... പിന്നെ രണ്ടര ലക്ഷം പോയി 📱\n\nബാലുശ്ശേരിയിലെ ഒരു സ്ത്രീക്ക് ഓൺലൈൻ ജോലി ഓഫർ വന്നു. ചെറിയ ടാസ്കുകൾ, ചെറിയ പ്രതിഫലം. പിന്നെ വലിയ ടാസ്ക്: ആദ്യം പണം അടയ്ക്കണം, ലാഭം കൂടെ തിരിച്ചു തരാം എന്ന്. പിൻവലിക്കാൻ നോക്കിയപ്പോൾ ഇനിയും അടയ്ക്കണം എന്നായി.\n\nസത്യം: ഫൂട്ട് ഇൻ ദ ഡോർ (foot-in-the-door). ചെറിയ ഒരു 'അതെ' പറഞ്ഞാൽ, അടുത്ത വലിയ 'അതെ' എളുപ്പമാകും. പോയ പണം തിരിച്ചു പിടിക്കാൻ പലരും വീണ്ടും അടയ്ക്കും. പണം അടച്ചു ചെയ്യുന്ന ജോലി, ജോലിയല്ല.\n\nതട്ടിപ്പിൽ പെട്ടാൽ ഉടൻ 1930 വിളിക്കൂ, അല്ലെങ്കിൽ cybercrime.gov.in ൽ പരാതി നൽകൂ.\n\nഇങ്ങനെ ഒരു മെസേജ് നിങ്ങൾക്ക് വന്നിട്ടുണ്ടോ? അതെ / ഇല്ല 👇\nജോലി തേടുന്ന ആ സുഹൃത്തിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: Onmanorama, 7 Apr 2024 · Kerala Police advisories · Freedman & Fraser (1966) · Map: Copernicus Sentinel-2, Copernicus DEM, © OpenStreetMap\n\n#KathayumSathyangalum #TaskScam #CyberSafety #Psychology #MalayalamReels"
+}
