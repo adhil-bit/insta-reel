@@ -281,6 +281,8 @@ def render_job(job_dir: Path) -> Path:
     topic["category"] = script["category"] = script["category"].upper()
     script["headline"] = [l.upper() for l in script["headline"]]
     script["accent_words"] = [w.upper() for w in script.get("accent_words", [])]
+    if isinstance(script.get("thumbnail_accent"), str):   # a bare string would be looped letter by letter and split Malayalam conjuncts on the cover
+        script["thumbnail_accent"] = [script["thumbnail_accent"]]
     codes = [p.read_text(encoding="utf-8") if p.exists() else None
              for p in (job_dir / f"anim_{i}.js" for i in range(len(script["scenes"]) + 1))]
     if script.get("relief"):                 # automatic 3D relief map for the location scene

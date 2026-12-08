@@ -1,0 +1,146 @@
+{
+  "priority": 0,
+  "post_on": "2099-01-01",
+  "template": "explainer",
+  "style": "naadu",
+  "account": "1",
+  "category": "CULTURE",
+  "english_sub": "KANNUR · MUTHAPPAN",
+  "opening": {
+    "type": "none"
+  },
+  "design": "planet",
+  "topic": {
+    "title": "Parassinikadavu: the temple where a dog eats first",
+    "category": "CULTURE",
+    "angle": "At the Parassinikadavu Muthappan madappura, dogs are treated as Muthappan's companions: bronze dogs at the entrance, prasadam served to a dog first, puppies brought for naming.",
+    "key_facts": [
+      "Parassinikadavu Sree Muthappan temple, on the Valapattanam river, Kannur district.",
+      "Muthappan is believed to be always accompanied by a dog; dogs on the premises are treated with respect.",
+      "Bronze dog figures stand at the entrance.",
+      "Each day the prasadam is first served to a dog in the temple complex.",
+      "Families bring dogs for naming ceremonies (The South First)."
+    ],
+    "sources": [
+      "https://www.keralatourism.org/destination/parassinikadavu-muthappan-temple/196",
+      "https://www.outlooktraveller.com/experiences/heritage/did-you-know-about-this-kerala-temple-where-dogs-are-worshipped",
+      "https://thesouthfirst.com/keralam/a-temple-where-dogs-are-brought-for-their-naming-ceremony-and-good-health/",
+      "https://www.incredibleindia.gov.in/en/kerala/kannur/parassinikadavu-sri-muthappan-temple"
+    ]
+  },
+  "planet": {
+    "km": 30,
+    "tex": 6144,
+    "ex": 1.15,
+    "center": {
+      "q": "Parassinikadavu, Kannur, Kerala",
+      "lat": 11.985,
+      "lon": 75.402
+    },
+    "pins": [
+      {
+        "en": "PARASSINIKADAVU",
+        "q": "Parassinikadavu, Kannur, Kerala",
+        "lat": 11.985,
+        "lon": 75.402
+      },
+      {
+        "en": "KANNUR",
+        "q": "Kannur, Kerala",
+        "lat": 11.8745,
+        "lon": 75.3704
+      }
+    ]
+  },
+  "headline": [
+    "A DOG",
+    "EATS FIRST"
+  ],
+  "accent_words": [
+    "DOG"
+  ],
+  "thumbnail_ml": "ഈ ക്ഷേത്രത്തിൽ പ്രസാദം ആദ്യം ഒരു നായക്ക്",
+  "thumbnail_accent": [
+    "നായക്ക്"
+  ],
+  "cover_visual": "",
+  "series": "",
+  "twist_scene": 3,
+  "hook_voiceover": "ഒരു ക്ഷേത്രം. ഇവിടെ പ്രസാദം ആദ്യം കിട്ടുന്നത് ഭക്തർക്കല്ല. ഒരു നായക്ക്. എവിടെയെന്ന് നിങ്ങൾക്കറിയാമോ?",
+  "scenes": [
+    {
+      "voiceover": "കണ്ണൂരിലെ പറശ്ശിനിക്കടവ്. വളപട്ടണം പുഴയുടെ തീരത്ത്, മുത്തപ്പന്റെ മടപ്പുര.",
+      "caption": "PARASSINIKADAVU · KANNUR",
+      "highlight": "PARASSINIKADAVU",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "ഇവിടെ നായകളെ ആരും ഓടിക്കില്ല. പ്രവേശന കവാടത്തിൽ, വെങ്കലത്തിൽ തീർത്ത നായ്ക്കളുടെ രൂപങ്ങൾ.",
+      "caption": "NOBODY CHASES THE DOGS",
+      "highlight": "DOGS",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "കാരണം, മുത്തപ്പന്റെ കൂടെ എപ്പോഴും ഒരു നായ ഉണ്ടെന്നാണ് വിശ്വാസം. പ്രസാദം തയ്യാറായാൽ, ആദ്യം ഒരു നായക്ക്.",
+      "caption": "PRASADAM: A DOG FIRST",
+      "highlight": "DOG",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "നായ്ക്കുട്ടികൾക്ക് പേരിടാനും ആളുകൾ ഇവിടെ എത്താറുണ്ട്. നായകളെ സ്നേഹിക്കുന്ന സുഹൃത്തിന് അയയ്ക്കൂ.",
+      "caption": "PUPPIES GET NAMED HERE",
+      "highlight": "NAMED",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "മുത്തപ്പന്റെ നായ്ക്കൾ, പറശ്ശിനിയുടെ കാവൽക്കാർ. നിങ്ങൾ പറശ്ശിനിക്കടവിൽ പോയിട്ടുണ്ടോ? അതെ, ഇല്ല?",
+      "caption": "BEEN TO PARASSINI?",
+      "highlight": "PARASSINI",
+      "kicker": "",
+      "labels": []
+    }
+  ],
+  "search_ml": [
+    "പറശ്ശിനിക്കടവ്",
+    "മുത്തപ്പൻ",
+    "മുത്തപ്പൻ നായ"
+  ],
+  "hashtags": [
+    "Parassinikadavu",
+    "Muthappan",
+    "Kannur",
+    "UnexploredTruths",
+    "NorthMalabar"
+  ],
+  "fact_check": [
+    "Belief told as belief ('എന്നാണ് വിശ്വാസം').",
+    "No photos of the deity, rituals or people: own flat illustrations only.",
+    "Naming ceremony: The South First feature; told as 'people come here'."
+  ],
+  "sound_plan": {
+    "drone": "A",
+    "layers": [
+      {
+        "type": "gong",
+        "clip": 3,
+        "at": 0.3,
+        "f": 147
+      }
+    ]
+  },
+  "reach": {
+    "relatable": "every Kannur family's Parassini trip",
+    "emotion": "warmth",
+    "useful": "a temple custom explained",
+    "identity": "the dog-lover friend",
+    "question": "പോയിട്ടുണ്ടോ?",
+    "curiosity": "a dog eats before devotees",
+    "score": 7
+  },
+  "instagram_caption": "ഈ ക്ഷേത്രത്തിൽ പ്രസാദം ആദ്യം കിട്ടുന്നത് ഒരു നായക്ക് 🐕\nAt this Kerala temple, a dog eats first.\n\nകണ്ണൂരിലെ പറശ്ശിനിക്കടവിൽ, വളപട്ടണം പുഴയുടെ തീരത്ത്, മുത്തപ്പന്റെ മടപ്പുര. മുത്തപ്പന്റെ കൂടെ എപ്പോഴും ഒരു നായ ഉണ്ടെന്നാണ് വിശ്വാസം. അതുകൊണ്ട് ഇവിടെ നായകളെ ആരും ഓടിക്കില്ല; പ്രവേശന കവാടത്തിൽ വെങ്കല നായ്ക്കൾ; പ്രസാദം തയ്യാറായാൽ ആദ്യം ഒരു നായക്ക്. നായ്ക്കുട്ടികൾക്ക് പേരിടാനും ആളുകൾ ഇവിടെ എത്താറുണ്ട്.\nAt the Parassinikadavu Muthappan madappura in Kannur, dogs are honoured as Muthappan's companions: bronze dogs at the gate, prasadam to a dog first, puppies brought to be named.\n\nനിങ്ങൾ പറശ്ശിനിക്കടവിൽ പോയിട്ടുണ്ടോ? അതെ / ഇല്ല 👇\nനായകളെ സ്നേഹിക്കുന്ന ആ സുഹൃത്തിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: Kerala Tourism · Outlook Traveller · The South First · Map: Copernicus Sentinel-2, Copernicus DEM, © OpenStreetMap\n\n#Parassinikadavu #Muthappan #Kannur #UnexploredTruths #NorthMalabar",
+  "caption_final": "ഈ ക്ഷേത്രത്തിൽ പ്രസാദം ആദ്യം കിട്ടുന്നത് ഒരു നായക്ക് 🐕\nAt this Kerala temple, a dog eats first.\n\nകണ്ണൂരിലെ പറശ്ശിനിക്കടവിൽ, വളപട്ടണം പുഴയുടെ തീരത്ത്, മുത്തപ്പന്റെ മടപ്പുര. മുത്തപ്പന്റെ കൂടെ എപ്പോഴും ഒരു നായ ഉണ്ടെന്നാണ് വിശ്വാസം. അതുകൊണ്ട് ഇവിടെ നായകളെ ആരും ഓടിക്കില്ല; പ്രവേശന കവാടത്തിൽ വെങ്കല നായ്ക്കൾ; പ്രസാദം തയ്യാറായാൽ ആദ്യം ഒരു നായക്ക്. നായ്ക്കുട്ടികൾക്ക് പേരിടാനും ആളുകൾ ഇവിടെ എത്താറുണ്ട്.\nAt the Parassinikadavu Muthappan madappura in Kannur, dogs are honoured as Muthappan's companions: bronze dogs at the gate, prasadam to a dog first, puppies brought to be named.\n\nനിങ്ങൾ പറശ്ശിനിക്കടവിൽ പോയിട്ടുണ്ടോ? അതെ / ഇല്ല 👇\nനായകളെ സ്നേഹിക്കുന്ന ആ സുഹൃത്തിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: Kerala Tourism · Outlook Traveller · The South First · Map: Copernicus Sentinel-2, Copernicus DEM, © OpenStreetMap\n\n#Parassinikadavu #Muthappan #Kannur #UnexploredTruths #NorthMalabar"
+}

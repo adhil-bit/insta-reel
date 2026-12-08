@@ -31,7 +31,9 @@
     "3 ദിവസം"
   ],
   "thumbnail_ml": "30 ദിവസത്തെ ലീവ് 3 ദിവസം പോലെ",
-  "thumbnail_accent": "3 ദിവസം",
+  "thumbnail_accent": [
+    "3 ദിവസം"
+  ],
   "cover_visual": "",
   "series": "സത്യം #16",
   "twist_scene": 3,

@@ -33,7 +33,9 @@
     "ISLANDS"
   ],
   "thumbnail_ml": "കണ്ണൂരിന്റെ രാജാക്കന്മാർ ദ്വീപുകൾ ഭരിച്ചു",
-  "thumbnail_accent": "ദ്വീപുകൾ",
+  "thumbnail_accent": [
+    "ദ്വീപുകൾ"
+  ],
   "cover_visual": "",
   "series": "",
   "twist_scene": 3,
