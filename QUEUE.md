@@ -79,7 +79,6 @@ _Updated Tue 08 Dec, 01:57 PM IST. Times are approximate: each reel posts within
 - jatinga-birds
 - k2-kalluvathukkal-facebook-v3
 - k2-red-car-everywhere
-- k2-task-scam-balussery
 - kalari-fire
 - kalari-fire-v2
 - kalari-kungfu
