@@ -1,11 +1,40 @@
-Rendering job zero-shadow-day: Zero Shadow Day in Kerala
+geocode ALAKODE: 'Alakode, Kannur, Kerala' -> 12.1915550, 75.4671357 (Alakode, Taliparamba, Kannur, Kerala, 670571, India)
+geocoded 'Alakode, Kannur, Kerala' -> 12.1916, 75.4671
+geocode CHERUPUZHA: 'Cherupuzha, Kannur, Kerala' -> 12.2726529, 75.3611234 (Cherupuzha, Payyannur Taluk, Kannur, Kerala, 670511, India)
+geocoded 'Cherupuzha, Kannur, Kerala' -> 12.2727, 75.3611
+geocode UDAYAGIRI: 'Udayagiri, Kannur, Kerala' -> 12.2394969, 75.4829261 (Udayagiri, Taliparamba, Kannur, Kerala, 670571, India)
+geocoded 'Udayagiri, Kannur, Kerala' -> 12.2395, 75.4829
+scene S2C_43PEP_20251211_0_L2A cloud 0.000796: filled 1.000
+{"tile_km": 30.0, "paths": [], "pins": [["CHATHAMANGALAM", 12.2456, 75.4474], ["ALAKODE", 12.191555, 75.4671357], ["CHERUPUZHA", 12.2726529, 75.3611234], ["UDAYAGIRI", 12.2394969, 75.4829261]]}
+Rendering job chathamangalam-ghost-village: Chathamangalam: the Kannur hill village that went from 160 families to 6
+3/6 Recording the voiceover (voice: Puck)...
+  one-take recording couldn't be split (could not find the pauses between lines (4 of 5)); recording line by line with Puck
+  daily limit reached on gemini-2.5-flash-preview-tts; trying gemini-2.5-pro-preview-tts
+  daily limit reached on key 1; switching to key 2
 Traceback (most recent call last):
-  File "/home/runner/work/insta-reel/insta-reel/main.py", line 693, in <module>
+  File "/home/runner/work/insta-reel/insta-reel/main.py", line 92, in build_reel
+    media.gemini_narration([s["voiceover"] for s in scenes], [work / f"voice_{i}.mp3" for i in range(len(scenes))], voice["id"])
+  File "/home/runner/work/insta-reel/insta-reel/pipeline/media.py", line 148, in gemini_narration
+    return split_narration(full, outs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/insta-reel/insta-reel/pipeline/media.py", line 168, in split_narration
+    raise RuntimeError(f"could not find the pauses between lines ({len(gaps)} of {len(lines) - 1})")
+RuntimeError: could not find the pauses between lines (4 of 5)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/insta-reel/insta-reel/main.py", line 756, in <module>
     render_job(Path(args.folder))
-  File "/home/runner/work/insta-reel/insta-reel/main.py", line 252, in render_job
+  File "/home/runner/work/insta-reel/insta-reel/main.py", line 300, in render_job
     return build_reel(topic, script, config.OUTPUT_DIR / job_dir.name, codes)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/insta-reel/insta-reel/main.py", line 56, in build_reel
-    "visual": script["cover_visual"],
-              ~~~~~~^^^^^^^^^^^^^^^^
-KeyError: 'cover_visual'
+  File "/home/runner/work/insta-reel/insta-reel/main.py", line 106, in build_reel
+    media.generate_voice(s["voiceover"], work / f"voice_{i}.mp3", voice["id"], provider="gemini")
+  File "/home/runner/work/insta-reel/insta-reel/pipeline/media.py", line 117, in generate_voice
+    return _gemini_voice(text, out_path, voice_id or config.GEMINI_VOICE_POOL[0]["id"])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/insta-reel/insta-reel/pipeline/media.py", line 101, in _gemini_voice
+    part = r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+KeyError: 'content'
