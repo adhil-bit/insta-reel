@@ -1,6 +1,6 @@
 # Posting queue
 
-_Updated Tue 08 Dec, 03:34 PM IST. Times are approximate: each reel posts within about an hour of its slot._
+_Updated Wed 09 Dec, 07:03 AM IST. Times are approximate: each reel posts within about an hour of its slot._
 
 | # | Expected slot (IST) | Reel | Voice |
 |---|---|---|---|
@@ -172,6 +172,7 @@ _Updated Tue 08 Dec, 03:34 PM IST. Times are approximate: each reel posts within
 
 | Reel | Posted (UTC) |
 |---|---|
+| ടാസ്ക് തട്ടിപ്പ്: ആദ്യം 1,077, പിന്നെ രണ്ടര ലക്ഷം | 2026-12-09T01:33 |
 | രാത്രി 3 മണി: നെഞ്ചിൽ ആരോ ഇരിക്കുന്നു | 2026-12-08T09:38 |
 | ഒടിയൻ: ഇരുട്ടിലെ രൂപങ്ങൾ | 2026-12-08T08:41 |
 | കാണാത്ത ഫേസ്ബുക്ക് സുഹൃത്ത് | 2026-12-05T01:32 |
@@ -181,4 +182,3 @@ _Updated Tue 08 Dec, 03:34 PM IST. Times are approximate: each reel posts within
 | IFFK ക്യൂ: സീറ്റ് കുറയുമ്പോൾ സിനിമ ഇഷ്ടം കൂടും? | 2026-11-30T11:32 |
 | രോമാഞ്ചം: ഓജോ ബോർഡ് എങ്ങനെ 'നീങ്ങുന്നു'? | 2026-12-01T01:32 |
 | ഉറങ്ങാൻ തുടങ്ങുമ്പോൾ ഒരു വീഴ്ച! | 2026-12-01T11:32 |
-| എല്ലാവരും എന്നെ നോക്കുന്നു! | 2026-11-29T01:32 |
