@@ -1,12 +1,13 @@
 # Posting queue
 
-_Updated Wed 09 Dec, 07:05 AM IST. Times are approximate: each reel posts within about an hour of its slot._
+_Updated Wed 09 Dec, 12:52 PM IST. Times are approximate: each reel posts within about an hour of its slot._
 
 | # | Expected slot (IST) | Reel | Voice |
 |---|---|---|---|
 
 ## Being rendered (joins the queue when done)
 
+- chathamangalam-ghost-village
 - elanthoor-case-2022-v3
 - k2-1341-kochi
 - k2-1341-kochi-v2
