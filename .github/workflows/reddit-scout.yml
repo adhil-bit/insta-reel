@@ -4,6 +4,7 @@ on:
     inputs:
       mode: {description: "scout | inspect", default: "scout"}
       page: {description: "1 (unexplored.truths) | 2 (kathayum.sathyangalum)", default: "1"}
+      skip: {description: "skip the first N queries (resume)", default: "0"}
   schedule:
     - cron: "30 1 * * *"   # 07:00 IST daily
 jobs:
@@ -13,7 +14,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Run
-        env: {MONID_API_KEY: "${{ secrets.MONID_API_KEY }}", MAX_CALLS: "30", PAGE: "${{ inputs.page || '1' }}"}
+        env: {MONID_API_KEY: "${{ secrets.MONID_API_KEY }}", MAX_CALLS: "30", PAGE: "${{ inputs.page || '1' }}", SKIP: "${{ inputs.skip || '0' }}"}
         run: |
           if [ "${{ inputs.mode }}" = "inspect" ]; then python3 tools/reddit_scout.py --inspect; else python3 tools/reddit_scout.py; fi
       - name: Commit

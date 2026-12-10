@@ -31,10 +31,12 @@ def post(path, body):
     req = urllib.request.Request(API + path, data=json.dumps(body).encode(), method="POST",
                                  headers={"Authorization": f"Bearer {KEY}", "Content-Type": "application/json"})
     try:
-        with urllib.request.urlopen(req, timeout=60) as r:
+        with urllib.request.urlopen(req, timeout=120) as r:
             return r.status, json.loads(r.read().decode() or "{}")
     except urllib.error.HTTPError as e:
         return e.code, {"error": e.read().decode()[:500]}
+    except Exception as e:   # timeouts and network blips: skip this query, keep the rest
+        return 0, {"error": str(e)[:200]}
 
 
 def main():
@@ -46,7 +48,8 @@ def main():
     found = {}
     window = os.environ.get("WINDOW", "this-year")
     page = os.environ.get("PAGE", "1")
-    for q in (QUERIES_K2 if page == "2" else QUERIES):
+    skip = int(os.environ.get("SKIP", "0"))
+    for q in (QUERIES_K2 if page == "2" else QUERIES)[skip:]:
         if calls >= MAX_CALLS:
             break
         st, js = post("/run", {"provider": "sft", "endpoint": "/free/reddit/search", "input": {"body": {"query": q, "limit": 10, "postedWithin": window}}})
