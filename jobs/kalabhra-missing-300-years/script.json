@@ -1,0 +1,134 @@
+{
+  "priority": 0,
+  "post_on": "2099-01-01",
+  "template": "explainer",
+  "style": "naadu",
+  "account": "1",
+  "category": "HISTORY",
+  "english_sub": "SOUTH INDIA · c. 300–600 CE",
+  "opening": {
+    "type": "none"
+  },
+  "design": "planet",
+  "topic": {
+    "title": "The missing 300 years of South India",
+    "category": "HISTORY",
+    "angle": "Around 300 CE the Chera, Chola and Pandya dynasties nearly vanish from the records; the Kalabhra period leaves almost no writing until the 6th century.",
+    "key_facts": [
+      "Sangam-age dynasties: Chera (Kerala/west), Chola, Pandya.",
+      "c. 3rd-6th century CE: Kalabhra rule; sparse records; long called a 'dark age'.",
+      "Pandya and Pallava revival from about the 6th century."
+    ],
+    "sources": [
+      "K.A. Nilakanta Sastri, A History of South India"
+    ]
+  },
+  "planet": {
+    "km": 60,
+    "tex": 6144,
+    "ex": 1.1,
+    "center": {
+      "q": "Kodungallur, Thrissur, Kerala",
+      "lat": 10.2263,
+      "lon": 76.196
+    },
+    "pins": [
+      {
+        "en": "KODUNGALLUR",
+        "q": "Kodungallur, Thrissur, Kerala",
+        "lat": 10.2263,
+        "lon": 76.196
+      }
+    ]
+  },
+  "headline": [
+    "300 YEARS",
+    "MISSING"
+  ],
+  "accent_words": [
+    "MISSING"
+  ],
+  "thumbnail_ml": "ചരിത്രത്തിൽ നിന്ന് മാഞ്ഞ 300 വർഷം",
+  "thumbnail_accent": [
+    "മാഞ്ഞ"
+  ],
+  "cover_visual": "",
+  "series": "",
+  "twist_scene": 3,
+  "hook_voiceover": "മൂന്ന് വലിയ രാജവംശങ്ങൾ. ഒരു ദിവസം, ചരിത്രത്തിൽ നിന്ന് അവ അപ്രത്യക്ഷമായി. 300 വർഷത്തേക്ക്.",
+  "scenes": [
+    {
+      "voiceover": "ചേരന്മാർ, ചോളന്മാർ, പാണ്ഡ്യന്മാർ. സംഘകാലത്തെ മൂന്ന് വലിയ രാജവംശങ്ങൾ. കേരളം ഭരിച്ചത് ചേരന്മാർ.",
+      "caption": "THREE KINGDOMS",
+      "highlight": "THREE",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "പിന്നെ, ഏകദേശം AD 300. രേഖകൾ നിശബ്ദമാകുന്നു. മൂന്ന് വംശങ്ങളും ഏതാണ്ട് അപ്രത്യക്ഷം.",
+      "caption": "THEN… SILENCE",
+      "highlight": "SILENCE",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "ഇത് അറിയാമോ? ഏകദേശം 300 വർഷം ഭരിച്ചത് കളഭ്രർ എന്ന ജനത. അവരെക്കുറിച്ച് എഴുതിവെച്ചത്, ഏതാണ്ട് ഒന്നുമില്ല.",
+      "caption": "300 YEARS",
+      "highlight": "300",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "ആറാം നൂറ്റാണ്ടോടെ പാണ്ഡ്യരും പല്ലവരും തിരിച്ചുവന്നു. ചരിത്രകാരന്മാർ ആ ഇടവേളയെ വിളിച്ചത്: ഇരുണ്ട യുഗം.",
+      "caption": "THE KINGS RETURN",
+      "highlight": "RETURN",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "ചരിത്രത്തിൽ നിന്ന് മാഞ്ഞുപോയ 300 വർഷം. കളഭ്രരെക്കുറിച്ച് കേട്ടിട്ടുണ്ടോ? അതെ, ഇല്ല?",
+      "caption": "A LOST 300 YEARS",
+      "highlight": "LOST",
+      "kicker": "",
+      "labels": []
+    }
+  ],
+  "search_ml": [
+    "കളഭ്രർ",
+    "ചേര രാജവംശം",
+    "സംഘകാലം"
+  ],
+  "hashtags": [
+    "Kalabhra",
+    "Chera",
+    "SangamAge",
+    "KeralaHistory",
+    "UnexploredTruths"
+  ],
+  "fact_check": [
+    "Dates 'c. 300-600 CE' are approximate and stated so.",
+    "'Dark age' presented as the historians' old label; the Kalabhras are not called invaders or any religion."
+  ],
+  "sound_plan": {
+    "drone": "A",
+    "layers": [
+      {
+        "type": "gong",
+        "clip": 3,
+        "at": 0.3,
+        "f": 147
+      }
+    ]
+  },
+  "reach": {
+    "relatable": "school history that skipped a chapter",
+    "emotion": "surprise",
+    "useful": "a fact nobody at the table knows",
+    "identity": "the history friend",
+    "question": "കളഭ്രരെക്കുറിച്ച് കേട്ടിട്ടുണ്ടോ?",
+    "curiosity": "where three kingdoms went",
+    "score": 6
+  },
+  "instagram_caption": "ചരിത്രത്തിൽ നിന്ന് 300 വർഷം മാഞ്ഞുപോയി 🕳️\nSouth India's missing 300 years\n\nചേരന്മാർ, ചോളന്മാർ, പാണ്ഡ്യന്മാർ. സംഘകാലത്തെ മൂന്ന് വലിയ രാജവംശങ്ങൾ. ഏകദേശം AD 300-ഓടെ അവ രേഖകളിൽ നിന്ന് ഏതാണ്ട് അപ്രത്യക്ഷമായി. പിന്നെ ഏകദേശം 300 വർഷം ഭരിച്ചത് കളഭ്രർ എന്ന് വിളിക്കപ്പെടുന്ന ഒരു ജനത. അവരെക്കുറിച്ച് എഴുതിവെച്ചത് വളരെ കുറച്ച്. ചരിത്രകാരന്മാർ ഈ കാലത്തെ 'ഇരുണ്ട യുഗം' എന്ന് വിളിച്ചു. ആറാം നൂറ്റാണ്ടോടെ പാണ്ഡ്യരും പല്ലവരും തിരിച്ചുവന്നു.\nAround AD 300 the Cheras, Cholas and Pandyas all but vanish from the records. For roughly three centuries a people called the Kalabhras ruled, leaving almost no writing. Historians long called it a dark age. By the 6th century the Pandyas and Pallavas rose again.\n\nകളഭ്രരെക്കുറിച്ച് കേട്ടിട്ടുണ്ടോ? അതെ / ഇല്ല 👇\nചരിത്രം ഇഷ്ടപ്പെടുന്ന ആ സുഹൃത്തിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: K.A. Nilakanta Sastri, A History of South India · standard histories of Tamilakam · dates are approximate · Map: Copernicus Sentinel-2, Copernicus DEM, © OpenStreetMap\n\n#Kalabhra #Chera #SangamAge #KeralaHistory #UnexploredTruths",
+  "caption_final": "ചരിത്രത്തിൽ നിന്ന് 300 വർഷം മാഞ്ഞുപോയി 🕳️\nSouth India's missing 300 years\n\nചേരന്മാർ, ചോളന്മാർ, പാണ്ഡ്യന്മാർ. സംഘകാലത്തെ മൂന്ന് വലിയ രാജവംശങ്ങൾ. ഏകദേശം AD 300-ഓടെ അവ രേഖകളിൽ നിന്ന് ഏതാണ്ട് അപ്രത്യക്ഷമായി. പിന്നെ ഏകദേശം 300 വർഷം ഭരിച്ചത് കളഭ്രർ എന്ന് വിളിക്കപ്പെടുന്ന ഒരു ജനത. അവരെക്കുറിച്ച് എഴുതിവെച്ചത് വളരെ കുറച്ച്. ചരിത്രകാരന്മാർ ഈ കാലത്തെ 'ഇരുണ്ട യുഗം' എന്ന് വിളിച്ചു. ആറാം നൂറ്റാണ്ടോടെ പാണ്ഡ്യരും പല്ലവരും തിരിച്ചുവന്നു.\nAround AD 300 the Cheras, Cholas and Pandyas all but vanish from the records. For roughly three centuries a people called the Kalabhras ruled, leaving almost no writing. Historians long called it a dark age. By the 6th century the Pandyas and Pallavas rose again.\n\nകളഭ്രരെക്കുറിച്ച് കേട്ടിട്ടുണ്ടോ? അതെ / ഇല്ല 👇\nചരിത്രം ഇഷ്ടപ്പെടുന്ന ആ സുഹൃത്തിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: K.A. Nilakanta Sastri, A History of South India · standard histories of Tamilakam · dates are approximate · Map: Copernicus Sentinel-2, Copernicus DEM, © OpenStreetMap\n\n#Kalabhra #Chera #SangamAge #KeralaHistory #UnexploredTruths"
+}

@@ -1,0 +1,141 @@
+{
+  "priority": 0,
+  "post_on": "2099-01-01",
+  "template": "explainer",
+  "style": "naadu",
+  "account": "1",
+  "category": "HISTORY",
+  "english_sub": "KOZHIKODE · 1498",
+  "opening": {
+    "type": "none"
+  },
+  "design": "planet",
+  "topic": {
+    "title": "The Zamorin was unimpressed by Vasco da Gama",
+    "category": "HISTORY",
+    "angle": "Da Gama's gifts (hats, cloth, sugar, honey, oil) were laughed at; officials said a poor Mecca merchant gave more; the Zamorin asked for gold.",
+    "key_facts": [
+      "Da Gama landed near Kappad, Kozhikode, in May 1498 after ~10 months from Lisbon.",
+      "Gifts recorded in Álvaro Velho's journal: cloth, hats, coral, sugar, oil, honey, wash-basins.",
+      "The Zamorin's officials laughed and said the poorest Mecca merchant gave more; the king wanted gold."
+    ],
+    "sources": [
+      "Álvaro Velho, Roteiro da primeira viagem de Vasco da Gama (1498)",
+      "K.V. Krishna Ayyar, The Zamorins of Calicut"
+    ]
+  },
+  "planet": {
+    "km": 60,
+    "tex": 6144,
+    "ex": 1.1,
+    "center": {
+      "q": "Kappad, Kozhikode, Kerala",
+      "lat": 11.383,
+      "lon": 75.72
+    },
+    "pins": [
+      {
+        "en": "KAPPAD",
+        "q": "Kappad Beach, Kozhikode, Kerala",
+        "lat": 11.383,
+        "lon": 75.72
+      },
+      {
+        "en": "KOZHIKODE",
+        "q": "Kozhikode, Kerala",
+        "lat": 11.2588,
+        "lon": 75.7804
+      }
+    ]
+  },
+  "headline": [
+    "THE COURT",
+    "LAUGHED"
+  ],
+  "accent_words": [
+    "LAUGHED"
+  ],
+  "thumbnail_ml": "ഡ ഗാമയുടെ സമ്മാനം കണ്ട് കൊട്ടാരം ചിരിച്ചു",
+  "thumbnail_accent": [
+    "ചിരിച്ചു"
+  ],
+  "cover_visual": "",
+  "series": "",
+  "twist_scene": 3,
+  "hook_voiceover": "1498. വാസ്കോ ഡ ഗാമ കോഴിക്കോട്ട് എത്തി. സാമൂതിരിയുടെ കൊട്ടാരം അയാളുടെ സമ്മാനങ്ങൾ കണ്ട് ചിരിച്ചു.",
+  "scenes": [
+    {
+      "voiceover": "1498 മെയ്. കാപ്പാട് കടപ്പുറം. പത്ത് മാസം കടലിൽ കഴിഞ്ഞ് പോർച്ചുഗീസ് കപ്പലുകൾ എത്തി.",
+      "caption": "MAY 1498 · KAPPAD",
+      "highlight": "1498",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "സാമൂതിരിക്ക് കൊണ്ടുവന്ന സമ്മാനങ്ങൾ: തൊപ്പികൾ, തുണി, പഞ്ചസാര, തേൻ, എണ്ണ.",
+      "caption": "THE GIFTS",
+      "highlight": "GIFTS",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "ഇത് അറിയാമോ? കൊട്ടാരത്തിലെ ഉദ്യോഗസ്ഥർ പറഞ്ഞു: മക്കയിൽ നിന്ന് വരുന്ന ഏറ്റവും ദരിദ്രനായ കച്ചവടക്കാരൻ പോലും ഇതിലും കൂടുതൽ തരും. സാമൂതിരി ചോദിച്ചത് സ്വർണ്ണം.",
+      "caption": "A POOR MERCHANT GIVES MORE",
+      "highlight": "MORE",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "ഡ ഗാമയുടെ കൈയിൽ സ്വർണ്ണമില്ലായിരുന്നു. പക്ഷേ ആ യാത്ര ലോകത്തെ മാറ്റി. ഇന്ത്യയിലേക്കുള്ള കടൽവഴി തുറന്നു.",
+      "caption": "THE WORLD CHANGED ANYWAY",
+      "highlight": "CHANGED",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "ചിരിച്ച കൊട്ടാരം, മാറിയ ലോകം. ഇത് നിങ്ങൾ അറിഞ്ഞിരുന്നോ? അതെ, ഇല്ല?",
+      "caption": "DID YOU KNOW?",
+      "highlight": "KNOW?",
+      "kicker": "",
+      "labels": []
+    }
+  ],
+  "search_ml": [
+    "വാസ്കോ ഡ ഗാമ",
+    "സാമൂതിരി",
+    "കാപ്പാട്"
+  ],
+  "hashtags": [
+    "VascoDaGama",
+    "Zamorin",
+    "Kozhikode",
+    "KeralaHistory",
+    "UnexploredTruths"
+  ],
+  "fact_check": [
+    "Gift list and the 'poorest Mecca merchant' remark: Álvaro Velho's journal (English trans. Ravenstein, 1898).",
+    "Landing May 1498 near Kappad; 'ten months' = Lisbon July 1497 to May 1498."
+  ],
+  "sound_plan": {
+    "drone": "A",
+    "layers": [
+      {
+        "type": "gong",
+        "clip": 3,
+        "at": 0.3,
+        "f": 147
+      }
+    ]
+  },
+  "reach": {
+    "relatable": "a gift that embarrasses the giver",
+    "emotion": "humour",
+    "useful": "a history fact to tell today",
+    "identity": "the history friend",
+    "question": "അറിഞ്ഞിരുന്നോ?",
+    "curiosity": "why the court laughed",
+    "score": 7
+  },
+  "instagram_caption": "വാസ്കോ ഡ ഗാമയുടെ സമ്മാനങ്ങൾ കണ്ട് സാമൂതിരിയുടെ കൊട്ടാരം ചിരിച്ചു 🏺\nThe Zamorin's court laughed at Vasco da Gama's gifts\n\n1498 മെയ്, കാപ്പാട്. പത്ത് മാസത്തെ കടൽയാത്രയ്ക്ക് ശേഷം ഡ ഗാമ കോഴിക്കോട്ടെത്തി. സാമൂതിരിക്ക് കൊണ്ടുവന്ന സമ്മാനങ്ങൾ: തൊപ്പികൾ, തുണി, പഞ്ചസാര, തേൻ, എണ്ണ. കൊട്ടാരത്തിലെ ഉദ്യോഗസ്ഥർ പറഞ്ഞു: മക്കയിൽ നിന്ന് വരുന്ന ഏറ്റവും ദരിദ്രനായ കച്ചവടക്കാരൻ പോലും ഇതിലും കൂടുതൽ തരും. സാമൂതിരി ചോദിച്ചത് സ്വർണ്ണം. ഡ ഗാമയുടെ കൈയിൽ അതില്ലായിരുന്നു.\nMay 1498, Kappad. After ten months at sea, da Gama's gifts for the Zamorin were hats, cloth, sugar, honey and oil. The court's officials said even the poorest merchant from Mecca gave more. The Zamorin wanted gold; da Gama had none. The sea route to India opened anyway.\n\nഇത് നിങ്ങൾ അറിഞ്ഞിരുന്നോ? അതെ / ഇല്ല 👇\nചരിത്രം ഇഷ്ടപ്പെടുന്ന ആ സുഹൃത്തിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: Álvaro Velho, journal of the first voyage (1498) · K.V. Krishna Ayyar, The Zamorins of Calicut · Map: Copernicus Sentinel-2, Copernicus DEM, © OpenStreetMap\n\n#VascoDaGama #Zamorin #Kozhikode #KeralaHistory #UnexploredTruths",
+  "caption_final": "വാസ്കോ ഡ ഗാമയുടെ സമ്മാനങ്ങൾ കണ്ട് സാമൂതിരിയുടെ കൊട്ടാരം ചിരിച്ചു 🏺\nThe Zamorin's court laughed at Vasco da Gama's gifts\n\n1498 മെയ്, കാപ്പാട്. പത്ത് മാസത്തെ കടൽയാത്രയ്ക്ക് ശേഷം ഡ ഗാമ കോഴിക്കോട്ടെത്തി. സാമൂതിരിക്ക് കൊണ്ടുവന്ന സമ്മാനങ്ങൾ: തൊപ്പികൾ, തുണി, പഞ്ചസാര, തേൻ, എണ്ണ. കൊട്ടാരത്തിലെ ഉദ്യോഗസ്ഥർ പറഞ്ഞു: മക്കയിൽ നിന്ന് വരുന്ന ഏറ്റവും ദരിദ്രനായ കച്ചവടക്കാരൻ പോലും ഇതിലും കൂടുതൽ തരും. സാമൂതിരി ചോദിച്ചത് സ്വർണ്ണം. ഡ ഗാമയുടെ കൈയിൽ അതില്ലായിരുന്നു.\nMay 1498, Kappad. After ten months at sea, da Gama's gifts for the Zamorin were hats, cloth, sugar, honey and oil. The court's officials said even the poorest merchant from Mecca gave more. The Zamorin wanted gold; da Gama had none. The sea route to India opened anyway.\n\nഇത് നിങ്ങൾ അറിഞ്ഞിരുന്നോ? അതെ / ഇല്ല 👇\nചരിത്രം ഇഷ്ടപ്പെടുന്ന ആ സുഹൃത്തിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: Álvaro Velho, journal of the first voyage (1498) · K.V. Krishna Ayyar, The Zamorins of Calicut · Map: Copernicus Sentinel-2, Copernicus DEM, © OpenStreetMap\n\n#VascoDaGama #Zamorin #Kozhikode #KeralaHistory #UnexploredTruths"
+}

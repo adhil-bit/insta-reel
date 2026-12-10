@@ -1,0 +1,134 @@
+{
+  "priority": 0,
+  "post_on": "2099-01-01",
+  "template": "explainer",
+  "style": "naadu",
+  "account": "2",
+  "category": "PSYCHOLOGY",
+  "english_sub": "SKINNER, 1948",
+  "opening": {
+    "type": "none"
+  },
+  "design": "planet",
+  "topic": {
+    "title": "പഠിച്ചവരും വിടാത്ത അന്ധവിശ്വാസങ്ങൾ",
+    "category": "PSYCHOLOGY",
+    "angle": "Educated people keep superstitions; truth: Skinner's 1948 pigeons developed 'superstitious' rituals when food came on a timer; brains read coincidence as cause.",
+    "key_facts": [
+      "Skinner (1948): pigeons fed at fixed intervals regardless of behaviour repeated whatever they were doing when food came (turning, head-tossing).",
+      "Illusory correlation: coincidence read as cause."
+    ],
+    "sources": [
+      "Skinner, B.F. (1948). 'Superstition' in the pigeon. J. Exp. Psychol. 38(2)"
+    ]
+  },
+  "planet": {
+    "km": 50,
+    "tex": 6144,
+    "ex": 1.1,
+    "center": {
+      "q": "Thrissur, Kerala",
+      "lat": 10.5276,
+      "lon": 76.2144
+    },
+    "pins": [
+      {
+        "en": "THRISSUR",
+        "q": "Thrissur, Kerala",
+        "lat": 10.5276,
+        "lon": 76.2144
+      }
+    ]
+  },
+  "headline": [
+    "പ്രാവിന്റെ",
+    "അന്ധവിശ്വാസം"
+  ],
+  "accent_words": [
+    "അന്ധവിശ്വാസം"
+  ],
+  "thumbnail_ml": "പഠിച്ചവരും വിടാത്ത അന്ധവിശ്വാസങ്ങൾ",
+  "thumbnail_accent": [
+    "വിടാത്ത"
+  ],
+  "cover_visual": "",
+  "series": "സത്യം #23",
+  "twist_scene": 3,
+  "hook_voiceover": "ഇറങ്ങുമ്പോൾ തുമ്മിയാൽ തിരിച്ചുകയറും. ഡോക്ടർമാർ വരെ. എന്തുകൊണ്ട്?",
+  "scenes": [
+    {
+      "voiceover": "വഴിയിൽ പൂച്ച കടന്നാൽ ഒരു നിമിഷം നിൽക്കും. രാഹുകാലത്ത് ഒന്നും തുടങ്ങില്ല. പഠിച്ചവരും വിശ്വസിക്കും.",
+      "caption": "പഠിച്ചവരും വിശ്വസിക്കും",
+      "highlight": "വിശ്വസിക്കും",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "1948. സൈക്കോളജിസ്റ്റ് സ്കിന്നർ പ്രാവുകൾക്ക് 15 സെക്കൻഡിലൊരിക്കൽ തീറ്റ കൊടുത്തു. പ്രാവ് എന്ത് ചെയ്താലും.",
+      "caption": "1948 · ഒരു പരീക്ഷണം",
+      "highlight": "പരീക്ഷണം",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "സത്യം: തീറ്റ വന്ന നിമിഷം ചെയ്തുകൊണ്ടിരുന്ന കാര്യം പ്രാവുകൾ ആവർത്തിച്ചു. കറങ്ങൽ. തല കുലുക്കൽ. പ്രാവിന്റെ അന്ധവിശ്വാസം.",
+      "caption": "പ്രാവിന്റെ അന്ധവിശ്വാസം",
+      "highlight": "അന്ധവിശ്വാസം",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "യാദൃച്ഛികമായി നടന്നതിനെ തലച്ചോർ കാരണമായി വായിക്കും. പ്രാവിന് പറ്റിയത്, നമുക്കും പറ്റും.",
+      "caption": "തലച്ചോർ ബന്ധം കണ്ടെത്തും",
+      "highlight": "ബന്ധം",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "നിങ്ങൾക്ക് വിടാൻ പറ്റാത്ത ഒരു വിശ്വാസം ഏതാണ്?",
+      "caption": "നിങ്ങളുടേത്?",
+      "highlight": "നിങ്ങളുടേത്",
+      "kicker": "",
+      "labels": []
+    }
+  ],
+  "search_ml": [
+    "അന്ധവിശ്വാസം",
+    "രാഹുകാലം",
+    "സ്കിന്നർ"
+  ],
+  "hashtags": [
+    "KathayumSathyangalum",
+    "Superstition",
+    "Psychology",
+    "Skinner",
+    "MalayalamReels"
+  ],
+  "fact_check": [
+    "Skinner 1948, J. Exp. Psychol. 38: fixed-interval feeding, 6 of 8 pigeons developed rituals.",
+    "Beliefs described without mocking any religion."
+  ],
+  "sound_plan": {
+    "drone": "A",
+    "layers": [
+      {
+        "type": "gong",
+        "clip": 3,
+        "at": 0.3,
+        "f": 147
+      }
+    ]
+  },
+  "reach": {
+    "relatable": "sneezing before leaving home",
+    "emotion": "humour",
+    "useful": "why coincidence feels like cause",
+    "identity": "the Rahu-kaalam friend",
+    "question": "വിടാൻ പറ്റാത്ത വിശ്വാസം?",
+    "curiosity": "what pigeons have to do with it",
+    "score": 8
+  },
+  "instagram_caption": "പഠിച്ചവരും വിടാത്ത അന്ധവിശ്വാസങ്ങൾ 🐦\n\nഇറങ്ങുമ്പോൾ തുമ്മിയാൽ തിരിച്ചുകയറും. വഴിയിൽ പൂച്ച കടന്നാൽ ഒരു നിമിഷം നിൽക്കും. രാഹുകാലത്ത് ഒന്നും തുടങ്ങില്ല. ഡോക്ടർമാരും എഞ്ചിനീയർമാരും വരെ.\n\nസത്യം: 1948-ൽ സൈക്കോളജിസ്റ്റ് B.F. സ്കിന്നർ പ്രാവുകൾക്ക് 15 സെക്കൻഡിലൊരിക്കൽ തീറ്റ കൊടുത്തു; പ്രാവ് എന്ത് ചെയ്താലും. തീറ്റ വന്ന നിമിഷം ചെയ്തുകൊണ്ടിരുന്ന കാര്യം പ്രാവുകൾ ആവർത്തിച്ചു: കറങ്ങൽ, തല കുലുക്കൽ. യാദൃച്ഛികത്തെ തലച്ചോർ കാരണമായി വായിക്കും. പ്രാവിന് പറ്റിയത് നമുക്കും പറ്റും.\n\nനിങ്ങൾക്ക് വിടാൻ പറ്റാത്ത ഒരു വിശ്വാസം ഏതാണ്? 👇\nരാഹുകാലം നോക്കുന്ന ആ സുഹൃത്തിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: B.F. Skinner, \"Superstition in the Pigeon\", Journal of Experimental Psychology, 1948 · Map: Copernicus Sentinel-2, Copernicus DEM, © OpenStreetMap\n\n#KathayumSathyangalum #Superstition #Psychology #Skinner #MalayalamReels",
+  "caption_final": "പഠിച്ചവരും വിടാത്ത അന്ധവിശ്വാസങ്ങൾ 🐦\n\nഇറങ്ങുമ്പോൾ തുമ്മിയാൽ തിരിച്ചുകയറും. വഴിയിൽ പൂച്ച കടന്നാൽ ഒരു നിമിഷം നിൽക്കും. രാഹുകാലത്ത് ഒന്നും തുടങ്ങില്ല. ഡോക്ടർമാരും എഞ്ചിനീയർമാരും വരെ.\n\nസത്യം: 1948-ൽ സൈക്കോളജിസ്റ്റ് B.F. സ്കിന്നർ പ്രാവുകൾക്ക് 15 സെക്കൻഡിലൊരിക്കൽ തീറ്റ കൊടുത്തു; പ്രാവ് എന്ത് ചെയ്താലും. തീറ്റ വന്ന നിമിഷം ചെയ്തുകൊണ്ടിരുന്ന കാര്യം പ്രാവുകൾ ആവർത്തിച്ചു: കറങ്ങൽ, തല കുലുക്കൽ. യാദൃച്ഛികത്തെ തലച്ചോർ കാരണമായി വായിക്കും. പ്രാവിന് പറ്റിയത് നമുക്കും പറ്റും.\n\nനിങ്ങൾക്ക് വിടാൻ പറ്റാത്ത ഒരു വിശ്വാസം ഏതാണ്? 👇\nരാഹുകാലം നോക്കുന്ന ആ സുഹൃത്തിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: B.F. Skinner, \"Superstition in the Pigeon\", Journal of Experimental Psychology, 1948 · Map: Copernicus Sentinel-2, Copernicus DEM, © OpenStreetMap\n\n#KathayumSathyangalum #Superstition #Psychology #Skinner #MalayalamReels",
+  "voice_provider": "auto"
+}

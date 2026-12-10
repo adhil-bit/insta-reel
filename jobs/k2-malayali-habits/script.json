@@ -1,0 +1,133 @@
+{
+  "priority": 0,
+  "post_on": "2099-01-01",
+  "template": "explainer",
+  "style": "naadu",
+  "account": "2",
+  "category": "PSYCHOLOGY",
+  "english_sub": "CULTURAL BLIND SPOT",
+  "opening": {
+    "type": "none"
+  },
+  "design": "planet",
+  "topic": {
+    "title": "പുറത്തുള്ളവർക്ക് വിചിത്രമായ മലയാളി ശീലങ്ങൾ",
+    "category": "PSYCHOLOGY",
+    "angle": "Kerala-specific habits that look odd to outsiders; truth: one's own culture is invisible from inside ('fish don't see water'); we notice it only when we leave.",
+    "key_facts": [
+      "Habits: evening tea, umbrella always, washing feet before entering, morning newspaper.",
+      "Cultural psychology: own-culture norms feel like 'normal', not culture; contrast makes them visible."
+    ],
+    "sources": [
+      "Cultural psychology; 'fish don't see water' (Kluckhohn)"
+    ]
+  },
+  "planet": {
+    "km": 50,
+    "tex": 6144,
+    "ex": 1.1,
+    "center": {
+      "q": "Kochi, Kerala",
+      "lat": 9.9312,
+      "lon": 76.2673
+    },
+    "pins": [
+      {
+        "en": "KOCHI",
+        "q": "Ernakulam, Kochi, Kerala",
+        "lat": 9.9816,
+        "lon": 76.2999
+      }
+    ]
+  },
+  "headline": [
+    "മലയാളി",
+    "ശീലങ്ങൾ"
+  ],
+  "accent_words": [
+    "ശീലങ്ങൾ"
+  ],
+  "thumbnail_ml": "പുറത്തുള്ളവർക്ക് വിചിത്രമായ മലയാളി ശീലങ്ങൾ",
+  "thumbnail_accent": [
+    "വിചിത്രമായ"
+  ],
+  "cover_visual": "",
+  "series": "സത്യം #22",
+  "twist_scene": 3,
+  "hook_voiceover": "ചില മലയാളി ശീലങ്ങൾ. നമുക്ക് സാധാരണം. പുറത്തുള്ളവർക്ക്, ഭ്രാന്ത്.",
+  "scenes": [
+    {
+      "voiceover": "വൈകിട്ട് നാലിന് ചായ ഇല്ലെങ്കിൽ ദിവസം പൂർത്തിയാകില്ല. മഴയില്ലെങ്കിലും കുട. വീട്ടിൽ കയറും മുമ്പ് കാൽ കഴുകൽ. രാവിലെ പത്രം.",
+      "caption": "നമ്മുടെ ശീലങ്ങൾ",
+      "highlight": "ശീലങ്ങൾ",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "പുറത്തുനിന്ന് വരുന്നവർ ചോദിക്കും: ദിവസം നാല് ചായയോ? വെയിലത്ത് കുടയോ?",
+      "caption": "വൈകിട്ട് ചായ ഇല്ലാതെ?",
+      "highlight": "ചായ",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "സത്യം: മീൻ വെള്ളം കാണില്ല. ജനിച്ചുവളർന്ന സംസ്കാരം നമുക്ക് അദൃശ്യമാണ്. അത് സാധാരണം ആയി തോന്നും.",
+      "caption": "മീൻ വെള്ളം കാണില്ല",
+      "highlight": "വെള്ളം",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "പുറത്തുപോകുമ്പോൾ മാത്രമാണ് നമ്മൾ നമ്മളെ കാണുന്നത്. അതുകൊണ്ടാണ് ഗൾഫിൽ എത്തുന്ന മലയാളി, കൂടുതൽ മലയാളിയാകുന്നത്.",
+      "caption": "പുറത്തുപോയാൽ കാണാം",
+      "highlight": "കാണാം",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "പുറത്തുള്ളവർക്ക് വിചിത്രമായി തോന്നിയ നിങ്ങളുടെ ഒരു ശീലം ഏതാണ്?",
+      "caption": "നിങ്ങളുടെ ശീലം?",
+      "highlight": "ശീലം",
+      "kicker": "",
+      "labels": []
+    }
+  ],
+  "search_ml": [
+    "മലയാളി ശീലങ്ങൾ",
+    "ചായ ശീലം",
+    "മലയാളി"
+  ],
+  "hashtags": [
+    "KathayumSathyangalum",
+    "MalayaliHabits",
+    "Psychology",
+    "Kerala",
+    "MalayalamReels"
+  ],
+  "fact_check": [
+    "All habits are generic and affectionate; no community or region singled out."
+  ],
+  "sound_plan": {
+    "drone": "A",
+    "layers": [
+      {
+        "type": "gong",
+        "clip": 3,
+        "at": 0.3,
+        "f": 147
+      }
+    ]
+  },
+  "reach": {
+    "relatable": "everyone's own habits",
+    "emotion": "humour",
+    "useful": "why we can't see our own culture",
+    "identity": "the four-chai friend",
+    "question": "നിങ്ങളുടെ ശീലം?",
+    "curiosity": "why outsiders find us odd",
+    "score": 8
+  },
+  "instagram_caption": "പുറത്തുള്ളവർക്ക് വിചിത്രമായി തോന്നുന്ന മലയാളി ശീലങ്ങൾ ☕🌂\n\nവൈകിട്ട് നാല് മണിക്ക് ചായ ഇല്ലെങ്കിൽ ദിവസം പൂർത്തിയാകില്ല. മഴയില്ലെങ്കിലും ബാഗിൽ കുട. വീട്ടിൽ കയറും മുമ്പ് കാൽ കഴുകൽ. രാവിലെ പത്രം വായിക്കാതെ ഒന്നും തുടങ്ങില്ല. നമുക്ക് ഇതെല്ലാം സാധാരണം; പുറത്തുനിന്ന് വരുന്നവർക്ക് വിചിത്രം.\n\nസത്യം: മീൻ വെള്ളം കാണില്ല. ജനിച്ചുവളർന്ന സംസ്കാരം നമുക്ക് അദൃശ്യമാണ്; അത് 'സാധാരണം' ആയി തോന്നും. പുറത്തുപോകുമ്പോൾ മാത്രമാണ് നമ്മൾ നമ്മളെ കാണുന്നത്. അതുകൊണ്ടാണ് ഗൾഫിൽ എത്തുന്ന മലയാളി കൂടുതൽ മലയാളിയാകുന്നത്.\n\nപുറത്തുള്ളവർക്ക് വിചിത്രമായി തോന്നിയ നിങ്ങളുടെ ഒരു ശീലം? 👇\nദിവസം നാല് ചായ കുടിക്കുന്ന ആ സുഹൃത്തിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: cultural psychology (the invisibility of one's own culture; the 'fish don't see water' idea) · Map: Copernicus Sentinel-2, Copernicus DEM, © OpenStreetMap\n\n#KathayumSathyangalum #MalayaliHabits #Psychology #Kerala #MalayalamReels",
+  "caption_final": "പുറത്തുള്ളവർക്ക് വിചിത്രമായി തോന്നുന്ന മലയാളി ശീലങ്ങൾ ☕🌂\n\nവൈകിട്ട് നാല് മണിക്ക് ചായ ഇല്ലെങ്കിൽ ദിവസം പൂർത്തിയാകില്ല. മഴയില്ലെങ്കിലും ബാഗിൽ കുട. വീട്ടിൽ കയറും മുമ്പ് കാൽ കഴുകൽ. രാവിലെ പത്രം വായിക്കാതെ ഒന്നും തുടങ്ങില്ല. നമുക്ക് ഇതെല്ലാം സാധാരണം; പുറത്തുനിന്ന് വരുന്നവർക്ക് വിചിത്രം.\n\nസത്യം: മീൻ വെള്ളം കാണില്ല. ജനിച്ചുവളർന്ന സംസ്കാരം നമുക്ക് അദൃശ്യമാണ്; അത് 'സാധാരണം' ആയി തോന്നും. പുറത്തുപോകുമ്പോൾ മാത്രമാണ് നമ്മൾ നമ്മളെ കാണുന്നത്. അതുകൊണ്ടാണ് ഗൾഫിൽ എത്തുന്ന മലയാളി കൂടുതൽ മലയാളിയാകുന്നത്.\n\nപുറത്തുള്ളവർക്ക് വിചിത്രമായി തോന്നിയ നിങ്ങളുടെ ഒരു ശീലം? 👇\nദിവസം നാല് ചായ കുടിക്കുന്ന ആ സുഹൃത്തിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: cultural psychology (the invisibility of one's own culture; the 'fish don't see water' idea) · Map: Copernicus Sentinel-2, Copernicus DEM, © OpenStreetMap\n\n#KathayumSathyangalum #MalayaliHabits #Psychology #Kerala #MalayalamReels",
+  "voice_provider": "auto"
+}

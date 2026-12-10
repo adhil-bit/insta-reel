@@ -1,0 +1,135 @@
+{
+  "priority": 0,
+  "post_on": "2099-01-01",
+  "template": "explainer",
+  "style": "naadu",
+  "account": "1",
+  "category": "LEGEND",
+  "english_sub": "KERALA FOLKLORE",
+  "opening": {
+    "type": "none"
+  },
+  "design": "planet",
+  "topic": {
+    "title": "The Yakshi: from nature spirit to woman in white",
+    "category": "LEGEND",
+    "angle": "Kerala's Yakshi (pala tree, white sari, asks for lime) was a benign nature spirit in early Jain/Buddhist art; Kerala legend made her a blood-drinker. Kalliyankattu Neeli in Aithihyamala.",
+    "key_facts": [
+      "Yakshi motifs: pala (Alstonia) tree, white dress, asks for chunnambu (lime).",
+      "Yaksha/Yakshi figures in early Indian art (Sanchi, Mathura) are nature/fertility spirits.",
+      "Kalliyankattu Neeli is the best-known Kerala Yakshi tale, in Aithihyamala."
+    ],
+    "sources": [
+      "Kottarathil Sankunni, Aithihyamala",
+      "Standard surveys of early Indian art"
+    ]
+  },
+  "planet": {
+    "km": 60,
+    "tex": 6144,
+    "ex": 1.15,
+    "center": {
+      "q": "Kottayam, Kerala",
+      "lat": 9.5916,
+      "lon": 76.5222
+    },
+    "pins": [
+      {
+        "en": "KOTTAYAM",
+        "q": "Kottayam, Kerala",
+        "lat": 9.5916,
+        "lon": 76.5222
+      }
+    ]
+  },
+  "headline": [
+    "WOMAN",
+    "IN WHITE"
+  ],
+  "accent_words": [
+    "WHITE"
+  ],
+  "thumbnail_ml": "പാലമരത്തിന്റെ ചുവട്ടിലെ ആ സ്ത്രീ",
+  "thumbnail_accent": [
+    "സ്ത്രീ"
+  ],
+  "cover_visual": "",
+  "series": "",
+  "twist_scene": 3,
+  "hook_voiceover": "പാലമരത്തിന്റെ മണമുള്ള രാത്രി. വഴിയിൽ വെള്ള വസ്ത്രം ധരിച്ച ഒരു സ്ത്രീ. ചോദിക്കുന്നു: ചുണ്ണാമ്പുണ്ടോ?",
+  "scenes": [
+    {
+      "voiceover": "കേരളത്തിലെ യക്ഷിക്കഥകൾ ഇങ്ങനെ തുടങ്ങുന്നു. പാലമരം. രാത്രി. ആ മണം.",
+      "caption": "THE PALA TREE",
+      "highlight": "PALA",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "വെള്ള വസ്ത്രം. അഴിച്ചിട്ട മുടി. ഒറ്റയ്ക്ക് നടക്കുന്നവനോട് ഒരു ചോദ്യം. ചുണ്ണാമ്പുണ്ടോ?",
+      "caption": "A WOMAN IN WHITE",
+      "highlight": "WHITE",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "ഇത് അറിയാമോ? യക്ഷി എന്നും ഭയപ്പെടുത്തുന്നവളായിരുന്നില്ല. പഴയ ജൈന, ബുദ്ധ കലയിൽ യക്ഷി ഒരു പ്രകൃതിദേവത. സമൃദ്ധിയുടെ ചിഹ്നം.",
+      "caption": "SHE WAS NOT ALWAYS SCARY",
+      "highlight": "NOT",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "കേരളത്തിലെ കഥകളിലാണ് അവൾ രക്തം കുടിക്കുന്നവളായത്. ഏറ്റവും പ്രശസ്തം, കള്ളിയങ്കാട്ട് നീലി. ഐതിഹ്യമാലയിലെ കഥ.",
+      "caption": "KALLIYANKATTU NEELI",
+      "highlight": "NEELI",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "പാലമരം ഇന്നും പൂക്കുന്നു. നിങ്ങളുടെ നാട്ടിൽ ഒരു യക്ഷിക്കഥ ഉണ്ടായിരുന്നോ? അതെ, ഇല്ല?",
+      "caption": "YOUR VILLAGE HAD ONE?",
+      "highlight": "YAKSHI",
+      "kicker": "",
+      "labels": []
+    }
+  ],
+  "search_ml": [
+    "യക്ഷി",
+    "കള്ളിയങ്കാട്ട് നീലി",
+    "പാലമരം"
+  ],
+  "hashtags": [
+    "Yakshi",
+    "KeralaFolklore",
+    "Aithihyamala",
+    "Kottayam",
+    "UnexploredTruths"
+  ],
+  "fact_check": [
+    "Folklore framed as stories.",
+    "Early-art claim kept general (Sanchi, Mathura yakshi figures)."
+  ],
+  "sound_plan": {
+    "drone": "A",
+    "layers": [
+      {
+        "type": "gong",
+        "clip": 3,
+        "at": 0.3,
+        "f": 147
+      }
+    ]
+  },
+  "reach": {
+    "relatable": "night walks past a pala tree",
+    "emotion": "nostalgia",
+    "useful": "where the Yakshi image came from",
+    "identity": "the friend who loved grandma's stories",
+    "question": "നാട്ടിൽ യക്ഷിക്കഥ ഉണ്ടായിരുന്നോ?",
+    "curiosity": "she wasn't always scary",
+    "score": 7
+  },
+  "instagram_caption": "പാലമരം, രാത്രി, വെള്ള സാരി. ചുണ്ണാമ്പുണ്ടോ? 🌼\nThe Yakshi: Kerala's woman in white\n\nപാലമരത്തിന്റെ മണമുള്ള രാത്രി. വഴിയിൽ വെള്ള വസ്ത്രം ധരിച്ച ഒരു സ്ത്രീ. 'ചുണ്ണാമ്പുണ്ടോ?' കേരളത്തിലെ ഏറ്റവും അറിയപ്പെടുന്ന യക്ഷിക്കഥകൾ ഇങ്ങനെ തുടങ്ങുന്നു. പക്ഷേ യക്ഷി എന്നും ഭയപ്പെടുത്തുന്നവളായിരുന്നില്ല: പഴയ ജൈന, ബുദ്ധ കലയിൽ യക്ഷി ഒരു പ്രകൃതിദേവത, സമൃദ്ധിയുടെ ചിഹ്നം. കേരളത്തിലെ കഥകളിലാണ് അവൾ രക്തം കുടിക്കുന്നവളായത്. കള്ളിയങ്കാട്ട് നീലിയുടെ കഥ ഐതിഹ്യമാലയിലുണ്ട്.\nIn old Jain and Buddhist art the Yakshi was a benign nature spirit. In Kerala's oral tradition she became the woman in white under the pala tree who asks for lime. The most famous tale, Kalliyankattu Neeli, is in Kottarathil Sankunni's Aithihyamala.\n\nനിങ്ങളുടെ നാട്ടിൽ ഒരു യക്ഷിക്കഥ ഉണ്ടായിരുന്നോ? അതെ / ഇല്ല 👇\nമുത്തശ്ശിക്കഥകൾ ഓർമ്മയുള്ള ആ സുഹൃത്തിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: Kottarathil Sankunni, Aithihyamala · Yaksha/Yakshi imagery at Sanchi and Mathura · Kerala oral tradition · Map: Copernicus Sentinel-2, Copernicus DEM, © OpenStreetMap\n\n#Yakshi #KeralaFolklore #Aithihyamala #Kottayam #UnexploredTruths",
+  "caption_final": "പാലമരം, രാത്രി, വെള്ള സാരി. ചുണ്ണാമ്പുണ്ടോ? 🌼\nThe Yakshi: Kerala's woman in white\n\nപാലമരത്തിന്റെ മണമുള്ള രാത്രി. വഴിയിൽ വെള്ള വസ്ത്രം ധരിച്ച ഒരു സ്ത്രീ. 'ചുണ്ണാമ്പുണ്ടോ?' കേരളത്തിലെ ഏറ്റവും അറിയപ്പെടുന്ന യക്ഷിക്കഥകൾ ഇങ്ങനെ തുടങ്ങുന്നു. പക്ഷേ യക്ഷി എന്നും ഭയപ്പെടുത്തുന്നവളായിരുന്നില്ല: പഴയ ജൈന, ബുദ്ധ കലയിൽ യക്ഷി ഒരു പ്രകൃതിദേവത, സമൃദ്ധിയുടെ ചിഹ്നം. കേരളത്തിലെ കഥകളിലാണ് അവൾ രക്തം കുടിക്കുന്നവളായത്. കള്ളിയങ്കാട്ട് നീലിയുടെ കഥ ഐതിഹ്യമാലയിലുണ്ട്.\nIn old Jain and Buddhist art the Yakshi was a benign nature spirit. In Kerala's oral tradition she became the woman in white under the pala tree who asks for lime. The most famous tale, Kalliyankattu Neeli, is in Kottarathil Sankunni's Aithihyamala.\n\nനിങ്ങളുടെ നാട്ടിൽ ഒരു യക്ഷിക്കഥ ഉണ്ടായിരുന്നോ? അതെ / ഇല്ല 👇\nമുത്തശ്ശിക്കഥകൾ ഓർമ്മയുള്ള ആ സുഹൃത്തിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: Kottarathil Sankunni, Aithihyamala · Yaksha/Yakshi imagery at Sanchi and Mathura · Kerala oral tradition · Map: Copernicus Sentinel-2, Copernicus DEM, © OpenStreetMap\n\n#Yakshi #KeralaFolklore #Aithihyamala #Kottayam #UnexploredTruths"
+}
