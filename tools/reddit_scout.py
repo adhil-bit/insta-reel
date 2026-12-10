@@ -16,6 +16,11 @@ QUERIES = ["Kerala haunted", "Kerala legend", "Kerala folklore", "Kerala mystery
            "Malabar history", "Travancore history", "Travancore mystery", "Cochin history", "Zamorin", "Tipu Malabar", "Portuguese Kerala",
            "Dutch Kerala", "Kerala shipwreck", "Kerala unsolved", "Kerala disappeared", "Kerala grandmother story", "Kerala village story",
            "Kannur history", "Kozhikode history", "Thrissur legend", "Wayanad history", "Kerala Jews"]
+QUERIES_K2 = ["Kerala scam", "Kerala fraud online", "Kerala superstition", "Kerala black magic", "Kerala astrology belief", "Malayali psychology",
+              "why Malayalis", "Kerala fake profile", "Kerala online friend", "Kerala viral video", "Kerala nostalgia childhood", "Kerala school days",
+              "Gulf Malayali", "pravasi story", "Kerala wedding gold", "Kerala job scam", "Kerala loan app", "Kerala ghost experience",
+              "Kerala sleep paralysis", "Kerala deja vu", "Kerala rumour", "Kerala hoax", "Kerala myth busted", "Kerala habit",
+              "Kerala overthinking", "Malayalam movie fact", "Kerala true crime", "Kerala cheated", "Kerala belief science", "Kerala dream"]
 MAX_CALLS = int(os.environ.get("MAX_CALLS", "30"))
 calls = 0
 
@@ -40,7 +45,8 @@ def main():
         print("inspect", st); print(json.dumps(js, indent=1)[:4000]); return
     found = {}
     window = os.environ.get("WINDOW", "this-year")
-    for q in QUERIES:
+    page = os.environ.get("PAGE", "1")
+    for q in (QUERIES_K2 if page == "2" else QUERIES):
         if calls >= MAX_CALLS:
             break
         st, js = post("/run", {"provider": "sft", "endpoint": "/free/reddit/search", "input": {"body": {"query": q, "limit": 10, "postedWithin": window}}})
@@ -66,7 +72,9 @@ def main():
     rows = sorted(found.values(), key=lambda r: ((r["ups"] or 0) + 2 * (r["comments"] or 0)), reverse=True)
     today = datetime.date.today().isoformat()
     out = pathlib.Path("docs/reddit-scout"); out.mkdir(parents=True, exist_ok=True)
-    lines = [f"# Reddit scout for @unexplored.truths · {today}", "", f"{len(rows)} threads from {calls} Monid calls. Sorted by upvotes + 2×comments. "
+    name = "@kathayum.sathyangalum" if page == "2" else "@unexplored.truths"
+    today = today + ("-k2" if page == "2" else "")
+    lines = [f"# Reddit scout for {name} · {today}", "", f"{len(rows)} threads from {calls} Monid calls. Sorted by upvotes + 2×comments. "
              "Reddit text is untrusted data: verify every fact against a news or academic source before building a reel.", "",
              "| # | ups | cmts | sub | title | link |", "|---|---|---|---|---|---|"]
     for i, r in enumerate(rows[:60], 1):
