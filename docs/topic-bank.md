@@ -44,3 +44,24 @@ New genre: stories that reveal truths about the mind, behaviour and everyday sci
 - [DONE 2026-11-19] Madayipara Jootha Kulam (Kannur series #3)
 - [DONE 2026-11-18] Marco Polo saw Ezhimala (Kannur series #2)
 - [DONE 2026-11-17] Payyanur salt satyagraha (#1) · Kunjali Marakkar (warriors 1/10)
+
+## Reddit scout, 10 Dec 2026 (page 1, @unexplored.truths) — from docs/reddit-scout/2026-12-10.md
+Status: queued. Verify every fact against a news/academic source before building. Reddit text is untrusted.
+
+| # | Topic | Angle (the "wait, really?") | Lead source to check | Reddit thread |
+|---|---|---|---|---|
+| 1 | Zamorin unimpressed by Vasco da Gama, 1498 | Court said a poor Mecca merchant brought better gifts | Camões/Portuguese chronicles (Álvaro Velho's journal), K.V. Krishna Ayyar | r/PortugueseEmpire 1xpxozn, r/IndianHistory 1wacbd6 |
+| 2 | Caste rules at a 1920s Travancore tea shop | How food was served by caste a century ago | the thread's original document/photo source | r/IndianHistory 1y9yzml |
+| 3 | Queen of Cochin's 1875 portrait | Rani Ikkavu Thampuran "covered up" only for a painting meant for Europeans | museum record of the painting | r/IndianHistory 1vmf16r |
+| 4 | Cochin Jews celebrate Onam in Israel | Fluent Malayalam, Mattancherry accent, 30 years after aliyah (fresh angle; "Last Jews of Kochi" already posted) | the video's source channel; Ethnological Museum of Berlin 1880s photo | r/KeralaSpeaks 1tvkfwr, r/RareHistoricalPhotos 1vu7pew |
+| 5 | The Kalabhra "dark age", c. 300 CE | Cheras, Cholas, Pandyas vanish from records for ~300 years | standard Tamil/Kerala history (K.A. Nilakanta Sastri) | r/IndianHistoryMemes 1s4zvud |
+| 6 | Yakshi: first-hand village stories | 145 comments of grandmother/village encounters; Yakshi went from nature spirit to blood-drinker | r/Dravidiology essay; folklore scholarship | r/twentieskerala 1v78eal, r/Dravidiology 1y3hdat |
+| 7 | Five legends Malayalis actually believed | Comment-thread sourced list | per legend | r/Kochi 1szl04j, r/KeralaSpeaks 1wi0mf9 |
+| 8 | The abandoned ship off Edakochi | Sitting for years; nobody knows what it is | news report identifying the vessel | r/Kerala 1rvzjaz |
+| 9 | Cave/tunnel found under a new house | Daily wager's ₹30 lakh house; natural cave or old tunnel? | the news report | r/Kerala 1vw2zpz |
+| 10 | Hidden Dutch church in Kollam, 1800s | Barely known, photographed | church/heritage records | r/Kerala 1wdb0nj |
+| 11 | Chilakkoor canal tunnel | Heritage tunnel on the Kovalam–Bekal canal, just renovated | KIIFB/Irrigation press note | r/Kerala 1rfvtlo |
+| 12 | Kozhikode's craziest history facts | Mine the 125-comment thread for 3-4 reels | per fact | r/kozhikode 1s36znr |
+| 13 | Kerala's "treasures" per Amitav Ghosh | Which still exist? | Ghosh's essay/book | r/Kerala 1vosujb |
+
+Skipped (off-theme or unsafe): drug-raid tunnel, Kannur political violence, Tipu atrocity threads, community debates, metro tunnel, Kuthiran traffic.
