@@ -1,0 +1,22 @@
+name: Reddit topic scout (Monid)
+on:
+  workflow_dispatch:
+    inputs:
+      mode: {description: "scout | inspect", default: "scout"}
+  schedule:
+    - cron: "30 1 * * *"   # 07:00 IST daily
+jobs:
+  scout:
+    runs-on: ubuntu-latest
+    permissions: {contents: write}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run
+        env: {MONID_API_KEY: "${{ secrets.MONID_API_KEY }}", MAX_CALLS: "30"}
+        run: |
+          if [ "${{ inputs.mode }}" = "inspect" ]; then python3 tools/reddit_scout.py --inspect; else python3 tools/reddit_scout.py; fi
+      - name: Commit
+        if: inputs.mode != 'inspect'
+        run: |
+          git config user.name autoreel-bot; git config user.email bot@users.noreply.github.com
+          git add docs/reddit-scout && git commit -qm "reddit scout" && git push || echo "nothing new"
