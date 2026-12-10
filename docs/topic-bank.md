@@ -65,3 +65,25 @@ Status: queued. Verify every fact against a news/academic source before building
 | 13 | Kerala's "treasures" per Amitav Ghosh | Which still exist? | Ghosh's essay/book | r/Kerala 1vosujb |
 
 Skipped (off-theme or unsafe): drug-raid tunnel, Kannur political violence, Tipu atrocity threads, community debates, metro tunnel, Kuthiran traffic.
+
+## Reddit scout, 10 Dec 2026 (page 2, @kathayum.sathyangalum) — from docs/reddit-scout/2026-12-10-k2.md
+Status: queued. Story first, then the psychology/science truth. Verify facts; no names of private people; no sub judice cases.
+
+| # | Story | The truth (science/psychology) | Reddit thread |
+|---|---|---|---|
+| 1 | Kerala habits that sound insane to outsiders (354 comments) | Cultural scripts and the "default effect": we don't see our own norms | r/Kerala 1teowgt |
+| 2 | Superstitions even well-educated people keep (182 comments) | Belief persistence; costly-to-drop rituals; Skinner's pigeons (superstitious conditioning) | r/Kerala 1r4p8hb |
+| 3 | "Has anyone experienced black magic?" (117 comments) + koodothram stories | Nocebo effect and expectation: fear itself makes the body ill | r/twentieskerala 1vi23f2, 1ugzqnq |
+| 4 | "Legal scams" everyone accepts in Kerala (175 comments) | Anchoring and the sunk-cost fallacy (coaching fees, wedding costs, gold schemes) | r/Coconaad 1wqgqwl |
+| 5 | Predatory loan apps trapping Keralites (45 comments, a list) | Present bias and shame: why people hide debt. Awareness ending with helplines | r/Kerala 1vf608z |
+| 6 | Gold pressure in weddings (57 comments) | Social-proof and status signalling; the "keeping up" trap | r/Kerala 1so9nwj |
+| 7 | Why we love manthi / food obsessions (229 comments) | Flavour nostalgia and conditioned taste; smell-memory link | r/Coconaad 1tn39wz |
+| 8 | Why Malayalis seem laid-back and get along everywhere | Migration shapes temperament: Gulf and diaspora exposure (hedge: a theory, not a fact) | r/KeralaSpeaks 1x4kagc |
+| 9 | Facts learned from Malayalam movies (142 comments) | Where films teach real science and where they mislead (words only, no stills) | r/MalayalamMovies 1q66de2 |
+| 10 | Someone like Ravi Padmanabhan in your school days? (nostalgia) | Rosy retrospection: why school memories feel golden | r/TeensofKerala 1smzbcj |
+| 11 | Sleep paralysis first-timers (several threads) | Already covered 8 Dec; a part 2 only if comments bring new stories | r/TeensofKerala 1w321h5, 1qzp1rl |
+| 12 | Overthinking at peak / how to stop (several threads) | Rumination vs problem-solving; the 2-minute rule | r/TeensofKerala 1ws3mol, 1sxyk7k |
+| 13 | "Online friends": is it wrong? (79 comments, teens) | Hyperpersonal effect, already used (Kalluvathukkal); fresh angle: parasocial friendship | r/TeensofKerala 1ro4hw5 |
+| 14 | Viral video, then a death (fake accusation case) | Online shaming and the mob; ONLY as an awareness story, no names, verify court status | r/southindia_ 1qgwpf1 |
+
+Skipped: personal relationship confessions (private people), religion debates, political posts, tourism photos, dating requests.
