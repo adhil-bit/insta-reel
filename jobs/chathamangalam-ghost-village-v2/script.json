@@ -1,0 +1,157 @@
+{
+ "priority": 0,
+ "post_on": "2099-01-01",
+ "template": "explainer",
+ "style": "naadu",
+ "account": "1",
+ "category": "HISTORY",
+ "english_sub": "CHATHAMANGALAM · KANNUR",
+ "opening": {
+  "type": "none"
+ },
+ "design": "planet",
+ "topic": {
+  "title": "Chathamangalam: the Kannur hill village that went from 160 families to 6",
+  "category": "HISTORY",
+  "angle": "HIDDEN HERE, STILL TODAY: a named Kannur hill village under Theruvamala, once busy (two eateries, two grocery shops, two arrack shops), emptied over three generations by no road, wild-animal crop raids and no jobs; 6 families in 2024.",
+  "key_facts": [
+   "Chathamangalam sits where Alakode, Cherupuzha and Udayagiri panchayats meet, 1 km below Theruvamala, about 60 km from Kannur city.",
+   "Around 160 families once; around 60 by 2010; six families in April 2024 (resident Shibin Jose, quoted by Onmanorama).",
+   "It had two restaurants, tea shops, two grocery shops and two arrack shops.",
+   "Hindus and Christians sang together at the Ayyappa Bhajana Mandir in the Mandala season; the mandir is in ruins today.",
+   "Reasons people left: no motorable road, monkeys and wild boar destroying crops, no jobs, children walking to school."
+  ],
+  "sources": [
+   "Onmanorama, 1 Apr 2024 (George Poikayil)",
+   "Wikipedia: Chathamangalam (Kannur), coordinates"
+  ]
+ },
+ "planet": {
+  "km": 30,
+  "tex": 6144,
+  "ex": 1.4,
+  "center": {
+   "lat": 12.2456,
+   "lon": 75.4474
+  },
+  "pins": [
+   {
+    "en": "CHATHAMANGALAM",
+    "lat": 12.2456,
+    "lon": 75.4474
+   },
+   {
+    "en": "ALAKODE",
+    "q": "Alakode, Kannur, Kerala",
+    "lat": 12.1916,
+    "lon": 75.4671
+   },
+   {
+    "en": "CHERUPUZHA",
+    "q": "Cherupuzha, Kannur, Kerala",
+    "lat": 12.2727,
+    "lon": 75.3611
+   },
+   {
+    "en": "UDAYAGIRI",
+    "q": "Udayagiri, Kannur, Kerala",
+    "lat": 12.2395,
+    "lon": 75.4829
+   }
+  ]
+ },
+ "headline": [
+  "160 FAMILIES.",
+  "NOW 6."
+ ],
+ "accent_words": [
+  "6"
+ ],
+ "thumbnail_ml": "കണ്ണൂരിലെ ഈ ഗ്രാമത്തിൽ 160 കുടുംബങ്ങൾ ഉണ്ടായിരുന്നു. ഇന്ന് വെറും 6",
+ "thumbnail_accent": [
+  "വെറും"
+ ],
+ "cover_visual": "",
+ "series": "",
+ "twist_scene": 3,
+ "hook_voiceover": "കണ്ണൂരിലെ ഒരു മലയോര ഗ്രാമം. 160 കുടുംബങ്ങൾ. 2024ൽ വെറും ആറ്. എന്തുപറ്റി?",
+ "scenes": [
+  {
+   "voiceover": "മൂന്ന് പഞ്ചായത്തുകൾ കൂടുന്നിടത്ത്, തെരുവമലയുടെ താഴെ, ചാത്തമംഗലം.",
+   "caption": "CHATHAMANGALAM · KANNUR",
+   "highlight": "CHATHAMANGALAM",
+   "kicker": "",
+   "labels": []
+  },
+  {
+   "voiceover": "ഒരുകാലത്ത് രണ്ട് ഹോട്ടൽ, രണ്ട് ചാരായഷാപ്പ്. മണ്ഡലകാലത്ത് ഹിന്ദുക്കളും ക്രിസ്ത്യാനികളും ഒരുമിച്ച് ഭജന പാടി.",
+   "caption": "TWO ARRACK SHOPS",
+   "highlight": "ARRACK",
+   "kicker": "",
+   "labels": []
+  },
+  {
+   "voiceover": "പിന്നെ ആളുകൾ ഇറങ്ങി. റോഡില്ല. കുരങ്ങും കാട്ടുപന്നിയും വിളയെല്ലാം തിന്നു.",
+   "caption": "NO ROAD. NO CROPS.",
+   "highlight": "ROAD",
+   "kicker": "",
+   "labels": []
+  },
+  {
+   "voiceover": "2010ൽ 60 കുടുംബം. ഭജനമന്ദിരം ഇന്ന് തകർന്നുകിടക്കുന്നു. കണ്ണൂരിലെ സുഹൃത്തിന് അയയ്ക്കൂ.",
+   "caption": "2010: 60 · 2024: 6",
+   "highlight": "6",
+   "kicker": "",
+   "labels": []
+  },
+  {
+   "voiceover": "കാട് തിരിച്ചെടുക്കുന്ന ഒരു ഗ്രാമം. നിങ്ങളുടെ നാട്ടിലും ഇങ്ങനെ ഒന്നുണ്ടോ? അതെ, ഇല്ല?",
+   "caption": "ONE IN YOUR NAADU TOO?",
+   "highlight": "NAADU",
+   "kicker": "",
+   "labels": []
+  }
+ ],
+ "search_ml": [
+  "ചാത്തമംഗലം",
+  "തെരുവമല",
+  "കണ്ണൂർ ഗ്രാമം"
+ ],
+ "hashtags": [
+  "Kannur",
+  "Chathamangalam",
+  "KeralaVillages",
+  "UnexploredTruths",
+  "NorthMalabar"
+ ],
+ "fact_check": [
+  "All figures are hedged in the source ('around 160', 'around 60 by 2010'); on screen: ONCE ~160, 2010 ~60, 2024 6.",
+  "Six families: Onmanorama, 1 Apr 2024 ('Now, there are only six families').",
+  "Bhajana Mandir 'is in ruins' (same article). No residents are named in the reel.",
+  "Wikipedia's 2,500 m height for Theruvamala is not used (it looks wrong for these hills).",
+  "Map pin from Wikipedia coordinates 12°14'44\"N 75°26'51\"E; OpenStreetMap has no node for the village.",
+  "Sources (full): https://www.onmanorama.com/news/kerala/2024/04/01/how-kannur-chathamangalam-became-ghost-village-from-bustling-settlement-three-generations.html · https://en.wikipedia.org/wiki/Chathamangalam_(Kannur)"
+ ],
+ "sound_plan": {
+  "drone": "A",
+  "layers": [
+   {
+    "type": "gong",
+    "clip": 4,
+    "at": 0.3,
+    "f": 147
+   }
+  ]
+ },
+ "reach": {
+  "relatable": "Kannur hill-area people (Alakode, Cherupuzha, Udayagiri)",
+  "emotion": "loss",
+  "useful": "a real place you can visit today",
+  "identity": "friends from Kannur",
+  "question": "നിങ്ങളുടെ നാട്ടിലും ഇങ്ങനെ ഒന്നുണ്ടോ?",
+  "curiosity": "160 families to 6: what happened?",
+  "score": 6
+ },
+ "instagram_caption": "160 കുടുംബങ്ങൾ ഉണ്ടായിരുന്ന ഒരു കണ്ണൂർ ഗ്രാമം. 2024ൽ വെറും ആറ്.\nThis Kannur village had 160 families. By 2024 it was almost a ghost village: six were left.\n\nആലക്കോട്, ചെറുപുഴ, ഉദയഗിരി പഞ്ചായത്തുകൾ കൂടുന്നിടത്ത്, തെരുവമലയുടെ താഴെ, ചാത്തമംഗലം. ഒരുകാലത്ത് രണ്ട് ഹോട്ടലും രണ്ട് പലചരക്കുകടയും രണ്ട് ചാരായഷാപ്പും. മണ്ഡലകാലത്ത് ഹിന്ദുക്കളും ക്രിസ്ത്യാനികളും ഒരുമിച്ച് ഭജന പാടിയ ഗ്രാമം.\nപിന്നെ ഓരോരുത്തരായി ഇറങ്ങി. റോഡ് എത്തിയില്ല. കുരങ്ങും കാട്ടുപന്നിയും വിളയെല്ലാം തിന്നു. 2010ൽ 60 കുടുംബം. 2024ൽ ആറ്.\n\nYou'll find Chathamangalam where three panchayats meet, right under Theruvamala. It had two eateries, two grocery shops and two arrack shops once. In the Mandala season its Hindu and Christian families sang bhajans together. Then the road never came. Monkeys and wild boar took the crops, and people left one family at a time. About 60 families were still there in 2010. Six, in 2024. It wasn't one reason, it was several, and none of them was a ghost.\n\nനിങ്ങളുടെ നാട്ടിലും ആളൊഴിഞ്ഞ വീടുകൾ ഉണ്ടോ? അതെ / ഇല്ല 👇\nകണ്ണൂരിലെ ആ സുഹൃത്തിന് അയച്ചു കൊടുക്കൂ 📩\nShare this with a friend from Kannur.\n\nSource: Onmanorama, 1 Apr 2024 (George Poikayil) · Map: Copernicus Sentinel-2, Copernicus DEM, © OpenStreetMap\n\n#Kannur #Chathamangalam #KeralaVillages #UnexploredTruths #NorthMalabar",
+ "caption_final": "160 കുടുംബങ്ങൾ ഉണ്ടായിരുന്ന ഒരു കണ്ണൂർ ഗ്രാമം. 2024ൽ വെറും ആറ്.\nThis Kannur village had 160 families. By 2024 it was almost a ghost village: six were left.\n\nആലക്കോട്, ചെറുപുഴ, ഉദയഗിരി പഞ്ചായത്തുകൾ കൂടുന്നിടത്ത്, തെരുവമലയുടെ താഴെ, ചാത്തമംഗലം. ഒരുകാലത്ത് രണ്ട് ഹോട്ടലും രണ്ട് പലചരക്കുകടയും രണ്ട് ചാരായഷാപ്പും. മണ്ഡലകാലത്ത് ഹിന്ദുക്കളും ക്രിസ്ത്യാനികളും ഒരുമിച്ച് ഭജന പാടിയ ഗ്രാമം.\nപിന്നെ ഓരോരുത്തരായി ഇറങ്ങി. റോഡ് എത്തിയില്ല. കുരങ്ങും കാട്ടുപന്നിയും വിളയെല്ലാം തിന്നു. 2010ൽ 60 കുടുംബം. 2024ൽ ആറ്.\n\nYou'll find Chathamangalam where three panchayats meet, right under Theruvamala. It had two eateries, two grocery shops and two arrack shops once. In the Mandala season its Hindu and Christian families sang bhajans together. Then the road never came. Monkeys and wild boar took the crops, and people left one family at a time. About 60 families were still there in 2010. Six, in 2024. It wasn't one reason, it was several, and none of them was a ghost.\n\nനിങ്ങളുടെ നാട്ടിലും ആളൊഴിഞ്ഞ വീടുകൾ ഉണ്ടോ? അതെ / ഇല്ല 👇\nകണ്ണൂരിലെ ആ സുഹൃത്തിന് അയച്ചു കൊടുക്കൂ 📩\nShare this with a friend from Kannur.\n\nSource: Onmanorama, 1 Apr 2024 (George Poikayil) · Map: Copernicus Sentinel-2, Copernicus DEM, © OpenStreetMap\n\n#Kannur #Chathamangalam #KeralaVillages #UnexploredTruths #NorthMalabar"
+}
