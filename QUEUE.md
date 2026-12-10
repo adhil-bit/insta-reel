@@ -1,6 +1,6 @@
 # Posting queue
 
-_Updated Thu 10 Dec, 07:02 PM IST. Times are approximate: each reel posts within about an hour of its slot._
+_Updated Thu 10 Dec, 07:09 PM IST. Times are approximate: each reel posts within about an hour of its slot._
 
 | # | Expected slot (IST) | Reel | Voice |
 |---|---|---|---|
@@ -85,7 +85,6 @@ _Updated Thu 10 Dec, 07:02 PM IST. Times are approximate: each reel posts within
 - k2-velu-thampi-kundara-v2
 - k2-velu-thampi-kundara-v3
 - test-sat-map
-- yakshi-woman-in-white
 
 ## Recently posted
 
