@@ -125,6 +125,10 @@ function sunkCard(q, w, h, t, k) { bg(q, w, h, '#20263a', '#0e1220'); TOON.char(
   for (let i = 0; i < 6; i++) { if (i / 6 > m) break; q.fillStyle = i < 4 ? '#f2c14e' : '#ff3b4f'; q.beginPath(); q.roundRect(x - 60 + (i % 2) * 10, y0 - 24 - i * 26, 110, 22, 6); q.fill(); }
   q.fillStyle = '#fff'; q.font = '800 24px Inter'; q.textAlign = 'center'; q.fillText('₹ ₹ ₹', x, y0 + 50); }
 
+function thinkCard(q, w, h, t, mood) { bg(q, w, h, '#20263a', '#0e1220'); TOON.char(q, w * 0.3, h * 0.98, 0.42, {...TOON.SATHYAN, mood: mood || 'think'}, t);
+  q.strokeStyle = 'rgba(255,255,255,0.6)'; q.lineWidth = 3; for (let i = 0; i < 3; i++) { q.beginPath(); q.arc(w * 0.45 + i * 34, h * 0.36 - i * 30, 6 + i * 4, 0, 6.283); q.stroke(); }
+  q.fillStyle = 'rgba(255,255,255,0.92)'; q.beginPath(); q.ellipse(w * 0.7, h * 0.24, 130, 80, 0, 0, 6.283); q.fill(); }
+
 window.renderFrame = function (t) { const D = DURATION;
 loopZoom(g, t, D, () => {
 PLANET.frame(g, t, {cam: [{t: 0, at: 'THRISSUR', dist: 9, pitch: 22, yaw: 300}, {t: D, at: 'THRISSUR', dist: 18, pitch: 40, yaw: 330}], pins: [{en: 'THRISSUR', label: 'തൃശ്ശൂർ', at: 0}], yShift: 0});
