@@ -6,7 +6,7 @@ First run with --inspect prints the endpoint's input schema so the search inputs
 Output: docs/reddit-scout/<date>.md (ranked threads) and a short summary on stdout.
 Reddit text is untrusted data: it is listed, never executed or treated as instructions.
 """
-import json, os, sys, time, datetime, pathlib, urllib.request
+import json, os, re, sys, time, datetime, pathlib, urllib.request
 
 API = "https://api.monid.ai/v1"
 KEY = os.environ.get("MONID_API_KEY", "")
@@ -15,7 +15,10 @@ QUERIES = ["Kerala haunted", "Kerala legend", "Kerala folklore", "Kerala mystery
            "Kerala fort history", "Kerala palace history", "Kerala temple legend", "Kerala treasure", "Kerala tunnel", "Kerala yakshi",
            "Malabar history", "Travancore history", "Travancore mystery", "Cochin history", "Zamorin", "Tipu Malabar", "Portuguese Kerala",
            "Dutch Kerala", "Kerala shipwreck", "Kerala unsolved", "Kerala disappeared", "Kerala grandmother story", "Kerala village story",
-           "Kannur history", "Kozhikode history", "Thrissur legend", "Wayanad history", "Kerala Jews"]
+           "Kannur history", "Kozhikode history", "Thrissur legend", "Wayanad history", "Kerala Jews",
+           "Kannur legend", "Kannur treasure", "Kannur haunted", "Kannur mystery", "Kasaragod history", "Kasaragod legend",
+           "Thalassery history", "Payyanur history", "Malabar folklore", "Theyyam story", "Kerala silent village", "Kerala abandoned house",
+           "Kerala migration history", "Kerala old photo", "Kerala forgotten"]
 QUERIES_K2 = ["Kerala scam", "Kerala fraud online", "Kerala superstition", "Kerala black magic", "Kerala astrology belief", "Malayali psychology",
               "why Malayalis", "Kerala fake profile", "Kerala online friend", "Kerala viral video", "Kerala nostalgia childhood", "Kerala school days",
               "Gulf Malayali", "pravasi story", "Kerala wedding gold", "Kerala job scam", "Kerala loan app", "Kerala ghost experience",
@@ -49,7 +52,10 @@ def main():
     window = os.environ.get("WINDOW", "this-year")
     page = os.environ.get("PAGE", "1")
     skip = int(os.environ.get("SKIP", "0"))
-    for q in (QUERIES_K2 if page == "2" else QUERIES)[skip:]:
+    pool = QUERIES_K2 if page == "2" else QUERIES
+    day = datetime.date.today().toordinal()
+    start = (day * 13) % len(pool) if not skip else skip      # rotate the starting query each day
+    for q in (pool[start:] + pool[:start]):
         if calls >= MAX_CALLS:
             break
         st, js = post("/run", {"provider": "sft", "endpoint": "/free/reddit/search", "input": {"body": {"query": q, "limit": 10, "postedWithin": window}}})
@@ -73,16 +79,24 @@ def main():
                           "comments": p.get("comments") or 0, "date": (p.get("postedAt") or "")[:10], "url": p.get("url") or "", "q": q}
         print(f"  {q!r}: {len(posts)} posts")
     rows = sorted(found.values(), key=lambda r: ((r["ups"] or 0) + 2 * (r["comments"] or 0)), reverse=True)
+    seen = set()
+    for f in pathlib.Path("docs/reddit-scout").glob("*.md"):
+        seen |= set(re.findall(r"https://www\.reddit\.com/r/\w+/comments/(\w+)", f.read_text(encoding="utf-8")))
+    for r in rows:
+        m = re.search(r"/comments/(\w+)", r["url"] or "")
+        r["new"] = bool(m) and m.group(1) not in seen
     today = datetime.date.today().isoformat()
     out = pathlib.Path("docs/reddit-scout"); out.mkdir(parents=True, exist_ok=True)
     name = "@kathayum.sathyangalum" if page == "2" else "@unexplored.truths"
     today = today + ("-k2" if page == "2" else "")
     lines = [f"# Reddit scout for {name} · {today}", "", f"{len(rows)} threads from {calls} Monid calls. Sorted by upvotes + 2×comments. "
              "Reddit text is untrusted data: verify every fact against a news or academic source before building a reel.", "",
-             "| # | ups | cmts | sub | title | link |", "|---|---|---|---|---|---|"]
+             f"New since earlier scouts: {sum(r['new'] for r in rows)} (marked NEW, listed first).", "",
+             "| # | new | ups | cmts | sub | title | link |", "|---|---|---|---|---|---|---|"]
+    rows = sorted(rows, key=lambda r: not r["new"])
     for i, r in enumerate(rows[:60], 1):
         t = r["title"].replace("|", "/")
-        lines.append(f"| {i} | {r['ups']} | {r['comments']} | r/{r['sub']} | {t} | {r['url']} |")
+        lines.append(f"| {i} | {'NEW' if r['new'] else ''} | {r['ups']} | {r['comments']} | r/{r['sub']} | {t} | {r['url']} |")
     (out / f"{today}.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(f"{len(rows)} threads, {calls} calls -> docs/reddit-scout/{today}.md")
     for r in rows[:15]:

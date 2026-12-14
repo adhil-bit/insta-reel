@@ -10,15 +10,19 @@ on:
 jobs:
   scout:
     runs-on: ubuntu-latest
+    strategy:
+      max-parallel: 1
+      matrix:
+        page: ${{ fromJSON(github.event_name == 'schedule' && '["1","2"]' || format('["{0}"]', inputs.page || '1')) }}
     permissions: {contents: write}
     steps:
       - uses: actions/checkout@v4
       - name: Run
-        env: {MONID_API_KEY: "${{ secrets.MONID_API_KEY }}", MAX_CALLS: "30", PAGE: "${{ inputs.page || '1' }}", SKIP: "${{ inputs.skip || '0' }}"}
+        env: {MONID_API_KEY: "${{ secrets.MONID_API_KEY }}", MAX_CALLS: "30", PAGE: "${{ matrix.page }}", SKIP: "${{ inputs.skip || '0' }}"}
         run: |
           if [ "${{ inputs.mode }}" = "inspect" ]; then python3 tools/reddit_scout.py --inspect; else python3 tools/reddit_scout.py; fi
       - name: Commit
         if: inputs.mode != 'inspect'
         run: |
           git config user.name autoreel-bot; git config user.email bot@users.noreply.github.com
-          git add docs/reddit-scout && git commit -qm "reddit scout" && git push || echo "nothing new"
+          git add docs/reddit-scout && git commit -qm "reddit scout" && git pull -q --rebase && git push || echo "nothing new"
