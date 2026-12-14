@@ -1,0 +1,142 @@
+{
+  "priority": 0,
+  "post_on": "2099-01-01",
+  "template": "explainer",
+  "style": "naadu",
+  "account": "1",
+  "category": "MYSTERY",
+  "english_sub": "PATHANAMTHITTA · CENSUS 2011",
+  "opening": {
+    "type": "none"
+  },
+  "design": "planet",
+  "topic": {
+    "title": "Kerala's silent villages: 12 lakh locked houses",
+    "category": "MYSTERY",
+    "angle": "About 1 in 10 Kerala houses stood vacant in Census 2011; children abroad, parents alone; Pathanamthitta was the only district whose population fell 2001-2011.",
+    "key_facts": [
+      "Census 2011: about 11.89 lakh vacant census houses in Kerala (~10%).",
+      "Pathanamthitta: population declined between 2001 and 2011, the only Kerala district to do so.",
+      "Kerala Migration Survey 2018: about 21 lakh Keralites living abroad."
+    ],
+    "sources": [
+      "Census of India 2011",
+      "Kerala Migration Survey 2018 (CDS)"
+    ]
+  },
+  "planet": {
+    "km": 60,
+    "tex": 6144,
+    "ex": 1.15,
+    "center": {
+      "q": "Kumbanad, Pathanamthitta, Kerala",
+      "lat": 9.3517,
+      "lon": 76.6505
+    },
+    "pins": [
+      {
+        "en": "KUMBANAD",
+        "q": "Kumbanad, Pathanamthitta, Kerala",
+        "lat": 9.3517,
+        "lon": 76.6505
+      },
+      {
+        "en": "PATHANAMTHITTA",
+        "q": "Pathanamthitta town, Kerala",
+        "lat": 9.2648,
+        "lon": 76.787
+      }
+    ]
+  },
+  "headline": [
+    "12 LAKH",
+    "LOCKED HOUSES"
+  ],
+  "accent_words": [
+    "12"
+  ],
+  "thumbnail_ml": "കേരളത്തിൽ 12 ലക്ഷം പൂട്ടിയ വീടുകൾ",
+  "thumbnail_accent": [
+    "12"
+  ],
+  "cover_visual": "",
+  "series": "",
+  "twist_scene": 3,
+  "hook_voiceover": "കേരളത്തിൽ പന്ത്രണ്ട് ലക്ഷം വീടുകൾ. വെളിച്ചമില്ല. ആളില്ല. പൂട്ടിക്കിടക്കുന്നു.",
+  "scenes": [
+    {
+      "voiceover": "പത്തനംതിട്ടയിലെ കുമ്പനാട്. വലിയ വീടുകൾ, ഗേറ്റ് പൂട്ടിയിരിക്കുന്നു. മുറ്റത്ത് കാട് കയറുന്നു.",
+      "caption": "BIG HOUSE. NOBODY HOME.",
+      "highlight": "NOBODY",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "ഇത് അറിയാമോ? 2011 സെൻസസ് പ്രകാരം കേരളത്തിൽ പത്തിൽ ഒരു വീട്ടിൽ ആരും താമസിക്കുന്നില്ല. ഏകദേശം പന്ത്രണ്ട് ലക്ഷം.",
+      "caption": "1 IN 10",
+      "highlight": "10",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "2001 മുതൽ 2011 വരെ ജനസംഖ്യ കുറഞ്ഞ കേരളത്തിലെ ഏക ജില്ല, പത്തനംതിട്ട.",
+      "caption": "A DISTRICT THAT SHRANK",
+      "highlight": "SHRANK",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "മക്കൾ ഗൾഫിലും യൂറോപ്പിലും. അച്ഛനും അമ്മയും ഒറ്റയ്ക്ക്. വീട് എന്നാൽ, ഒരു വീഡിയോ കോൾ.",
+      "caption": "PARENTS STAY. CHILDREN GO.",
+      "highlight": "STAY",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "നിങ്ങളുടെ തെരുവിൽ എത്ര വീടുകൾ പൂട്ടിക്കിടക്കുന്നു? ഇന്ന് വീട്ടിലേക്ക് ഒന്ന് വിളിക്കൂ.",
+      "caption": "YOUR STREET?",
+      "highlight": "STREET",
+      "kicker": "",
+      "labels": []
+    }
+  ],
+  "search_ml": [
+    "പൂട്ടിയ വീടുകൾ",
+    "കുമ്പനാട്",
+    "പ്രവാസി"
+  ],
+  "hashtags": [
+    "Kerala",
+    "Pathanamthitta",
+    "Pravasi",
+    "KeralaMigration",
+    "UnexploredTruths"
+  ],
+  "fact_check": [
+    "VERIFY: Census 2011 vacant houses Kerala ≈ 11.89 lakh.",
+    "VERIFY: Pathanamthitta population change 2001-2011 negative (Census 2011).",
+    "Kumbanad used as an example place known for NRI houses; no specific family named."
+  ],
+  "sound_plan": {
+    "drone": "A",
+    "layers": [
+      {
+        "type": "gong",
+        "clip": 3,
+        "at": 0.3,
+        "f": 147
+      }
+    ]
+  },
+  "reach": {
+    "relatable": "every street has a locked house",
+    "emotion": "nostalgia",
+    "useful": "call your parents today",
+    "identity": "the pravasi family",
+    "question": "തെരുവിൽ എത്ര പൂട്ടിയ വീടുകൾ?",
+    "curiosity": "12 lakh of what?",
+    "score": 8
+  },
+  "instagram_caption": "കേരളത്തിൽ 12 ലക്ഷം വീടുകൾ പൂട്ടിക്കിടക്കുന്നു 🏚️\nKerala has nearly 12 lakh locked, empty houses\n\n2011 സെൻസസ് പ്രകാരം കേരളത്തിൽ ഏകദേശം 11.9 ലക്ഷം വീടുകൾ ആൾതാമസമില്ലാതെ കിടക്കുന്നു; പത്തിൽ ഒന്ന്. മക്കൾ ഗൾഫിലോ യൂറോപ്പിലോ, മാതാപിതാക്കൾ ഒറ്റയ്ക്ക്. 2001-2011-ൽ ജനസംഖ്യ കുറഞ്ഞ കേരളത്തിലെ ഏക ജില്ല പത്തനംതിട്ട.\nCensus 2011 counted about 11.9 lakh vacant houses in Kerala, roughly one in ten. Children abroad, parents alone. Pathanamthitta was the only Kerala district whose population fell between 2001 and 2011.\n\nനിങ്ങളുടെ തെരുവിൽ എത്ര വീടുകൾ പൂട്ടിക്കിടക്കുന്നു? 👇\nവീട്ടിൽ ഒറ്റയ്ക്കുള്ള അച്ഛനും അമ്മയ്ക്കും ഇന്ന് ഒന്ന് വിളിക്കൂ 📞\n\nSources: Census of India 2011 (houselisting; district population) · Kerala Migration Survey 2018 · Map: Copernicus Sentinel-2, Copernicus DEM, © OpenStreetMap\n\n#Kerala #Pathanamthitta #Pravasi #KeralaMigration #UnexploredTruths",
+  "caption_final": "കേരളത്തിൽ 12 ലക്ഷം വീടുകൾ പൂട്ടിക്കിടക്കുന്നു 🏚️\nKerala has nearly 12 lakh locked, empty houses\n\n2011 സെൻസസ് പ്രകാരം കേരളത്തിൽ ഏകദേശം 11.9 ലക്ഷം വീടുകൾ ആൾതാമസമില്ലാതെ കിടക്കുന്നു; പത്തിൽ ഒന്ന്. മക്കൾ ഗൾഫിലോ യൂറോപ്പിലോ, മാതാപിതാക്കൾ ഒറ്റയ്ക്ക്. 2001-2011-ൽ ജനസംഖ്യ കുറഞ്ഞ കേരളത്തിലെ ഏക ജില്ല പത്തനംതിട്ട.\nCensus 2011 counted about 11.9 lakh vacant houses in Kerala, roughly one in ten. Children abroad, parents alone. Pathanamthitta was the only Kerala district whose population fell between 2001 and 2011.\n\nനിങ്ങളുടെ തെരുവിൽ എത്ര വീടുകൾ പൂട്ടിക്കിടക്കുന്നു? 👇\nവീട്ടിൽ ഒറ്റയ്ക്കുള്ള അച്ഛനും അമ്മയ്ക്കും ഇന്ന് ഒന്ന് വിളിക്കൂ 📞\n\nSources: Census of India 2011 (houselisting; district population) · Kerala Migration Survey 2018 · Map: Copernicus Sentinel-2, Copernicus DEM, © OpenStreetMap\n\n#Kerala #Pathanamthitta #Pravasi #KeralaMigration #UnexploredTruths"
+}
