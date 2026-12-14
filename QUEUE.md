@@ -1,6 +1,6 @@
 # Posting queue
 
-_Updated Sun 13 Dec, 07:05 AM IST. Times are approximate: each reel posts within about an hour of its slot._
+_Updated Mon 14 Dec, 07:06 AM IST. Times are approximate: each reel posts within about an hour of its slot._
 
 | # | Expected slot (IST) | Reel | Voice |
 |---|---|---|---|
@@ -91,6 +91,7 @@ _Updated Sun 13 Dec, 07:05 AM IST. Times are approximate: each reel posts within
 | Reel | Posted (UTC) |
 |---|---|
 | The Zamorin was unimpressed by Vasco da Gama | 2026-12-13T01:35 |
+| The missing 300 years of South India | 2026-12-14T01:36 |
 | Chathamangalam: the Kannur hill village that went from 160 families to 6 | 2026-12-11T01:36 |
 | Mushikavamsa: the poem that chronicled Ezhimala's kings | 2026-12-09T01:35 |
 | Parassinikadavu: the temple where a dog eats first | 2026-12-10T01:35 |
@@ -99,4 +100,3 @@ _Updated Sun 13 Dec, 07:05 AM IST. Times are approximate: each reel posts within
 | The Elanthoor case, 2022 | 2026-12-05T01:36 |
 | Arakkal and Lakshadweep | 2026-12-06T01:35 |
 | Kerala and Sri Lanka: one sea, one taste | 2026-12-03T10:38 |
-| Bhangarh Fort: no entry after sunset | 2026-12-02T01:35 |
