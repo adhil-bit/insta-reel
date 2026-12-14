@@ -87,3 +87,31 @@ Status: queued. Story first, then the psychology/science truth. Verify facts; no
 | 14 | Viral video, then a death (fake accusation case) | Online shaming and the mob; ONLY as an awareness story, no names, verify court status | r/southindia_ 1qgwpf1 |
 
 Skipped: personal relationship confessions (private people), religion debates, political posts, tourism photos, dating requests.
+
+## Reddit scout, 14 Dec 2026 — new topics (scout now runs both pages daily at 07:00 IST, rotates searches, flags NEW threads)
+Lesson from stats 6–14 Dec: North Malabar local stories (Chathamangalam 1,985 views, Muthappan 97 likes) beat pan-Kerala history (Zamorin 9 likes, Kalabhra). Rank local first.
+
+### Page 1, @unexplored.truths (ranked)
+| Score | Topic | Angle | Verify with | Thread |
+|---|---|---|---|---|
+| 9 | Kerala's silent villages: lakhs of locked houses | Census 2011 counted ~11.9 lakh vacant houses in Kerala; parents alone, children abroad. Ties to Chathamangalam (best reel this month) | Census 2011 houselisting tables; recent news on vacant houses | r/Kerala 1upthpd (628↑, 204 cmts), r/Coconaad 1up41b6 |
+| 8.5 | The great migration to Malabar (kudiyettam) | After WWII, thousands of Travancore farming families moved to the Kannur/Wayanad hills: Iritty, Alakode, Chemperi. Biggest internal migration in Malayali history | K.J. Joseph / migration studies; local histories | r/historickerala (50↑) |
+| 8.5 | Kothayimukku's hidden treasure (Kannur) | A local Kannur treasure legend, 58 comments of locals' versions | Local histories; the thread's sources; news | r/kannur 1xk9e8s (129↑) |
+| 7.5 | St. Angelo's Fort, Kannur: 1505 and forgotten | Portuguese 1505, then Dutch, then British; neglected today. Map dive over the sea fort | ASI listing; Kannur district gazetteer | r/kannur 1xl3x5v |
+| 7 | Nalukettu: the house built for monsoon | Courtyard design that cools without fans: climate science in old Kerala homes | architecture studies | r/IndicKnowledgeSystems |
+| 6.5 | "Went into an abandoned building and found the sea" | Coastal erosion swallowing buildings | location from thread; news | r/Kerala 1qju95m |
+
+### Page 2, @kathayum.sathyangalum (ranked; story first, then the truth)
+| Score | Story | The truth | Thread |
+|---|---|---|---|
+| 9 | Astrology readings that feel "exactly me" | Barnum/Forer effect (Forer, 1949): vague statements feel personal. Keep it respectful: about why readings feel accurate, not mocking belief | r/KeralaSpeaks 1wdcp78 (85↑, 91 cmts) |
+| 9 | "Lost my wallet, need bus fare" — the Kerala transit scam | Reciprocity + small-ask compliance; how to help safely | r/Coconaad 1wz18wb (72↑) |
+| 8.5 | Malayalis and wild pre-wedding shoots | Social comparison and "keeping up": the shoot is for the audience, not the couple | r/KochiFreeTalk 1yif9sb (571↑, 115 cmts) |
+| 8 | Paranormal night in Thrissur | Pareidolia, hypnagogic states, infrasound: why the brain makes ghosts | r/Kerala 1sb8mio (131↑, 81 cmts) |
+| 8 | Worst/weirdest dreams (5 threads, 200+ comments) | Why we forget dreams; threat-simulation theory (Revonsuo, 2000) | r/TeensofKerala 1rxu141, 1vx3qi8, 1qkqrwz |
+| 7.5 | Malayalis romanticising Korea through K-dramas | Mere-exposure effect (Zajonc, 1968) | r/Coconaad 1yjp7ti |
+| 7.5 | Gold rental for brides: is it replacing buying? | Status signalling and loss aversion | r/KeralaSpeaks 1wn30mn |
+| 7 | Instagram boutique that never delivers | Scam awareness: urgency + social proof tricks | r/yesabhijith 1vufw1z |
+| 6.5 | Remember The Phantom in the newspaper? | Rosy retrospection; nostalgia | r/TeensofKerala 1srsdeg |
+
+Skipped (unsafe/off-theme): communal/religious history posts, Malayali-vs-Tamil threads, "are Malayalis progressive", relationship confessions, the viral-video suicide case.
