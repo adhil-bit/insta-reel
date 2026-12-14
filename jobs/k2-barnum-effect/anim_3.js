@@ -150,6 +150,6 @@ function sameSheetCard(q, w, h, t, k) { bg(q, w, h, '#2a2230', '#120e16'); const
 window.renderFrame = function (t) { const D = DURATION;
 PLANET.frame(g, t, {cam: [{t: 0, at: 'KANNUR', dist: 7, pitch: 19, yaw: 312}, {t: D, at: 'KANNUR', dist: 9, pitch: 22, yaw: 335}], pins: [{en: 'KANNUR', label: 'കണ്ണൂർ', at: 0}], yShift: 0});
 PLANET.big(g, t, 'എല്ലാവർക്കും ഒരേ വാചകം', {at: 0.2, accent: ['ഒരേ'], y: 320, size: 72});
-PLANET.stats(g, t, [{label: 'കൃത്യത (5-ൽ)', value: '4.26'}, {label: 'വിദ്യാർത്ഥികൾ', value: '39'}], {at: D * 0.4, y: 1060});
+PLANET.stats(g, t, [{label: 'കൃത്യത (5-ൽ)', value: '4.26'}, {label: 'വിദ്യാർത്ഥികൾ', value: '39'}], {at: D * 0.4, y: 1000});
 PLANET.source(g, 'B.R. FORER, 1949 · JOURNAL OF ABNORMAL AND SOCIAL PSYCHOLOGY');
 };

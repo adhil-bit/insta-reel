@@ -149,5 +149,5 @@ function sameSheetCard(q, w, h, t, k) { bg(q, w, h, '#2a2230', '#120e16'); const
 
 window.renderFrame = function (t) { const D = DURATION;
 PLANET.frame(g, t, {cam: [{t: 0, at: 'KANNUR', dist: 28, pitch: 60, yaw: 250}, {t: D * 0.8, at: 'KANNUR', dist: 12, pitch: 30, yaw: 265}, {t: D, at: 'KANNUR', dist: 10, pitch: 24, yaw: 268}], pins: [{en: 'KANNUR', label: 'കണ്ണൂർ', at: D * 0.5}], yShift: 0});
-PLANET.big(g, t, '“ഇത് ഞാൻ തന്നെ!”', {at: 0.05, y: 330, size: 96});
+PLANET.big(g, t, '“ഇത് ഞാൻ തന്നെ!”', {at: 0, y: 330, size: 96});
 };

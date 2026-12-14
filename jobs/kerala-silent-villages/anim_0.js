@@ -141,6 +141,6 @@ function grandmaCard(q, w, h, t, k) { bg(q, w, h, '#2a2218', '#120e09'); q.fillS
 
 window.renderFrame = function (t) { const D = DURATION;
 PLANET.frame(g, t, {cam: [{t: 0, at: 'KUMBANAD', dist: 28, pitch: 60, yaw: 200}, {t: D * 0.8, at: 'KUMBANAD', dist: 12, pitch: 30, yaw: 215}, {t: D, at: 'KUMBANAD', dist: 10, pitch: 24, yaw: 218}], pins: [{en: 'PATHANAMTHITTA', at: 0.3}, {en: 'KUMBANAD', at: D * 0.5}], yShift: 0});
-PLANET.big(g, t, '12 LAKH', {at: 0.05, accent: ['12'], y: 330, size: 130});
+PLANET.big(g, t, '12 LAKH', {at: 0, accent: ['12'], y: 330, size: 130});
 PLANET.title(g, t, 'LOCKED HOUSES', {at: 0.3, y: 450, size: 76});
 };
