@@ -1,7 +1,9 @@
 """Telegram summary of logs/stats.json: yesterday's reels, the winners, and what to fix."""
 import json, subprocess
 from datetime import datetime, timedelta, timezone
-d = json.load(open("logs/stats.json")); acct = d["account"]; R = d["reels"]
+import os
+SUF = "_2" if os.getenv("IG_ACCOUNT") == "2" else ""
+d = json.load(open(f"logs/stats{SUF}.json")); acct = d["account"]; R = d["reels"]
 now = datetime.now(timezone.utc)
 def age_h(r): return (now - datetime.strptime(r["timestamp"], "%Y-%m-%dT%H:%M:%S%z")).total_seconds() / 3600
 sec = lambda r: (r.get("ig_reels_avg_watch_time") or 0) / 1000

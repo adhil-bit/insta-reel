@@ -25,8 +25,9 @@ for m in media.get("data", []):
             row.setdefault("extra_errors", {})[metric] = x.get("error", {}).get("message", "")[:100]
     out["reels"].append(row)
 os.makedirs("logs", exist_ok=True)
-json.dump(out, open("logs/stats.json", "w"), indent=2, ensure_ascii=False)
+SUF = "_2" if config.ACCOUNT == "2" else ""              # page 2 keeps its own files
+json.dump(out, open(f"logs/stats{SUF}.json", "w"), indent=2, ensure_ascii=False)
 import datetime
-with open("logs/followers.jsonl", "a") as f:                   # follower history, one line per run
+with open(f"logs/followers{SUF}.jsonl", "a") as f:                   # follower history, one line per run
     f.write(json.dumps({"at": datetime.datetime.utcnow().isoformat(timespec="minutes"), "followers": acct.get("followers_count"), "following": acct.get("follows_count")}) + "\n")
 print("account:", acct); print(len(out["reels"]), "reels")

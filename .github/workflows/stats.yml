@@ -9,9 +9,16 @@ permissions:
 jobs:
   stats:
     runs-on: ubuntu-latest
+    strategy:
+      max-parallel: 1
+      matrix:
+        account: ["1", "2"]          # 1 = @unexplored.truths, 2 = @kathayum.sathyangalum
     env:
+      IG_ACCOUNT: ${{ matrix.account }}
       IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
       IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      IG_ACCESS_TOKEN_2: ${{ secrets.IG_ACCESS_TOKEN_2 }}
+      IG_USER_ID_2: ${{ secrets.IG_USER_ID_2 }}
       IG_GRAPH_HOST: ${{ vars.IG_GRAPH_HOST || 'graph.instagram.com' }}
     steps:
       - uses: actions/checkout@v4
@@ -29,4 +36,4 @@ jobs:
         run: python scripts/stats_report.py
       - run: |
           git config user.name "autoreel-bot"; git config user.email "autoreel-bot@users.noreply.github.com"
-          git add logs/stats.json logs/followers.jsonl && git commit -qm "stats" && git pull -q --rebase && git push -q || true
+          git add logs/stats*.json logs/followers*.jsonl && git commit -qm "stats" && git pull -q --rebase && git push -q || true
