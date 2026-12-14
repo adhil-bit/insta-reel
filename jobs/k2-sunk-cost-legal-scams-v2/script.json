@@ -1,0 +1,135 @@
+{
+  "priority": 0,
+  "post_on": "2099-01-01",
+  "template": "explainer",
+  "style": "naadu",
+  "account": "2",
+  "category": "PSYCHOLOGY",
+  "english_sub": "SUNK COST FALLACY",
+  "opening": {
+    "type": "none"
+  },
+  "design": "planet",
+  "topic": {
+    "title": "എല്ലാവരും സമ്മതിച്ചുപോയ ചെലവുകൾ",
+    "category": "PSYCHOLOGY",
+    "angle": "'Legal scams' we all accept (unused gym, unwanted plans, courses we finish out of guilt); truth: sunk cost fallacy (Arkes & Blumer 1985).",
+    "key_facts": [
+      "Sunk cost fallacy: past, unrecoverable costs wrongly influence future decisions.",
+      "Arkes & Blumer (1985) showed people keep investing to justify earlier spending.",
+      "Antidote question: would I buy this if starting fresh today?"
+    ],
+    "sources": [
+      "Arkes & Blumer (1985), Organizational Behavior and Human Decision Processes 35(1)"
+    ]
+  },
+  "planet": {
+    "km": 50,
+    "tex": 6144,
+    "ex": 1.1,
+    "center": {
+      "q": "Kozhikode, Kerala",
+      "lat": 11.2588,
+      "lon": 75.7804
+    },
+    "pins": [
+      {
+        "en": "KOZHIKODE",
+        "q": "Kozhikode, Kerala",
+        "lat": 11.2588,
+        "lon": 75.7804
+      }
+    ]
+  },
+  "headline": [
+    "എല്ലാവരും",
+    "കൊടുക്കും"
+  ],
+  "accent_words": [
+    "കൊടുക്കും"
+  ],
+  "thumbnail_ml": "എല്ലാവരും സമ്മതിച്ചുപോയ ചെലവുകൾ",
+  "thumbnail_accent": [
+    "സമ്മതിച്ചുപോയ"
+  ],
+  "cover_visual": "",
+  "series": "സത്യം #24",
+  "twist_scene": 3,
+  "hook_voiceover": "ചില ചെലവുകൾ ഒരു തട്ടിപ്പ് പോലെ. പക്ഷേ എല്ലാവരും കൊടുക്കും. എന്തുകൊണ്ട്?",
+  "scenes": [
+    {
+      "voiceover": "പോകാത്ത ജിമ്മിന് മാസവും ഫീസ്. ഉപയോഗിക്കാത്ത പ്ലാനിന് വർഷവും. നമുക്കറിയാം, എന്നിട്ടും കൊടുക്കും.",
+      "caption": "എല്ലാവരും കൊടുക്കും",
+      "highlight": "കൊടുക്കും",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "പകുതി കഴിഞ്ഞ കോഴ്സ്, ഇഷ്ടമില്ല. എന്നിട്ടും പൂർത്തിയാക്കും. ഇത്രയും കൊടുത്തില്ലേ, ഇനി നിർത്തിയാൽ നഷ്ടം.",
+      "caption": "നിർത്താൻ പറ്റില്ല",
+      "highlight": "നിർത്താൻ",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "സത്യം: സങ്ക് കോസ്റ്റ് ഫാലസി. പോയ പണം തിരിച്ചുവരില്ല. അത് ഇനിയുള്ള തീരുമാനത്തെ ബാധിക്കരുത്. പക്ഷേ തലച്ചോർ നഷ്ടം സമ്മതിക്കാൻ മടിക്കും.",
+      "caption": "സങ്ക് കോസ്റ്റ്",
+      "highlight": "സങ്ക്",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "ഒരു ചോദ്യം മതി: ഇന്ന് പുതുതായി തുടങ്ങുകയാണെങ്കിൽ, ഇത് വാങ്ങുമോ? ഇല്ലെങ്കിൽ, ഇന്ന് നിർത്താം.",
+      "caption": "ഒരു ചോദ്യം മതി",
+      "highlight": "ചോദ്യം",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "എല്ലാവരും സമ്മതിച്ചുപോയ ഒരു ചെലവ് ഏതാണ്? കമന്റിൽ പറയൂ.",
+      "caption": "നിങ്ങൾ കൊടുക്കുന്നത്?",
+      "highlight": "കൊടുക്കുന്നത്",
+      "kicker": "",
+      "labels": []
+    }
+  ],
+  "search_ml": [
+    "സങ്ക് കോസ്റ്റ്",
+    "പണം ശീലം",
+    "ജിം ഫീസ്"
+  ],
+  "hashtags": [
+    "KathayumSathyangalum",
+    "SunkCost",
+    "Psychology",
+    "Money",
+    "MalayalamReels"
+  ],
+  "fact_check": [
+    "No business, brand or industry named as a scam; examples are generic.",
+    "Arkes & Blumer 1985 citation correct."
+  ],
+  "sound_plan": {
+    "drone": "A",
+    "layers": [
+      {
+        "type": "gong",
+        "clip": 3,
+        "at": 0.3,
+        "f": 147
+      }
+    ]
+  },
+  "reach": {
+    "relatable": "unused gym membership",
+    "emotion": "humour",
+    "useful": "the one question to ask before paying again",
+    "identity": "the gym-fee friend",
+    "question": "സമ്മതിച്ചുപോയ ചെലവ്?",
+    "curiosity": "why we keep paying",
+    "score": 8
+  },
+  "instagram_caption": "എല്ലാവരും സമ്മതിച്ചുപോയ 'നിയമപരമായ' ചെലവുകൾ 💸\n\nപോകാത്ത ജിമ്മിന് മാസവും ഫീസ്. ഉപയോഗിക്കാത്ത പ്ലാനിന് വർഷവും. പകുതി കഴിഞ്ഞ കോഴ്സ് ഇഷ്ടമില്ലെങ്കിലും പൂർത്തിയാക്കും. 'ഇത്രയും കൊടുത്തില്ലേ, ഇനി നിർത്തിയാൽ നഷ്ടം.'\n\nസത്യം: സങ്ക് കോസ്റ്റ് ഫാലസി (Arkes & Blumer, 1985). പോയ പണം തിരിച്ചുവരില്ല; അത് ഇനിയുള്ള തീരുമാനത്തെ ബാധിക്കരുത്. പക്ഷേ തലച്ചോർ നഷ്ടം സമ്മതിക്കാൻ മടിക്കും, അതുകൊണ്ട് കൂടുതൽ കൊടുത്തുകൊണ്ടിരിക്കും. ഒരു ചോദ്യം മതി: ഇന്ന് പുതുതായി തുടങ്ങുകയാണെങ്കിൽ ഇത് വാങ്ങുമോ?\n\nഎല്ലാവരും സമ്മതിച്ചുപോയ ഒരു ചെലവ് ഏതാണ്? 👇\nപോകാത്ത ജിമ്മിന് ഫീസ് കൊടുക്കുന്ന ആ സുഹൃത്തിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: Arkes, H.R. & Blumer, C. (1985), The psychology of sunk cost, Organizational Behavior and Human Decision Processes · Map: Copernicus Sentinel-2, Copernicus DEM, © OpenStreetMap\n\n#KathayumSathyangalum #SunkCost #Psychology #Money #MalayalamReels",
+  "caption_final": "എല്ലാവരും സമ്മതിച്ചുപോയ 'നിയമപരമായ' ചെലവുകൾ 💸\n\nപോകാത്ത ജിമ്മിന് മാസവും ഫീസ്. ഉപയോഗിക്കാത്ത പ്ലാനിന് വർഷവും. പകുതി കഴിഞ്ഞ കോഴ്സ് ഇഷ്ടമില്ലെങ്കിലും പൂർത്തിയാക്കും. 'ഇത്രയും കൊടുത്തില്ലേ, ഇനി നിർത്തിയാൽ നഷ്ടം.'\n\nസത്യം: സങ്ക് കോസ്റ്റ് ഫാലസി (Arkes & Blumer, 1985). പോയ പണം തിരിച്ചുവരില്ല; അത് ഇനിയുള്ള തീരുമാനത്തെ ബാധിക്കരുത്. പക്ഷേ തലച്ചോർ നഷ്ടം സമ്മതിക്കാൻ മടിക്കും, അതുകൊണ്ട് കൂടുതൽ കൊടുത്തുകൊണ്ടിരിക്കും. ഒരു ചോദ്യം മതി: ഇന്ന് പുതുതായി തുടങ്ങുകയാണെങ്കിൽ ഇത് വാങ്ങുമോ?\n\nഎല്ലാവരും സമ്മതിച്ചുപോയ ഒരു ചെലവ് ഏതാണ്? 👇\nപോകാത്ത ജിമ്മിന് ഫീസ് കൊടുക്കുന്ന ആ സുഹൃത്തിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: Arkes, H.R. & Blumer, C. (1985), The psychology of sunk cost, Organizational Behavior and Human Decision Processes · Map: Copernicus Sentinel-2, Copernicus DEM, © OpenStreetMap\n\n#KathayumSathyangalum #SunkCost #Psychology #Money #MalayalamReels",
+  "voice_provider": "auto"
+}
