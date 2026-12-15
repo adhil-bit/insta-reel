@@ -446,9 +446,46 @@ const PLANET = (() => {
       g.fillText(w, cx, wy); } cx += widths[i]; });
     g.restore();
   }
-  function title(g, t, text, o = {}) { const k = cl((t - (o.at || 0)) / (o.dur || 0.6)); if (k <= 0) return; words(g, text.toUpperCase(), o.accent, W / 2, o.y || 560, o.size || 92, k); }
-  function big(g, t, text, o = {}) { const k = cl((t - (o.at || 0)) / (o.dur || 0.5)); if (k <= 0) return; words(g, text.toUpperCase(), o.accent, W / 2, o.y || 520, o.size || 112, k); }
+  // ---- explain.the.planet "plaque" look: cream/gold serif on a navy panel with a thin gold frame and corner marks ----
+  const GOLD = '#D9B46A', CREAM = '#F4EAD2', NAVY = 'rgba(12,20,40,0.86)';
+  const isMal = s => /[ഀ-ൿ]/.test(s);
+  function plaque(g, text, accent, x, y, size, k) {
+    if (k <= 0) return; const mal = isMal(text), fam = mal ? 'Noto, Baloo' : 'Cinzel, serif';
+    const ws = text.split(' '); g.save(); g.textBaseline = 'middle'; g.textAlign = 'left';
+    let fs = size; const setF = () => { g.font = `800 ${fs}px ${fam}`; }; setF();
+    const gap = () => fs * 0.28; const tw = () => ws.reduce((a, w) => a + g.measureText(w).width + gap(), 0) - gap();
+    while (fs > 30 && tw() > W - 320) { fs -= 3; setF(); }
+    const padX = fs * 0.55, padY = fs * 0.42, bw = tw() + padX * 2, bh = fs * 1.18 + padY, bx = x - bw / 2, by = y - bh / 2;
+    const open = eo(cl(k * 1.6)), tk = cl(k * 1.6 - 0.45);
+    g.save(); g.beginPath(); g.rect(x - bw / 2 * open, by - 8, bw * open, bh + 16); g.clip();
+    g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowBlur = 30; g.fillStyle = NAVY; g.fillRect(bx, by, bw, bh); g.shadowBlur = 0;
+    g.strokeStyle = GOLD; g.lineWidth = 2.2; g.strokeRect(bx + 0.5, by + 0.5, bw - 1, bh - 1);
+    g.globalAlpha = 0.45; g.lineWidth = 1; g.strokeRect(bx + 7, by + 7, bw - 14, bh - 14); g.globalAlpha = 1;
+    for (const [cx, cy] of [[bx, by], [bx + bw, by], [bx, by + bh], [bx + bw, by + bh]]) { g.fillStyle = GOLD; g.beginPath(); g.moveTo(cx, cy - 7); g.lineTo(cx + 7, cy); g.lineTo(cx, cy + 7); g.lineTo(cx - 7, cy); g.fill(); }
+    g.restore();
+    if (tk > 0) { let cx = x - tw() / 2; const acc = (accent || []).map(a => a.toUpperCase());
+      ws.forEach((w, i) => { const wk = cl(tk * ws.length - i * 0.6); if (wk > 0) { g.globalAlpha = wk;
+        const hot = acc.includes(w.toUpperCase());
+        if (hot) { const gr = g.createLinearGradient(0, y - fs / 2, 0, y + fs / 2); gr.addColorStop(0, '#F6D98E'); gr.addColorStop(1, '#C8953F'); g.fillStyle = gr; } else g.fillStyle = CREAM;
+        g.shadowColor = 'rgba(0,0,0,0.6)'; g.shadowBlur = 8; g.fillText(w, cx, y + fs * 0.04 + (1 - eo(wk)) * 10); }
+        cx += g.measureText(w).width + gap(); }); }
+    g.restore();
+  }
+  function plaqueStats(g, t, items, o = {}) {
+    const k = eo(cl((t - (o.at || 0)) / 0.5)); if (k <= 0) return; const n = items.length, gap = 24, w = Math.min(420, (W - 140 - gap * (n - 1)) / n), h = 150, tot = n * w + (n - 1) * gap, y = (o.y || 900) + (1 - k) * 30;
+    g.save(); g.globalAlpha = k;
+    items.forEach((it, i) => { const x = W / 2 - tot / 2 + i * (w + gap);
+      g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowBlur = 24; g.fillStyle = NAVY; g.fillRect(x, y, w, h); g.shadowBlur = 0; g.strokeStyle = GOLD; g.lineWidth = 2; g.strokeRect(x + 0.5, y + 0.5, w - 1, h - 1);
+      g.textAlign = 'center'; g.textBaseline = 'alphabetic'; g.fillStyle = GOLD; g.font = `700 22px ${isMal(it.label) ? 'Noto' : 'Cinzel, serif'}`; g.fillText(isMal(it.label) ? it.label : it.label.toUpperCase(), x + w / 2, y + 40);
+      let fs = 64; const fam = isMal(it.value) ? 'Noto, Baloo' : 'Cinzel, serif'; g.font = `800 ${fs}px ${fam}`; while (fs > 28 && g.measureText(it.value).width > w - 30) { fs -= 3; g.font = `800 ${fs}px ${fam}`; }
+      const gr = g.createLinearGradient(0, y + 60, 0, y + 125); gr.addColorStop(0, '#F6D98E'); gr.addColorStop(1, '#C8953F'); g.fillStyle = gr; g.fillText(it.value, x + w / 2, y + 115); });
+    g.restore();
+  }
+  let STYLE = 'plaque';   // 'plaque' = explain.the.planet look (default); 'bold' = old white sans
+  function title(g, t, text, o = {}) { const k = cl((t - (o.at || 0)) / (o.dur || 0.6)); if (k <= 0) return; if (STYLE === 'plaque') return plaque(g, isMal(text) ? text : text.toUpperCase(), o.accent, W / 2, o.y || 560, Math.min(o.size || 92, 72), k); words(g, text.toUpperCase(), o.accent, W / 2, o.y || 560, o.size || 92, k); }
+  function big(g, t, text, o = {}) { const k = cl((t - (o.at || 0)) / (o.dur || 0.5)); if (k <= 0) return; if (STYLE === 'plaque') return plaque(g, isMal(text) ? text : text.toUpperCase(), o.accent, W / 2, o.y || 520, Math.min(o.size || 112, 96), k); words(g, text.toUpperCase(), o.accent, W / 2, o.y || 520, o.size || 112, k); }
   function stats(g, t, items, o = {}) {
+    if (STYLE === 'plaque') return plaqueStats(g, t, items, o);
     const k = eo(cl((t - (o.at || 0)) / 0.45)); if (k <= 0) return; const n = items.length, gap = 26, w = (W - 120 - gap * (n - 1)) / n, h = 150, y = (o.y || 900) + (1 - k) * 40;
     g.save(); g.globalAlpha = k;
     items.forEach((it, i) => { const x = 60 + i * (w + gap);
@@ -501,5 +538,5 @@ const PLANET = (() => {
     g.fillStyle = '#111'; let cf = 32; g.font = `800 ${cf}px Inter, Noto`; while (cf > 16 && g.measureText(caption.toUpperCase()).width > w) { cf -= 2; g.font = `800 ${cf}px Inter, Noto`; } g.textAlign = 'center'; g.fillText(caption.toUpperCase(), 0, h / 2 + 50); g.restore();
   }
   function cta(g, t, line1, line2, o = {}) { const k = cl((t - (o.at || 0)) / 0.5); if (k <= 0) return; words(g, line1.toUpperCase(), o.accent, W / 2, o.y || 560, 84, k); if (line2) words(g, line2.toUpperCase(), [], W / 2, (o.y || 560) + 96, 64, cl(k * 1.4 - 0.4)); }
-  return {frame: (g, t, s) => { t_now = t; return frame(g, t, s); }, title, big, stats, source, note, clock, photo, cta, chip, ORANGE, YELLOW};
+  return {frame: (g, t, s) => { t_now = t; return frame(g, t, s); }, setStyle: s => { STYLE = s; }, plaque: (g, t, text, o = {}) => plaque(g, text, o.accent, W / 2, o.y || 560, o.size || 72, cl((t - (o.at || 0)) / (o.dur || 0.6))), title, big, stats, source, note, clock, photo, cta, chip, ORANGE, YELLOW};
 })();

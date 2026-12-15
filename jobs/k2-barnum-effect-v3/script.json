@@ -1,0 +1,134 @@
+{
+  "priority": 0,
+  "post_on": "2099-01-01",
+  "template": "explainer",
+  "style": "naadu",
+  "account": "2",
+  "category": "PSYCHOLOGY",
+  "english_sub": "BARNUM EFFECT",
+  "opening": {
+    "type": "none"
+  },
+  "design": "planet",
+  "topic": {
+    "title": "ഇത് ഞാൻ തന്നെ: ബാർണം ഇഫക്ട്",
+    "category": "PSYCHOLOGY",
+    "angle": "Readings and quizzes that feel 'exactly me'; truth: Forer 1949 gave 39 students the same sketch, they rated it 4.26/5. Respectful: about why readings feel accurate, not mocking belief.",
+    "key_facts": [
+      "Forer (1949): 39 students, identical personality sketch, mean accuracy rating 4.26 of 5.",
+      "Barnum/Forer effect: vague, general statements feel personally specific."
+    ],
+    "sources": [
+      "Forer, B.R. (1949). The fallacy of personal validation. J. Abnorm. Soc. Psychol. 44(1)"
+    ]
+  },
+  "planet": {
+    "km": 50,
+    "tex": 6144,
+    "ex": 1.1,
+    "center": {
+      "q": "Kannur, Kerala",
+      "lat": 11.8745,
+      "lon": 75.3704
+    },
+    "pins": [
+      {
+        "en": "KANNUR",
+        "q": "Kannur, Kerala",
+        "lat": 11.8745,
+        "lon": 75.3704
+      }
+    ]
+  },
+  "headline": [
+    "ഇത് ഞാൻ",
+    "തന്നെ"
+  ],
+  "accent_words": [
+    "ഞാൻ"
+  ],
+  "thumbnail_ml": "ഇത് ഞാൻ തന്നെ എന്ന് തോന്നുന്ന ആ വായന",
+  "thumbnail_accent": [
+    "ഞാൻ"
+  ],
+  "cover_visual": "",
+  "series": "സത്യം #25",
+  "twist_scene": 3,
+  "hook_voiceover": "ചിലപ്പോൾ നിങ്ങൾ ധൈര്യശാലി. ചിലപ്പോൾ ഉള്ളിൽ ഒരുപാട് സംശയം. ഇത് നിങ്ങളെക്കുറിച്ചാണോ?",
+  "scenes": [
+    {
+      "voiceover": "ഒരു വായന. ഒരു ക്വിസ്. ഒരു ജാതകം. വായിക്കുമ്പോൾ തോന്നും: ഇത് ഞാൻ തന്നെ. എങ്ങനെ ഇത്ര കൃത്യം?",
+      "caption": "എങ്ങനെ ഇത്ര കൃത്യം?",
+      "highlight": "കൃത്യം",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "1949. സൈക്കോളജിസ്റ്റ് ബെർട്രം ഫോറർ 39 വിദ്യാർത്ഥികൾക്ക് അവരുടെ സ്വന്തം വ്യക്തിത്വ റിപ്പോർട്ട് കൊടുത്തു.",
+      "caption": "1949 · ഒരു ക്ലാസ് മുറി",
+      "highlight": "1949",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "സത്യം: എല്ലാവർക്കും ഒരേ വാചകങ്ങൾ. എന്നിട്ടും കൃത്യതയ്ക്ക് അവർ 5-ൽ ശരാശരി 4.26 മാർക്ക് കൊടുത്തു.",
+      "caption": "എല്ലാവർക്കും ഒരേ വാചകം",
+      "highlight": "ഒരേ",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "ഇതിന്റെ പേര് ബാർണം ഇഫക്ട്. എല്ലാവർക്കും ചേരുന്ന പൊതുവായ വാക്കുകൾ, നമുക്ക് മാത്രമുള്ളതായി തോന്നും.",
+      "caption": "ബാർണം ഇഫക്ട്",
+      "highlight": "ബാർണം",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "ഇത് ഞാൻ തന്നെ എന്ന് നിങ്ങൾക്ക് തോന്നിയ ഒരു വായന ഏതാണ്? കമന്റിൽ പറയൂ.",
+      "caption": "ഇത് ഞാൻ തന്നെ?",
+      "highlight": "ഞാൻ",
+      "kicker": "",
+      "labels": []
+    }
+  ],
+  "search_ml": [
+    "ബാർണം ഇഫക്ട്",
+    "ജാതകം കൃത്യം",
+    "പേഴ്സണാലിറ്റി ക്വിസ്"
+  ],
+  "hashtags": [
+    "KathayumSathyangalum",
+    "BarnumEffect",
+    "Psychology",
+    "Kannur",
+    "MalayalamReels"
+  ],
+  "fact_check": [
+    "Forer 1949: 39 students, mean 4.26/5 (check exact n and score in the paper).",
+    "No religion or astrologer named; framing is about the effect, not belief."
+  ],
+  "sound_plan": {
+    "drone": "A",
+    "layers": [
+      {
+        "type": "gong",
+        "clip": 3,
+        "at": 0.3,
+        "f": 147
+      }
+    ]
+  },
+  "reach": {
+    "relatable": "quizzes and readings that feel exact",
+    "emotion": "surprise",
+    "useful": "why vague words feel personal",
+    "identity": "the friend who shares every 'this is so me' quiz",
+    "question": "ഇത് ഞാൻ തന്നെ എന്ന് തോന്നിയ വായന?",
+    "curiosity": "how a reading can feel so exact",
+    "score": 8
+  },
+  "instagram_caption": "\"ഇത് ഞാൻ തന്നെ!\" എന്ന് തോന്നുന്ന ആ വായന 🔮\n\nചിലപ്പോൾ നിങ്ങൾ ധൈര്യശാലി, ചിലപ്പോൾ ഉള്ളിൽ സംശയം. പുറത്ത് ചിരിക്കും, ഉള്ളിൽ ഒരുപാട് ആലോചിക്കും. ഇത് വായിക്കുമ്പോൾ 'എന്നെക്കുറിച്ചാണല്ലോ' എന്ന് തോന്നിയോ?\n\nസത്യം: ബാർണം ഇഫക്ട് (Forer, 1949). സൈക്കോളജിസ്റ്റ് ബെർട്രം ഫോറർ 39 വിദ്യാർത്ഥികൾക്ക് 'സ്വന്തം' വ്യക്തിത്വ റിപ്പോർട്ട് കൊടുത്തു. എല്ലാവർക്കും ഒരേ വാചകങ്ങൾ. അവർ കൃത്യതയ്ക്ക് 5-ൽ ശരാശരി 4.26 മാർക്ക് കൊടുത്തു. എല്ലാവർക്കും ചേരുന്ന പൊതുവായ വാക്കുകൾ, നമുക്ക് മാത്രമുള്ളതായി തോന്നും. ജാതകം, പേഴ്സണാലിറ്റി ടെസ്റ്റ്, ഓൺലൈൻ ക്വിസ്: എല്ലാത്തിലും ഇത് കാണാം.\n\n\"ഇത് ഞാൻ തന്നെ\" എന്ന് നിങ്ങൾക്ക് തോന്നിയ ഒരു വായന? 👇\nഓരോ ക്വിസും 'ഇത് ഞാൻ തന്നെ' എന്ന് പറയുന്ന ആ സുഹൃത്തിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: Forer, B.R. (1949), The fallacy of personal validation, Journal of Abnormal and Social Psychology 44(1) · Map: Copernicus Sentinel-2, Copernicus DEM, © OpenStreetMap\n\n#KathayumSathyangalum #BarnumEffect #Psychology #Kannur #MalayalamReels",
+  "caption_final": "\"ഇത് ഞാൻ തന്നെ!\" എന്ന് തോന്നുന്ന ആ വായന 🔮\n\nചിലപ്പോൾ നിങ്ങൾ ധൈര്യശാലി, ചിലപ്പോൾ ഉള്ളിൽ സംശയം. പുറത്ത് ചിരിക്കും, ഉള്ളിൽ ഒരുപാട് ആലോചിക്കും. ഇത് വായിക്കുമ്പോൾ 'എന്നെക്കുറിച്ചാണല്ലോ' എന്ന് തോന്നിയോ?\n\nസത്യം: ബാർണം ഇഫക്ട് (Forer, 1949). സൈക്കോളജിസ്റ്റ് ബെർട്രം ഫോറർ 39 വിദ്യാർത്ഥികൾക്ക് 'സ്വന്തം' വ്യക്തിത്വ റിപ്പോർട്ട് കൊടുത്തു. എല്ലാവർക്കും ഒരേ വാചകങ്ങൾ. അവർ കൃത്യതയ്ക്ക് 5-ൽ ശരാശരി 4.26 മാർക്ക് കൊടുത്തു. എല്ലാവർക്കും ചേരുന്ന പൊതുവായ വാക്കുകൾ, നമുക്ക് മാത്രമുള്ളതായി തോന്നും. ജാതകം, പേഴ്സണാലിറ്റി ടെസ്റ്റ്, ഓൺലൈൻ ക്വിസ്: എല്ലാത്തിലും ഇത് കാണാം.\n\n\"ഇത് ഞാൻ തന്നെ\" എന്ന് നിങ്ങൾക്ക് തോന്നിയ ഒരു വായന? 👇\nഓരോ ക്വിസും 'ഇത് ഞാൻ തന്നെ' എന്ന് പറയുന്ന ആ സുഹൃത്തിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: Forer, B.R. (1949), The fallacy of personal validation, Journal of Abnormal and Social Psychology 44(1) · Map: Copernicus Sentinel-2, Copernicus DEM, © OpenStreetMap\n\n#KathayumSathyangalum #BarnumEffect #Psychology #Kannur #MalayalamReels",
+  "voice_provider": "auto"
+}
