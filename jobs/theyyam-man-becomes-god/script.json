@@ -1,0 +1,143 @@
+{
+  "priority": 0,
+  "post_on": "2099-01-01",
+  "template": "explainer",
+  "style": "naadu",
+  "account": "1",
+  "category": "LEGEND",
+  "english_sub": "NORTH MALABAR",
+  "opening": {
+    "type": "none"
+  },
+  "design": "planet",
+  "topic": {
+    "title": "Theyyam: the night a man becomes a god",
+    "category": "LEGEND",
+    "angle": "In North Malabar's Theyyam, once the crown goes on, devotees treat the performer as the deity and share their troubles; season Thulam–Edavam; 400+ forms.",
+    "key_facts": [
+      "Theyyam is a ritual art of North Malabar (Kannur and Kasaragod), performed in kavus and family shrines.",
+      "Season roughly Thulam to Edavam (Oct/Nov to May/June).",
+      "More than 400 Theyyam forms are commonly cited.",
+      "Face painting (mukhathezhuthu) uses natural pigments and takes hours; costumes use tender coconut leaves.",
+      "Devotees treat the costumed performer as the deity and seek blessings."
+    ],
+    "sources": [
+      "Kerala Folklore Academy",
+      "Kerala Tourism"
+    ]
+  },
+  "planet": {
+    "km": 70,
+    "tex": 6144,
+    "ex": 1.15,
+    "center": {
+      "q": "Kannur, Kerala",
+      "lat": 12.05,
+      "lon": 75.3
+    },
+    "pins": [
+      {
+        "en": "KANNUR",
+        "q": "Kannur, Kerala",
+        "lat": 11.8745,
+        "lon": 75.3704
+      },
+      {
+        "en": "KASARAGOD",
+        "q": "Kasaragod, Kerala",
+        "lat": 12.4996,
+        "lon": 74.9869
+      }
+    ]
+  },
+  "headline": [
+    "MAN BECOMES",
+    "GOD"
+  ],
+  "accent_words": [
+    "GOD"
+  ],
+  "thumbnail_ml": "ഒരു രാത്രി, ഒരു മനുഷ്യൻ ദൈവമാകുന്നു",
+  "thumbnail_accent": [
+    "ദൈവമാകുന്നു"
+  ],
+  "cover_visual": "",
+  "series": "",
+  "twist_scene": 3,
+  "hook_voiceover": "ഒരു രാത്രി. ഒരു മനുഷ്യൻ. മുടി വെച്ചാൽ, അയാൾ ദൈവമാകുന്നു.",
+  "scenes": [
+    {
+      "voiceover": "കണ്ണൂരിലെയും കാസർഗോഡിലെയും കാവുകൾ. തുലാം മുതൽ ഇടവം വരെ തെയ്യക്കാലം. നാനൂറിലധികം തെയ്യങ്ങൾ.",
+      "caption": "NORTH MALABAR",
+      "highlight": "MALABAR",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "മണിക്കൂറുകൾ നീളുന്ന മുഖത്തെഴുത്ത്. അരിമാവ്, മഞ്ഞൾ, ചുണ്ണാമ്പ്. കുരുത്തോല കൊണ്ട് ഉടയാട.",
+      "caption": "HOURS OF FACE PAINTING",
+      "highlight": "PAINTING",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "ഇത് അറിയാമോ? മുടി തലയിൽ വെക്കുന്ന നിമിഷം, ഭക്തർക്ക് അയാൾ ഒരു മനുഷ്യനല്ല. ദൈവം തന്നെ.",
+      "caption": "MAN BECOMES GOD",
+      "highlight": "GOD",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "ആളുകൾ തങ്ങളുടെ സങ്കടങ്ങൾ തെയ്യത്തോട് പറയും. തെയ്യം കേൾക്കും, മറുപടി പറയും, അനുഗ്രഹിക്കും.",
+      "caption": "PEOPLE TELL HIM THEIR TROUBLES",
+      "highlight": "TROUBLES",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "ഒരു രാത്രി, ഒരു മനുഷ്യൻ ദൈവമാകുന്നു. നിങ്ങളുടെ നാട്ടിലെ തെയ്യം ഏതാണ്?",
+      "caption": "YOUR THEYYAM?",
+      "highlight": "THEYYAM",
+      "kicker": "",
+      "labels": []
+    }
+  ],
+  "search_ml": [
+    "തെയ്യം",
+    "തെയ്യക്കാലം",
+    "കണ്ണൂർ തെയ്യം"
+  ],
+  "hashtags": [
+    "Theyyam",
+    "Kannur",
+    "Kasaragod",
+    "NorthMalabar",
+    "UnexploredTruths"
+  ],
+  "fact_check": [
+    "Season, 400+ forms, mukhathezhuthu, coconut-leaf costumes: Kerala Tourism / Folklore Academy.",
+    "Belief described as devotees' belief; respectful framing; no caste details; no real Theyyam photo."
+  ],
+  "sound_plan": {
+    "drone": "A",
+    "layers": [
+      {
+        "type": "gong",
+        "clip": 3,
+        "at": 0.3,
+        "f": 147
+      }
+    ]
+  },
+  "reach": {
+    "relatable": "every North Malabar village has its kavu",
+    "emotion": "nostalgia",
+    "useful": "what happens when the crown goes on",
+    "identity": "the friend who waits for Theyyam season",
+    "question": "നാട്ടിലെ തെയ്യം ഏതാണ്?",
+    "curiosity": "how a man becomes a god",
+    "score": 8
+  },
+  "instagram_caption": "ഒരു രാത്രി, ഒരു മനുഷ്യൻ ദൈവമാകുന്നു 🔥\nTheyyam: the night a man becomes a god\n\nകണ്ണൂരിലെയും കാസർഗോഡിലെയും കാവുകളിൽ, തുലാം മുതൽ ഇടവം വരെ തെയ്യക്കാലം. മണിക്കൂറുകൾ നീളുന്ന മുഖത്തെഴുത്ത്, കുരുത്തോല ഉടയാടകൾ, തീപ്പന്തങ്ങൾ. മുടി വെച്ചാൽ, അയാൾ ഒരു മനുഷ്യനല്ല; ഭക്തർക്ക് അത് ദൈവം തന്നെ. അവർ തങ്ങളുടെ സങ്കടങ്ങൾ പറയും, തെയ്യം കേൾക്കും, അനുഗ്രഹിക്കും. നാനൂറിലധികം തെയ്യങ്ങൾ, ഓരോന്നിനും സ്വന്തം കഥ.\nIn the sacred groves of Kannur and Kasaragod, from Thulam to Edavam, performers spend hours painting their faces. Once the crown goes on, devotees believe the performer is the deity. They share their troubles, and the Theyyam listens and blesses. More than 400 Theyyams, each with its own story.\n\nനിങ്ങളുടെ നാട്ടിലെ തെയ്യം ഏതാണ്? 👇\nതെയ്യക്കാലം കാത്തിരിക്കുന്ന ആ സുഹൃത്തിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: Kerala Folklore Academy · Kerala Tourism · Map: Copernicus Sentinel-2, Copernicus DEM, © OpenStreetMap · Illustrations: animated\n\n#Theyyam #Kannur #Kasaragod #NorthMalabar #UnexploredTruths",
+  "caption_final": "ഒരു രാത്രി, ഒരു മനുഷ്യൻ ദൈവമാകുന്നു 🔥\nTheyyam: the night a man becomes a god\n\nകണ്ണൂരിലെയും കാസർഗോഡിലെയും കാവുകളിൽ, തുലാം മുതൽ ഇടവം വരെ തെയ്യക്കാലം. മണിക്കൂറുകൾ നീളുന്ന മുഖത്തെഴുത്ത്, കുരുത്തോല ഉടയാടകൾ, തീപ്പന്തങ്ങൾ. മുടി വെച്ചാൽ, അയാൾ ഒരു മനുഷ്യനല്ല; ഭക്തർക്ക് അത് ദൈവം തന്നെ. അവർ തങ്ങളുടെ സങ്കടങ്ങൾ പറയും, തെയ്യം കേൾക്കും, അനുഗ്രഹിക്കും. നാനൂറിലധികം തെയ്യങ്ങൾ, ഓരോന്നിനും സ്വന്തം കഥ.\nIn the sacred groves of Kannur and Kasaragod, from Thulam to Edavam, performers spend hours painting their faces. Once the crown goes on, devotees believe the performer is the deity. They share their troubles, and the Theyyam listens and blesses. More than 400 Theyyams, each with its own story.\n\nനിങ്ങളുടെ നാട്ടിലെ തെയ്യം ഏതാണ്? 👇\nതെയ്യക്കാലം കാത്തിരിക്കുന്ന ആ സുഹൃത്തിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: Kerala Folklore Academy · Kerala Tourism · Map: Copernicus Sentinel-2, Copernicus DEM, © OpenStreetMap · Illustrations: animated\n\n#Theyyam #Kannur #Kasaragod #NorthMalabar #UnexploredTruths"
+}
