@@ -115,3 +115,30 @@ Lesson from stats 6–14 Dec: North Malabar local stories (Chathamangalam 1,985 
 | 6.5 | Remember The Phantom in the newspaper? | Rosy retrospection; nostalgia | r/TeensofKerala 1srsdeg |
 
 Skipped (unsafe/off-theme): communal/religious history posts, Malayali-vs-Tamil threads, "are Malayalis progressive", relationship confessions, the viral-video suicide case.
+
+## Reddit scout, 14–15 Dec 2026 — new topics (ranked)
+Scout note: GitHub ran the 07:00 schedule at 21:31 IST on 14 Dec; today's pass was run by hand. Files: docs/reddit-scout/2026-12-14*.md, 2026-12-15*.md.
+
+### Page 1, @unexplored.truths
+| Score | Topic | Angle | Verify with | Thread |
+|---|---|---|---|---|
+| 9 | Theyyam: when a man becomes a god for one night | North Kerala's ritual art; the performer is worshipped as the deity. Best-scoring thread found yet (1,763↑) and core North Malabar identity | Kerala Folklore Academy; standard Theyyam studies | r/india_tourism 1x96yoa |
+| 8.5 | Kasaragod's craziest unknown facts (93 comments) | Mine the thread for 2–3 local reels (Kasaragod is under-covered and in our core area) | per fact | r/kasaragod 1tzz42h |
+| 8 | Kannur urban myths and scary legends | Fresh comment thread from Kannur locals: sequel material for the Kothayi/ghost reels (our two best formats) | per legend | r/kannur 1yew61e |
+| 8 | A 1945 Kerala wedding (785↑, 98 comments) | What a Malayali wedding looked like 80 years ago: dress, gold, rituals vs today | period photo archives; ethnography | r/Kerala 1sk0gok |
+| 7.5 | Pachamalayalam: the forgotten language reform | A movement to write Malayalam without Sanskrit words | Kerala Sahitya Akademi; literary histories | r/Dravidiology 1qytgvh |
+| 7 | Thalassery and Taoism? | A claimed link between Thalassery and Taoism: test it, likely myth-busting | academic sources | r/kannur 1vf3xh0 |
+| 6.5 | A Pandya dynasty in Kerala? Poonjar Palace | Poonjar royal family's Pandya origin story | palace history; gazetteer | r/Kerala_History |
+
+### Page 2, @kathayum.sathyangalum
+| Score | Story | The truth | Thread |
+|---|---|---|---|
+| 9 | Class 11 exam question on superstition went viral (696↑) | Why superstition survives education: confirmation bias. Ties to this week's Skinner reel as a follow-up | r/Kerala (top of 14 Dec k2 list) |
+| 8 | "Arkkelum black magic arayoo?" (54 comments of stories) | Nocebo effect: expecting harm makes the body feel it | r/TeensofKerala 1rnawps |
+| 8 | Loan apps that read your contacts and blackmail | How app permissions work + present bias; useful, safety ending with cybercrime helpline 1930 | r/Kerala 1sl5m81 |
+| 7.5 | Obsession with fair skin (51 comments) | Colourism and the mere-exposure of ads; handle with care, no shaming | r/TeensofKerala 1uir0kz |
+| 7.5 | "Confused between reality and dream" | Dream-reality confusion and sleep inertia | r/TeensofKerala 1y8i0mx |
+| 7 | Habits NRIs wish Kerala had (98 comments) | Status-quo bias: why good ideas don't travel | r/Kerala |
+| 6.5 | A police surgeon's memoir (Dr. B. Umadathan) | Forensic science stories; only non-identifying, closed cases | r/MalayalamBooks |
+
+Skipped: political, relationship confessions, "Malayali superiority" flame threads, religion debates.
