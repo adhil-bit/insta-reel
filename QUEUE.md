@@ -1,6 +1,6 @@
 # Posting queue
 
-_Updated Tue 15 Dec, 03:14 PM IST. Times are approximate: each reel posts within about an hour of its slot._
+_Updated Tue 15 Dec, 03:18 PM IST. Times are approximate: each reel posts within about an hour of its slot._
 
 | # | Expected slot (IST) | Reel | Voice |
 |---|---|---|---|
@@ -80,7 +80,6 @@ _Updated Tue 15 Dec, 03:14 PM IST. Times are approximate: each reel posts within
 - janmi-kudiyan
 - jatinga-birds
 - k2-kalluvathukkal-facebook-v3
-- k2-sunk-cost-legal-scams-v3
 - kalabhra-missing-300-years
 - kalari-fire
 - kalari-fire-v2
