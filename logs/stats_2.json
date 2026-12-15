@@ -1,12 +1,31 @@
 {
   "account": {
     "username": "kathayum.sathyangalum",
-    "followers_count": 35,
+    "followers_count": 34,
     "follows_count": 43,
-    "media_count": 40,
+    "media_count": 41,
     "id": "28928446133444446"
   },
   "reels": [
+    {
+      "id": "18085576907379648",
+      "timestamp": "2026-12-15T01:33:02+0000",
+      "like_count": 0,
+      "comments_count": 0,
+      "permalink": "https://www.instagram.com/reel/Dg82y8YTLbr/",
+      "title": "അന്ധവിശ്വാസം · രാഹുകാലം · സ്കിന്നർ",
+      "views": 30,
+      "reach": 25,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 9062,
+      "ig_reels_video_view_total_time": 226550,
+      "extra_errors": {
+        "follows": "The Media Insights API does not support the follows metric for this media product type.",
+        "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
+      }
+    },
     {
       "id": "18090935294335382",
       "timestamp": "2026-12-12T01:32:39+0000",
@@ -19,8 +38,8 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 1,
-      "ig_reels_avg_watch_time": 0,
-      "ig_reels_video_view_total_time": 0,
+      "ig_reels_avg_watch_time": 8689,
+      "ig_reels_video_view_total_time": 1433787,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -34,7 +53,7 @@
       "permalink": "https://www.instagram.com/reel/DgyjvFjRlZY/",
       "title": "ദേജാ വു · മുൻപ് കണ്ടതുപോലെ · വാഗമൺ",
       "views": 131,
-      "reach": 123,
+      "reach": 124,
       "saved": 1,
       "shares": 0,
       "total_interactions": 6,
@@ -52,13 +71,13 @@
       "comments_count": 0,
       "permalink": "https://www.instagram.com/reel/Dgv-x6Oz727/",
       "title": "ഗഫൂർ കാ ദോസ്ത് 😄 1987ലെ ഒരു ഡയലോഗ്, ഇന്നും ചിരി.",
-      "views": 142,
-      "reach": 129,
+      "views": 144,
+      "reach": 130,
       "saved": 0,
       "shares": 1,
       "total_interactions": 4,
-      "ig_reels_avg_watch_time": 0,
-      "ig_reels_video_view_total_time": 0,
+      "ig_reels_avg_watch_time": 10950,
+      "ig_reels_video_view_total_time": 1456473,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -71,13 +90,13 @@
       "comments_count": 2,
       "permalink": "https://www.instagram.com/reel/DgtaB3ZSdmU/",
       "title": "ടാസ്ക് തട്ടിപ്പ് · ഓൺലൈൻ ജോലി തട്ടിപ്പ് · സൈബർ തട്ടിപ്പ്",
-      "views": 1385,
+      "views": 1386,
       "reach": 1240,
       "saved": 3,
       "shares": 2,
       "total_interactions": 21,
-      "ig_reels_avg_watch_time": 8603,
-      "ig_reels_video_view_total_time": 11055204,
+      "ig_reels_avg_watch_time": 8624,
+      "ig_reels_video_view_total_time": 11090725,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -166,13 +185,13 @@
       "comments_count": 1,
       "permalink": "https://www.instagram.com/reel/Dggh-2MgtRI/",
       "title": "കണ്ണൂർ പ്രേതകഥ · വെള്ളിക്കീൽ · വളപട്ടണം പാലം",
-      "views": 1929,
+      "views": 1931,
       "reach": 1739,
       "saved": 10,
       "shares": 150,
       "total_interactions": 178,
-      "ig_reels_avg_watch_time": 8722,
-      "ig_reels_video_view_total_time": 15308678,
+      "ig_reels_avg_watch_time": 8719,
+      "ig_reels_video_view_total_time": 15310631,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -188,8 +207,8 @@
       "views": 1277,
       "reach": 1154,
       "saved": 4,
-      "shares": 0,
-      "total_interactions": 0,
+      "shares": 5,
+      "total_interactions": 26,
       "ig_reels_avg_watch_time": 7736,
       "ig_reels_video_view_total_time": 8873831,
       "extra_errors": {
@@ -319,7 +338,7 @@
       "permalink": "https://www.instagram.com/reel/DgRFMBhSgE0/",
       "title": "മഞ്ഞുമ്മൽ ബോയ്സ്: കൂട്ടുകാർ കയർ വിടാത്തത് എന്തുകൊണ്ട്?",
       "views": 173,
-      "reach": 0,
+      "reach": 157,
       "saved": 0,
       "shares": 0,
       "total_interactions": 1,
@@ -394,13 +413,13 @@
       "comments_count": 0,
       "permalink": "https://www.instagram.com/reel/DgL7nXUpjhN/",
       "title": "പരീക്ഷ: പത്തു തവണ വായിച്ചിട്ടും മറക്കുന്നത് എന്തുകൊണ്ട്?",
-      "views": 572,
+      "views": 573,
       "reach": 499,
       "saved": 9,
       "shares": 9,
       "total_interactions": 29,
-      "ig_reels_avg_watch_time": 6799,
-      "ig_reels_video_view_total_time": 3440602,
+      "ig_reels_avg_watch_time": 6786,
+      "ig_reels_video_view_total_time": 3440996,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -416,8 +435,8 @@
       "views": 1377,
       "reach": 1166,
       "saved": 3,
-      "shares": 0,
-      "total_interactions": 0,
+      "shares": 1,
+      "total_interactions": 27,
       "ig_reels_avg_watch_time": 14411,
       "ig_reels_video_view_total_time": 17235587,
       "extra_errors": {
@@ -470,13 +489,13 @@
       "comments_count": 0,
       "permalink": "https://www.instagram.com/reel/DgEUg9dj-C1/",
       "title": "ഉണ്ണിയാർച്ച: വടക്കൻ പാട്ടിലെ പോരാളി ⚔️",
-      "views": 1748,
+      "views": 1750,
       "reach": 1623,
       "saved": 11,
       "shares": 3,
       "total_interactions": 51,
-      "ig_reels_avg_watch_time": 9144,
-      "ig_reels_video_view_total_time": 14795454,
+      "ig_reels_avg_watch_time": 9134,
+      "ig_reels_video_view_total_time": 14797712,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -530,8 +549,8 @@
       "views": 209,
       "reach": 175,
       "saved": 2,
-      "shares": 0,
-      "total_interactions": 0,
+      "shares": 1,
+      "total_interactions": 8,
       "ig_reels_avg_watch_time": 7805,
       "ig_reels_video_view_total_time": 1404977,
       "extra_errors": {
@@ -547,31 +566,12 @@
       "permalink": "https://www.instagram.com/reel/Df1KwhEFG0m/",
       "title": "കുഞ്ഞാലി മരയ്ക്കാർ · സാമൂതിരി · കോട്ടക്കൽ ഇരിങ്ങൽ · കേരള ചരിത്രം",
       "views": 437,
-      "reach": 0,
+      "reach": 393,
       "saved": 0,
       "shares": 0,
       "total_interactions": 21,
       "ig_reels_avg_watch_time": 12532,
       "ig_reels_video_view_total_time": 4962966,
-      "extra_errors": {
-        "follows": "The Media Insights API does not support the follows metric for this media product type.",
-        "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
-      }
-    },
-    {
-      "id": "18001687716011028",
-      "timestamp": "2026-11-16T02:36:07+0000",
-      "like_count": 31,
-      "comments_count": 1,
-      "permalink": "https://www.instagram.com/reel/DfyS86wmYV8/",
-      "title": "1341 പ്രളയം · കൊച്ചി ചരിത്രം · വൈപ്പിൻ · കൊടുങ്ങല്ലൂർ",
-      "views": 1256,
-      "reach": 1122,
-      "saved": 6,
-      "shares": 31,
-      "total_interactions": 70,
-      "ig_reels_avg_watch_time": 11088,
-      "ig_reels_video_view_total_time": 12518895,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
