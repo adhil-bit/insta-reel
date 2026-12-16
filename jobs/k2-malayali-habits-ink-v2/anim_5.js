@@ -1,0 +1,5 @@
+NB.use('inkwash'); const c = makeCanvas(), g = c.getContext('2d');
+const s = NB.sketch(71); s.figure(420, 1380, 340, 'shrug', {w: 7}); s.text('?', 760, 980, {size: 220}); const A = s.mark();
+window.renderFrame = function (t) { const D = DURATION; NB.paper(g);
+s.draw(g, t, {parts: [[0, A, 0, D * 0.45]]});
+};

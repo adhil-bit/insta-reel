@@ -160,7 +160,7 @@ def config_for(script: dict, i: int, t0: float, n: int = 6, code: str = "") -> d
     act = min(len(grades) - 1, int(i * len(grades) / max(1, n)))
     twist = cfg.get("twist", script.get("twist_scene"))
     flash = cfg.get("flash", [twist] if twist is not None else [])
-    letterbox = cfg.get("letterbox", [n - 2] if n >= 4 else [])
+    letterbox = cfg.get("letterbox", [] if light else ([n - 2] if n >= 4 else []))   # no black bars on paper looks
     whip = cfg.get("whip", [])
     accent = cfg.get("accent") or ("#b5281f" if light else "#ffb547")
     pin = script.get("pin") if (script.get("pin") or {}).get("scene") == i else None
