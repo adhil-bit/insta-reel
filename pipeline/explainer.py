@@ -151,7 +151,7 @@ LIGHT = {"notebook", "inkwash", "whiteboard", "retro"}
 
 
 def _theme(script: dict):
-    t = script.get("theme")
+    t = script.get("theme") or ("inkwash" if not script.get("design") else None)   # owner's rule 16 Dec 2026: ink notebook by default
     return t if t in THEMES else None
 
 
@@ -212,7 +212,7 @@ def globe_opening(script: dict) -> dict | None:
     a pin with its name. The place comes from opening lat/lon, else the relief map's place, else Kerala.
     "opening": {"type": "none"} turns it off for one reel."""
     o = script.get("opening") or {}
-    if o.get("type") == "none" or script.get("design") == "planet":
+    if o.get("type") != "globe" or script.get("design") == "planet":   # owner's rule 16 Dec 2026: no maps unless a reel asks for one
         return None
     r = script.get("relief") or {}
     lat, lon = o.get("lat", r.get("lat")), o.get("lon", r.get("lon"))

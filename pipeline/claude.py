@@ -91,9 +91,9 @@ at least 5, with 5, 6 and 7 always present:
 7 Simplicity: one idea, plain words, any technical term explained once.
 
 DESIGN PLAN (you are the video designer as well as the writer)
-- opening: every reel opens on the three.js globe (owner's rule): whole Earth, a dive to the story's place, a pin
-  with its name. Give the place as "opening": {"type": "globe", "lat", "lon", "label": "PLACE", "sub": "DISTRICT · STATE"}.
-  For a story with no one place (an everyday-life story), give the Kerala town or district where it is set.
+- look (owner's rule, 16 Dec 2026): NO maps and NO globe. Every scene is a hand-drawn ink-notebook animation on cream paper
+  (the style of the page's two biggest hits): an ink brush draws the scene live, grey wash, red stamp labels, stick figures.
+  Set "opening": {"type": "hero"} and "theme": "inkwash".
 - Every scene gets a punchy English headline (the caption, max 5 words, ALL CAPS feel) and up to two
   small map-style labels (ALL CAPS, max 3 words) for the key names, numbers or parts on screen.
 - Visuals: full-screen, one clear hero subject per scene, motion that explains the point.
