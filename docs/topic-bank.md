@@ -165,3 +165,12 @@ Skipped: political, relationship confessions, "Malayali superiority" flame threa
 7. **Lost-wallet scam / gold pressure**: social proof and scarcity.
 
 Skip: crime-alert, sex/relationship, party-politics and drug-statistics threads (off-theme or rule breaks).
+
+### @kathayum.sathyangalum: added after the page-2 run finished (16 Dec)
+- **TOP: Why Kerala loves the lottery** (3 threads + the ₹1 crore winner still unpaid after 10 years, 446 upvotes). Near-miss effect, "it could be me" thinking, real odds. No winner's name.
+- **Rosy retrospection: "were the 90s really better?"** (2 threads). Why memory edits childhood.
+- **Why fake news spreads faster than the truth** (111 cmts). MIT 2018 Twitter study; novelty and outrage.
+- **Exam stress**: the stress curve (Yerkes–Dodson), a story of one student.
+- **Chit funds: trap or tool?** Present bias; no company names.
+- Vastu "debunk": careful, tradition topic; only if framed gently.
+- Skip: Tamil vs Malayali threads (regional tension).
