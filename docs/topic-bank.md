@@ -142,3 +142,26 @@ Scout note: GitHub ran the 07:00 schedule at 21:31 IST on 14 Dec; today's pass w
 | 6.5 | A police surgeon's memoir (Dr. B. Umadathan) | Forensic science stories; only non-identifying, closed cases | r/MalayalamBooks |
 
 Skipped: political, relationship confessions, "Malayali superiority" flame threads, religion debates.
+
+## 16 Dec scout (searches widened: 120 searches, this-month / this-year alternate)
+
+### @unexplored.truths: ranked
+1. **Kannur Fort's inscription, read letter by letter** (r/kannur, 25 cmts). What the stone at St. Angelo Fort actually says. Ink style: stone slab, letters drawn on one by one. VERIFY the reading against ASI / Dutch-period sources.
+2. **The tunnel found under a new house** (r/Kerala, ₹30 lakh house, housewarming near). Kerala's old *surangam* wells and laterite tunnels: what they were for. No family names.
+3. **Pothamedu cave, Munnar** (r/Kerala, 124 cmts). Who used the caves in the Munnar hills (dolmens, muniyara burial chambers nearby). VERIFY.
+4. **Kerala's first fight against a European power** (r/IndianHistory, 91 cmts). Kunjali Marakkars vs the Portuguese is the safer, non-religious angle; Coonan Cross Oath only as history, no church rivalry.
+5. **Kerala horror folklore, real places** (2 threads, 107 cmts). One legend per reel, as legend, not fact.
+6. **Kozhikode facts thread** (125 cmts) → Zamorin's port facts, part 2.
+7. **A breakfast named by the Portuguese** (TIL thread) → Portuguese words hidden in Malayalam (*kasera, mesha, janala, pena*).
+8. Pachamalayalam, Poonjar Palace, Goa-liberation fighters from Kerala: keep in reserve.
+
+### @kathayum.sathyangalum: ranked
+1. **Loan-app blackmail** (new thread): how apps grab contacts; science of shame and fear; helpline 1930. No app names.
+2. **Malayalam-movie facts** (142 cmts): why we remember film dialogues (repetition and emotion in memory).
+3. **"What is that habit for you"** (190 cmts): habit loop, cue → routine → reward.
+4. **Gulf-raised Malayalis** (new thread): third-culture kids, belonging.
+5. **Overthinking a friend** (new): rumination and negativity bias.
+6. **Dreams, sleep paralysis**: what the brain does in REM; why the "ghost on the chest" feeling.
+7. **Lost-wallet scam / gold pressure**: social proof and scarcity.
+
+Skip: crime-alert, sex/relationship, party-politics and drug-statistics threads (off-theme or rule breaks).
