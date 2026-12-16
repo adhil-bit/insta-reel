@@ -18,12 +18,21 @@ QUERIES = ["Kerala haunted", "Kerala legend", "Kerala folklore", "Kerala mystery
            "Kannur history", "Kozhikode history", "Thrissur legend", "Wayanad history", "Kerala Jews",
            "Kannur legend", "Kannur treasure", "Kannur haunted", "Kannur mystery", "Kasaragod history", "Kasaragod legend",
            "Thalassery history", "Payyanur history", "Malabar folklore", "Theyyam story", "Kerala silent village", "Kerala abandoned house",
-           "Kerala migration history", "Kerala old photo", "Kerala forgotten"]
+           "Kerala migration history", "Kerala old photo", "Kerala forgotten",
+           "Kerala food history", "Malayalam word origin", "Portuguese words Malayalam", "Kerala colonial history", "Kerala old map",
+           "Kerala lighthouse", "Kerala railway history", "Kerala spice trade", "Kerala ancient port", "Kerala cave",
+           "Kerala waterfall legend", "Kerala ghost story", "Kerala horror folklore", "Kerala unsolved case", "Kerala heritage building",
+           "Kannur fort", "Kannur beach history", "Kasaragod fort", "Kozhikode Zamorin", "Mahe history", "Thalassery cake history",
+           "Kerala first", "Kerala record", "Kerala strange", "Kerala village secret"]
 QUERIES_K2 = ["Kerala scam", "Kerala fraud online", "Kerala superstition", "Kerala black magic", "Kerala astrology belief", "Malayali psychology",
               "why Malayalis", "Kerala fake profile", "Kerala online friend", "Kerala viral video", "Kerala nostalgia childhood", "Kerala school days",
               "Gulf Malayali", "pravasi story", "Kerala wedding gold", "Kerala job scam", "Kerala loan app", "Kerala ghost experience",
               "Kerala sleep paralysis", "Kerala deja vu", "Kerala rumour", "Kerala hoax", "Kerala myth busted", "Kerala habit",
-              "Kerala overthinking", "Malayalam movie fact", "Kerala true crime", "Kerala cheated", "Kerala belief science", "Kerala dream"]
+              "Kerala overthinking", "Malayalam movie fact", "Kerala true crime", "Kerala cheated", "Kerala belief science", "Kerala dream",
+              "Malayali money habit", "Kerala exam stress", "Kerala parents pressure", "Gulf return Malayali", "Kerala family WhatsApp",
+              "Kerala fake news", "Kerala online scam", "Kerala OTP fraud", "Kerala chit fund", "Kerala lottery",
+              "Kerala insurance scam", "Kerala job abroad scam", "Kerala marriage broker", "Kerala horoscope matching", "Kerala vastu",
+              "Kerala gossip", "Malayali nostalgia", "Kerala 90s kids", "Kerala bus memories", "Kerala tea shop"]
 MAX_CALLS = int(os.environ.get("MAX_CALLS", "30"))
 calls = 0
 
@@ -49,7 +58,7 @@ def main():
         st, js = post("/inspect", {"provider": "sft", "endpoint": "/free/reddit/search"})
         print("inspect", st); print(json.dumps(js, indent=1)[:4000]); return
     found = {}
-    window = os.environ.get("WINDOW", "this-year")
+    window = os.environ.get("WINDOW") or ("this-month" if datetime.date.today().toordinal() % 2 else "this-year")   # alternate: fresh vs evergreen
     page = os.environ.get("PAGE", "1")
     skip = int(os.environ.get("SKIP", "0"))
     pool = QUERIES_K2 if page == "2" else QUERIES
