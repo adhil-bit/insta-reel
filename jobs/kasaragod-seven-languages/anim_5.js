@@ -1,0 +1,12 @@
+NB.use('inkwash'); const c = makeCanvas(), g = c.getContext('2d');
+const s = NB.sketch(17); s.figure(380, 1360, 360, 'shrug', {w: 7}); s.text('?', 700, 820, {size: 220}); const A = s.mark();
+window.renderFrame = function (t) { const D = DURATION; NB.paper(g);
+s.draw(g, t, {parts: [[0, A, 0, D * 0.4]]});
+NB.label(g, '1', 640, 1050, NB.cl((t - D * 0.35) / 0.2), {size: 48});
+NB.label(g, '2', 735, 1050, NB.cl((t - D * 0.42) / 0.2), {size: 48});
+NB.label(g, '3', 830, 1050, NB.cl((t - D * 0.49) / 0.2), {size: 48});
+NB.label(g, '4', 925, 1050, NB.cl((t - D * 0.56) / 0.2), {size: 48});
+NB.label(g, '5', 640, 1160, NB.cl((t - D * 0.63) / 0.2), {size: 48});
+NB.label(g, '6', 735, 1160, NB.cl((t - D * 0.70) / 0.2), {size: 48});
+NB.label(g, '7', 830, 1160, NB.cl((t - D * 0.77) / 0.2), {size: 48});
+};

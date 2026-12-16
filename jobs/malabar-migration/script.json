@@ -1,0 +1,116 @@
+{
+  "priority": 0,
+  "post_on": "2099-01-01",
+  "category": "HISTORY",
+  "english_sub": "KUDIYETTAM",
+  "series": "",
+  "topic": {
+    "title": "The great migration to Malabar",
+    "category": "HISTORY",
+    "angle": "From the 1920s and especially after WWII, Travancore farming families moved north to Malabar's forested hills (Wayanad, Iritty, Alakode, Chemperi), braving malaria and wild elephants, and built today's hill towns.",
+    "key_facts": [
+      "Migration of Travancore farmers to Malabar's highlands began in the 1920s and peaked after World War II.",
+      "Causes: land scarcity and food shortage in Travancore; cheaper forest land in Malabar.",
+      "Settlers faced malaria and wild animals; many died in the early years.",
+      "They cleared forest for crops like rubber, pepper and tapioca; today's hill towns grew from these settlements."
+    ],
+    "sources": [
+      "Kerala migration histories (e.g. studies of the Malabar migration)",
+      "District gazetteers"
+    ]
+  },
+  "headline": [
+    "THE GREAT",
+    "MIGRATION"
+  ],
+  "accent_words": [
+    "MIGRATION"
+  ],
+  "thumbnail_ml": "തിരുവിതാംകൂറിൽ നിന്ന് മലബാറിലേക്ക്",
+  "thumbnail_accent": [
+    "മലബാറിലേക്ക്"
+  ],
+  "cover_visual": "",
+  "hook_voiceover": "1940-കൾ. ആയിരക്കണക്കിന് കുടുംബങ്ങൾ തിരുവിതാംകൂർ വിട്ട് വടക്കോട്ട് പുറപ്പെട്ടു. എങ്ങോട്ട്?",
+  "scenes": [
+    {
+      "voiceover": "രണ്ടാം ലോകയുദ്ധം കഴിഞ്ഞു. ഭക്ഷ്യക്ഷാമം. തിരുവിതാംകൂറിൽ കൃഷി ചെയ്യാൻ ഭൂമി കുറവ്.",
+      "caption": "LAND RAN OUT",
+      "highlight": "LAND",
+      "kicker": "TRAVANCORE · 1940s",
+      "labels": []
+    },
+    {
+      "voiceover": "അവർ ചെന്നത് മലബാറിലെ മലകളിലേക്ക്. വയനാട്, ഇരിട്ടി, ആലക്കോട്, ചെമ്പേരി. കാട്, പക്ഷേ നല്ല മണ്ണ്.",
+      "caption": "TO THE MALABAR HILLS",
+      "highlight": "MALABAR",
+      "kicker": "KUDIYETTAM",
+      "labels": []
+    },
+    {
+      "voiceover": "ഇത് അറിയാമോ? തുടക്കം എളുപ്പമായിരുന്നില്ല. മലമ്പനി, കാട്ടാന, തോരാത്ത മഴ. ഒരുപാട് പേർക്ക് ജീവൻ പോയി.",
+      "caption": "MALARIA. ELEPHANTS. RAIN.",
+      "highlight": "MALARIA.",
+      "kicker": "THE FIRST YEARS",
+      "labels": []
+    },
+    {
+      "voiceover": "കാട് വെട്ടിത്തെളിച്ച് അവർ കപ്പയും കുരുമുളകും റബ്ബറും നട്ടു. ഇന്നത്തെ മലയോര പട്ടണങ്ങൾ അവരുടെ കൈകൾ കൊണ്ട് ഉണ്ടായവ.",
+      "caption": "THEY BUILT THE HILL TOWNS",
+      "highlight": "BUILT",
+      "kicker": "TAPIOCA · PEPPER · RUBBER",
+      "labels": []
+    },
+    {
+      "voiceover": "നിങ്ങളുടെ കുടുംബവും കുടിയേറി വന്നതാണോ? എവിടെ നിന്ന്? കമന്റിൽ പറയൂ.",
+      "caption": "WAS YOUR FAMILY ONE?",
+      "highlight": "YOUR",
+      "kicker": "COMMENT 👇",
+      "labels": []
+    }
+  ],
+  "search_ml": [
+    "മലബാർ കുടിയേറ്റം",
+    "കുടിയേറ്റ കർഷകർ",
+    "ഇരിട്ടി ആലക്കോട്"
+  ],
+  "hashtags": [
+    "MalabarMigration",
+    "Kannur",
+    "Wayanad",
+    "KeralaHistory",
+    "UnexploredTruths"
+  ],
+  "fact_check": [
+    "VERIFY: start (1920s) and post-WWII peak; malaria deaths among settlers (migration histories).",
+    "Places named are known settler areas; no community named."
+  ],
+  "sound_plan": {
+    "drone": "A",
+    "layers": [
+      {
+        "type": "gong",
+        "clip": 3,
+        "at": 0.3,
+        "f": 147
+      }
+    ]
+  },
+  "reach": {
+    "relatable": "many Kannur/Wayanad families are settler families",
+    "emotion": "nostalgia",
+    "useful": "your family's history",
+    "identity": "settler-family friends",
+    "question": "കുടുംബം കുടിയേറി വന്നതാണോ?",
+    "curiosity": "where they went",
+    "score": 8
+  },
+  "instagram_caption": "തിരുവിതാംകൂറിൽ നിന്ന് മലബാറിലേക്ക്: ഒരു വലിയ കുടിയേറ്റം ⛰️\nThe great migration to the Malabar hills\n\n1920-കൾ മുതൽ, പ്രത്യേകിച്ച് രണ്ടാം ലോകയുദ്ധത്തിന് ശേഷം, ഭൂമി കുറഞ്ഞ തിരുവിതാംകൂറിൽ നിന്ന് ആയിരക്കണക്കിന് കർഷക കുടുംബങ്ങൾ മലബാറിലെ മലകളിലേക്ക് പോയി: വയനാട്, ഇരിട്ടി, ആലക്കോട്, ചെമ്പേരി. മലമ്പനിയും കാട്ടാനയും മഴയും നേരിട്ട് അവർ കാട് കൃഷിഭൂമിയാക്കി. ഇന്നത്തെ മലയോര പട്ടണങ്ങൾ അവരുടെ അധ്വാനം.\nFrom the 1920s, and most after WWII, Travancore farming families moved north to Malabar's forested hills, braving malaria and wild elephants, and built today's hill towns.\n\nനിങ്ങളുടെ കുടുംബവും കുടിയേറി വന്നതാണോ? എവിടെ നിന്ന്? 👇\nകുടിയേറ്റക്കാരുടെ കഥ പറയുന്ന അപ്പാപ്പനുള്ള ആ സുഹൃത്തിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: studies of the Malabar migration · district gazetteers · Illustrations: animated\n\n#MalabarMigration #Kannur #Wayanad #KeralaHistory #UnexploredTruths",
+  "caption_final": "തിരുവിതാംകൂറിൽ നിന്ന് മലബാറിലേക്ക്: ഒരു വലിയ കുടിയേറ്റം ⛰️\nThe great migration to the Malabar hills\n\n1920-കൾ മുതൽ, പ്രത്യേകിച്ച് രണ്ടാം ലോകയുദ്ധത്തിന് ശേഷം, ഭൂമി കുറഞ്ഞ തിരുവിതാംകൂറിൽ നിന്ന് ആയിരക്കണക്കിന് കർഷക കുടുംബങ്ങൾ മലബാറിലെ മലകളിലേക്ക് പോയി: വയനാട്, ഇരിട്ടി, ആലക്കോട്, ചെമ്പേരി. മലമ്പനിയും കാട്ടാനയും മഴയും നേരിട്ട് അവർ കാട് കൃഷിഭൂമിയാക്കി. ഇന്നത്തെ മലയോര പട്ടണങ്ങൾ അവരുടെ അധ്വാനം.\nFrom the 1920s, and most after WWII, Travancore farming families moved north to Malabar's forested hills, braving malaria and wild elephants, and built today's hill towns.\n\nനിങ്ങളുടെ കുടുംബവും കുടിയേറി വന്നതാണോ? എവിടെ നിന്ന്? 👇\nകുടിയേറ്റക്കാരുടെ കഥ പറയുന്ന അപ്പാപ്പനുള്ള ആ സുഹൃത്തിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: studies of the Malabar migration · district gazetteers · Illustrations: animated\n\n#MalabarMigration #Kannur #Wayanad #KeralaHistory #UnexploredTruths",
+  "theme": "inkwash",
+  "template": "explainer",
+  "opening": {
+    "type": "hero"
+  },
+  "account": "1"
+}

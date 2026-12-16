@@ -1,0 +1,12 @@
+NB.use('inkwash'); const c = makeCanvas(), g = c.getContext('2d');
+const s = NB.sketch(3); s.figure(540, 1360, 330, 'stand', {w: 7}); const A = s.mark();
+window.renderFrame = function (t) { const D = DURATION; NB.paper(g);
+s.draw(g, t, {parts: [[0, A, 0, D * 0.35]]});
+NB.label(g, 'മലയാളം', 260, 640, NB.cl((t - D * 0.25) / 0.25), {size: 46});
+NB.label(g, 'തുളു', 820, 620, NB.cl((t - D * 0.33) / 0.25), {size: 46});
+NB.label(g, 'കന്നഡ', 230, 840, NB.cl((t - D * 0.41) / 0.25), {size: 46});
+NB.label(g, 'കൊങ്കണി', 850, 860, NB.cl((t - D * 0.49) / 0.25), {size: 46});
+NB.label(g, 'ബ്യാരി', 300, 1060, NB.cl((t - D * 0.57) / 0.25), {size: 46});
+NB.label(g, 'മറാഠി', 780, 1080, NB.cl((t - D * 0.65) / 0.25), {size: 46});
+NB.label(g, 'ഉറുദു', 540, 560, NB.cl((t - D * 0.73) / 0.25), {size: 46});
+};
