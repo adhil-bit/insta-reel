@@ -81,7 +81,6 @@ _Updated Thu 17 Dec, 01:13 PM IST. Times are approximate: each reel posts within
 - jatinga-birds
 - k2-kalluvathukkal-facebook-v3
 - k2-loan-app-blackmail
-- k2-rosy-retrospection
 - kalabhra-missing-300-years
 - kalari-fire
 - kalari-fire-v2
