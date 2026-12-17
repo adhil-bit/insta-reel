@@ -3,10 +3,29 @@
     "username": "kathayum.sathyangalum",
     "followers_count": 34,
     "follows_count": 43,
-    "media_count": 42,
+    "media_count": 43,
     "id": "28928446133444446"
   },
   "reels": [
+    {
+      "id": "17914226013596660",
+      "timestamp": "2026-12-17T01:32:30+0000",
+      "like_count": 1,
+      "comments_count": 0,
+      "permalink": "https://www.instagram.com/reel/DhCATcmQtoD/",
+      "title": "ബാർണം ഇഫക്ട് · ജാതകം കൃത്യം · പേഴ്സണാലിറ്റി ക്വിസ്",
+      "views": 131,
+      "reach": 122,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 4089,
+      "ig_reels_video_view_total_time": 507100,
+      "extra_errors": {
+        "follows": "The Media Insights API does not support the follows metric for this media product type.",
+        "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
+      }
+    },
     {
       "id": "17951398173385615",
       "timestamp": "2026-12-16T01:33:20+0000",
@@ -14,13 +33,13 @@
       "comments_count": 0,
       "permalink": "https://www.instagram.com/reel/Dg_bomyBQq3/",
       "title": "സങ്ക് കോസ്റ്റ് · പണം ശീലം · ജിം ഫീസ്",
-      "views": 128,
-      "reach": 113,
+      "views": 137,
+      "reach": 119,
       "saved": 0,
       "shares": 0,
       "total_interactions": 1,
-      "ig_reels_avg_watch_time": 5527,
-      "ig_reels_video_view_total_time": 624569,
+      "ig_reels_avg_watch_time": 5410,
+      "ig_reels_video_view_total_time": 649272,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -33,13 +52,13 @@
       "comments_count": 0,
       "permalink": "https://www.instagram.com/reel/Dg82y8YTLbr/",
       "title": "അന്ധവിശ്വാസം · രാഹുകാലം · സ്കിന്നർ",
-      "views": 116,
-      "reach": 109,
+      "views": 117,
+      "reach": 110,
       "saved": 0,
       "shares": 0,
       "total_interactions": 1,
-      "ig_reels_avg_watch_time": 7140,
-      "ig_reels_video_view_total_time": 778302,
+      "ig_reels_avg_watch_time": 7096,
+      "ig_reels_video_view_total_time": 780666,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -128,13 +147,13 @@
       "comments_count": 0,
       "permalink": "https://www.instagram.com/reel/Dgrsv-wqw8-/",
       "title": "സ്ലീപ് പാരാലിസിസ് · ഉറക്കത്തിൽ അനങ്ങാൻ പറ്റാത്തത് · നെഞ്ചിൽ ഭാരം രാത്ര",
-      "views": 138,
-      "reach": 116,
+      "views": 139,
+      "reach": 117,
       "saved": 0,
       "shares": 1,
       "total_interactions": 7,
-      "ig_reels_avg_watch_time": 7153,
-      "ig_reels_video_view_total_time": 858478,
+      "ig_reels_avg_watch_time": 7106,
+      "ig_reels_video_view_total_time": 859867,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -204,13 +223,13 @@
       "comments_count": 1,
       "permalink": "https://www.instagram.com/reel/Dggh-2MgtRI/",
       "title": "കണ്ണൂർ പ്രേതകഥ · വെള്ളിക്കീൽ · വളപട്ടണം പാലം",
-      "views": 1933,
+      "views": 1935,
       "reach": 1739,
       "saved": 10,
       "shares": 150,
       "total_interactions": 178,
-      "ig_reels_avg_watch_time": 8712,
-      "ig_reels_video_view_total_time": 15316757,
+      "ig_reels_avg_watch_time": 8705,
+      "ig_reels_video_view_total_time": 15321414,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -508,13 +527,13 @@
       "comments_count": 0,
       "permalink": "https://www.instagram.com/reel/DgEUg9dj-C1/",
       "title": "ഉണ്ണിയാർച്ച: വടക്കൻ പാട്ടിലെ പോരാളി ⚔️",
-      "views": 1752,
+      "views": 1753,
       "reach": 1626,
       "saved": 11,
       "shares": 3,
       "total_interactions": 51,
-      "ig_reels_avg_watch_time": 9123,
-      "ig_reels_video_view_total_time": 14799029,
+      "ig_reels_avg_watch_time": 9141,
+      "ig_reels_video_view_total_time": 14836493,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -553,25 +572,6 @@
       "total_interactions": 11,
       "ig_reels_avg_watch_time": 7963,
       "ig_reels_video_view_total_time": 2556188,
-      "extra_errors": {
-        "follows": "The Media Insights API does not support the follows metric for this media product type.",
-        "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
-      }
-    },
-    {
-      "id": "18093426698239300",
-      "timestamp": "2026-11-19T11:22:26+0000",
-      "like_count": 5,
-      "comments_count": 0,
-      "permalink": "https://www.instagram.com/reel/Df69ka1imCZ/",
-      "title": "കുളച്ചൽ യുദ്ധം · മാർത്താണ്ഡ വർമ്മ · ഡിലനോയ് · തിരുവിതാംകൂർ",
-      "views": 210,
-      "reach": 176,
-      "saved": 2,
-      "shares": 1,
-      "total_interactions": 8,
-      "ig_reels_avg_watch_time": 7763,
-      "ig_reels_video_view_total_time": 1405200,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
