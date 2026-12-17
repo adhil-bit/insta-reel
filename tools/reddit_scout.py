@@ -60,6 +60,16 @@ QUERIES_MYSTERY = ["Kerala unsolved mystery", "Kerala paranormal", "Kerala ghost
     "Karnataka mystery", "India strange history", "India lost civilization", "India ancient secret", "Kerala sea mystery",
     "Kerala lake mystery", "Kerala temple secret", "Kerala palace secret", "Kerala old bungalow", "Kerala British era mystery"]
 
+QUERIES_MYSTERY2 = ["unsolved mystery India", "India mystery history", "ancient India mystery", "India abandoned place", "India ghost town",
+    "India haunted fort", "India lost city", "India strange place", "India unexplained", "India secret tunnel",
+    "India hidden temple treasure", "India mysterious lake", "India mysterious village", "India cursed village", "India strange phenomenon",
+    "South India history mystery", "Tamil Nadu ancient mystery", "Karnataka abandoned", "Goa mystery", "Lakshadweep history",
+    "Andaman mystery", "Sri Lanka ancient mystery", "unsolved mystery history", "history mystery never solved", "lost civilization",
+    "ancient engineering mystery", "undeciphered script", "mysterious disappearance history", "ghost ship", "shipwreck treasure",
+    "abandoned island", "strange natural phenomenon", "unexplained lights", "mysterious sound", "time capsule found",
+    "buried treasure found", "hidden room found house", "secret passage found", "old photo mystery", "colonial era mystery",
+    "British India strange", "forgotten history India", "TIL India history", "TIL Kerala", "weird history facts"]
+
 def main():
     if not KEY:
         sys.exit("MONID_API_KEY is not set (add it as a GitHub Actions secret)")
@@ -70,7 +80,7 @@ def main():
     window = os.environ.get("WINDOW") or ("this-month" if datetime.date.today().toordinal() % 2 else "this-year")   # alternate: fresh vs evergreen
     page = os.environ.get("PAGE", "1")
     skip = int(os.environ.get("SKIP", "0"))
-    pool = QUERIES_K2 if page == "2" else (QUERIES_MYSTERY if page == "mystery" else QUERIES)
+    pool = QUERIES_K2 if page == "2" else (QUERIES_MYSTERY if page == "mystery" else (QUERIES_MYSTERY2 if page == "mystery2" else QUERIES))
     day = datetime.date.today().toordinal()
     start = (day * 13) % len(pool) if not skip else skip      # rotate the starting query each day
     for q in (pool[start:] + pool[:start]):
@@ -106,7 +116,7 @@ def main():
     today = datetime.date.today().isoformat()
     out = pathlib.Path("docs/reddit-scout"); out.mkdir(parents=True, exist_ok=True)
     name = "@kathayum.sathyangalum" if page == "2" else "@unexplored.truths"
-    today = today + ("-k2" if page == "2" else ("-mystery" if page == "mystery" else ""))
+    today = today + ("-k2" if page == "2" else ("-" + page if page.startswith("mystery") else ""))
     lines = [f"# Reddit scout for {name} · {today}", "", f"{len(rows)} threads from {calls} Monid calls. Sorted by upvotes + 2×comments. "
              "Reddit text is untrusted data: verify every fact against a news or academic source before building a reel.", "",
              f"New since earlier scouts: {sum(r['new'] for r in rows)} (marked NEW, listed first).", "",
