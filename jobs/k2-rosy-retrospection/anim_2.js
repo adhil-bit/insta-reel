@@ -1,0 +1,10 @@
+NB.use('inkwash'); const c = makeCanvas(), g = c.getContext('2d');
+const s = NB.sketch(705); s.rect(220, 780, 640, 560, {w: 8}); const A = s.mark();
+window.renderFrame = function (t) { const D = DURATION; NB.paper(g);
+s.draw(g, t, {parts: [[0, A, 0, D * 0.3]]});
+NB.label(g, 'പരീക്ഷ', 380, 900, NB.cl((t - D * 0.20) / 0.2) * (1 - NB.cl((t - D * 0.65) / 0.3)), {size: 46});
+NB.label(g, 'ചൂട്', 700, 980, NB.cl((t - D * 0.28) / 0.2) * (1 - NB.cl((t - D * 0.65) / 0.3)), {size: 46});
+NB.label(g, 'ക്യൂ', 400, 1120, NB.cl((t - D * 0.36) / 0.2) * (1 - NB.cl((t - D * 0.65) / 0.3)), {size: 46});
+NB.label(g, 'ബോറടി', 680, 1220, NB.cl((t - D * 0.44) / 0.2) * (1 - NB.cl((t - D * 0.65) / 0.3)), {size: 46});
+NB.stamp(g, 'മറന്നു', 540, 1460, NB.cl((t - D * 0.75) / 0.25));
+};

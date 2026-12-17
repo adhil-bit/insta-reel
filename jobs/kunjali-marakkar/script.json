@@ -1,0 +1,117 @@
+{
+  "priority": 0,
+  "post_on": "2099-01-01",
+  "category": "HISTORY",
+  "english_sub": "KUNJALI MARAKKAR",
+  "series": "",
+  "topic": {
+    "title": "Kunjali Marakkar: the admirals who fought Portugal",
+    "category": "HISTORY",
+    "angle": "The Kunjali Marakkars, naval chiefs of the Zamorin of Calicut, fought Portuguese ships through the 16th century; in the end the Zamorin joined the Portuguese against Kunjali IV, who was executed in Goa in 1600.",
+    "key_facts": [
+      "The Kunjali Marakkars were the Zamorin of Calicut's naval chiefs in the 16th century.",
+      "They used small, fast boats against large Portuguese ships.",
+      "In 1600 the Zamorin and the Portuguese together captured Kunjali IV; he was executed in Goa.",
+      "The Indian Navy's base INS Kunjali in Mumbai is named after them."
+    ],
+    "sources": [
+      "Histories of the Zamorins of Calicut",
+      "Indian Navy (INS Kunjali)"
+    ]
+  },
+  "headline": [
+    "THE ADMIRAL",
+    "PORTUGAL FEARED"
+  ],
+  "accent_words": [
+    "FEARED"
+  ],
+  "thumbnail_ml": "പോർച്ചുഗീസുകാർ പേടിച്ച മലയാളി",
+  "thumbnail_accent": [
+    "പേടിച്ച"
+  ],
+  "cover_visual": "",
+  "hook_voiceover": "വലിയ പോർച്ചുഗീസ് കപ്പലുകൾ പേടിച്ചിരുന്ന ഒരു മലയാളി. ആരാണെന്ന് അറിയാമോ?",
+  "scenes": [
+    {
+      "voiceover": "പതിനാറാം നൂറ്റാണ്ട്. കോഴിക്കോട്. സാമൂതിരിയുടെ കടൽപ്പടയെ നയിച്ചവർ: കുഞ്ഞാലി മരയ്ക്കാർമാർ.",
+      "caption": "THE ZAMORIN'S NAVY",
+      "highlight": "NAVY",
+      "kicker": "CALICUT · 1500s",
+      "labels": []
+    },
+    {
+      "voiceover": "ചെറിയ, വേഗമേറിയ വള്ളങ്ങൾ. വലിയ കപ്പലുകളെ അവർ വളഞ്ഞിട്ട് ആക്രമിച്ചു. ഒരു നൂറ്റാണ്ടോളം.",
+      "caption": "SMALL BOATS. BIG SHIPS.",
+      "highlight": "SMALL",
+      "kicker": "HIT AND RUN",
+      "labels": []
+    },
+    {
+      "voiceover": "ഇത് അറിയാമോ? അവസാനം കുഞ്ഞാലി നാലാമനെ പിടിക്കാൻ സാമൂതിരി തന്നെ പോർച്ചുഗീസുകാരോടൊപ്പം ചേർന്നു. 1600-ൽ ഗോവയിൽ വെച്ച് അദ്ദേഹത്തെ വധിച്ചു.",
+      "caption": "BETRAYED · 1600",
+      "highlight": "BETRAYED",
+      "kicker": "KUNJALI IV",
+      "labels": []
+    },
+    {
+      "voiceover": "ഇന്ന് മുംബൈയിലെ ഇന്ത്യൻ നാവികസേനയുടെ ഒരു താവളത്തിന് ആ പേരാണ്: ഐ.എൻ.എസ് കുഞ്ഞാലി.",
+      "caption": "INS KUNJALI",
+      "highlight": "KUNJALI",
+      "kicker": "THE NAVY REMEMBERS",
+      "labels": []
+    },
+    {
+      "voiceover": "കുഞ്ഞാലിയുടെ കഥ സ്കൂളിൽ പഠിച്ചിട്ടുണ്ടോ? കമന്റിൽ പറയൂ.",
+      "caption": "DID SCHOOL TEACH YOU?",
+      "highlight": "SCHOOL",
+      "kicker": "COMMENT 👇",
+      "labels": []
+    }
+  ],
+  "search_ml": [
+    "കുഞ്ഞാലി മരയ്ക്കാർ",
+    "സാമൂതിരി",
+    "കോഴിക്കോട് ചരിത്രം"
+  ],
+  "hashtags": [
+    "KunjaliMarakkar",
+    "Kozhikode",
+    "Zamorin",
+    "KeralaHistory",
+    "UnexploredTruths"
+  ],
+  "fact_check": [
+    "1600 capture with Zamorin's help and execution in Goa: standard histories.",
+    "INS Kunjali, Mumbai: Indian Navy.",
+    "No religion named; told as naval history."
+  ],
+  "sound_plan": {
+    "drone": "A",
+    "layers": [
+      {
+        "type": "gong",
+        "clip": 3,
+        "at": 0.3,
+        "f": 147
+      }
+    ]
+  },
+  "reach": {
+    "relatable": "Kozhikode pride",
+    "emotion": "awe + betrayal",
+    "useful": "a hero few know well",
+    "identity": "Malabar history fans",
+    "question": "സ്കൂളിൽ പഠിച്ചിട്ടുണ്ടോ?",
+    "curiosity": "who the man was",
+    "score": 8
+  },
+  "instagram_caption": "പോർച്ചുഗീസുകാർ പേടിച്ച മലയാളി ⚓\nKunjali Marakkar: the admirals who fought Portugal\n\nപതിനാറാം നൂറ്റാണ്ടിൽ സാമൂതിരിയുടെ കടൽപ്പടയെ നയിച്ച കുഞ്ഞാലി മരയ്ക്കാർമാർ ചെറിയ വേഗമേറിയ വള്ളങ്ങൾ കൊണ്ട് വലിയ പോർച്ചുഗീസ് കപ്പലുകളെ നേരിട്ടു. 1600-ൽ സാമൂതിരിയും പോർച്ചുഗീസുകാരും ചേർന്ന് കുഞ്ഞാലി നാലാമനെ പിടിച്ചു; ഗോവയിൽ വെച്ച് വധിച്ചു. ഇന്ന് മുംബൈയിലെ നാവിക താവളം ഐ.എൻ.എസ് കുഞ്ഞാലി.\nThe Zamorin's naval chiefs fought Portuguese ships for about a century. In 1600 the Zamorin joined the Portuguese to capture Kunjali IV. The Navy's INS Kunjali carries the name.\n\nകുഞ്ഞാലിയുടെ കഥ സ്കൂളിൽ പഠിച്ചിട്ടുണ്ടോ? 👇\nകോഴിക്കോട്ടെ ആ ചരിത്ര പ്രേമിക്ക് അയച്ചു കൊടുക്കൂ 📩\n\nSources: histories of the Zamorins of Calicut · Indian Navy · Illustrations: animated\n\n#KunjaliMarakkar #Kozhikode #Zamorin #KeralaHistory #UnexploredTruths",
+  "caption_final": "പോർച്ചുഗീസുകാർ പേടിച്ച മലയാളി ⚓\nKunjali Marakkar: the admirals who fought Portugal\n\nപതിനാറാം നൂറ്റാണ്ടിൽ സാമൂതിരിയുടെ കടൽപ്പടയെ നയിച്ച കുഞ്ഞാലി മരയ്ക്കാർമാർ ചെറിയ വേഗമേറിയ വള്ളങ്ങൾ കൊണ്ട് വലിയ പോർച്ചുഗീസ് കപ്പലുകളെ നേരിട്ടു. 1600-ൽ സാമൂതിരിയും പോർച്ചുഗീസുകാരും ചേർന്ന് കുഞ്ഞാലി നാലാമനെ പിടിച്ചു; ഗോവയിൽ വെച്ച് വധിച്ചു. ഇന്ന് മുംബൈയിലെ നാവിക താവളം ഐ.എൻ.എസ് കുഞ്ഞാലി.\nThe Zamorin's naval chiefs fought Portuguese ships for about a century. In 1600 the Zamorin joined the Portuguese to capture Kunjali IV. The Navy's INS Kunjali carries the name.\n\nകുഞ്ഞാലിയുടെ കഥ സ്കൂളിൽ പഠിച്ചിട്ടുണ്ടോ? 👇\nകോഴിക്കോട്ടെ ആ ചരിത്ര പ്രേമിക്ക് അയച്ചു കൊടുക്കൂ 📩\n\nSources: histories of the Zamorins of Calicut · Indian Navy · Illustrations: animated\n\n#KunjaliMarakkar #Kozhikode #Zamorin #KeralaHistory #UnexploredTruths",
+  "theme": "inkwash",
+  "template": "explainer",
+  "opening": {
+    "type": "hero"
+  },
+  "account": "1"
+}

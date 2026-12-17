@@ -1,0 +1,10 @@
+NB.use('inkwash'); const c = makeCanvas(), g = c.getContext('2d');
+const s = NB.sketch(405); s.rect(380, 1120, 320, 220, {w: 8}); s.line(380, 1180, 700, 1180, {w: 5}); const A = s.mark();
+window.renderFrame = function (t) { const D = DURATION; NB.paper(g);
+s.draw(g, t, {parts: [[0, A, 0, D * 0.35]]});
+NB.label(g, 'cadeira', 260, 900, NB.cl((t - D * 0.35) / 0.25), {size: 44});
+NB.label(g, 'mesa', 540, 820, NB.cl((t - D * 0.44999999999999996) / 0.25), {size: 44});
+NB.label(g, 'janela', 820, 900, NB.cl((t - D * 0.55) / 0.25), {size: 44});
+NB.label(g, 'chave', 300, 1000, NB.cl((t - D * 0.65) / 0.25), {size: 44});
+NB.label(g, 'copo', 780, 1010, NB.cl((t - D * 0.75) / 0.25), {size: 44});
+};

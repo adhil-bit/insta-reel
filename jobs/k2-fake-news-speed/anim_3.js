@@ -1,0 +1,10 @@
+NB.use('inkwash'); const c = makeCanvas(), g = c.getContext('2d');
+const s = NB.sketch(807); s.line(160, 1350, 920, 1350, {w: 5}); const A = s.mark();
+window.renderFrame = function (t) { const D = DURATION; NB.paper(g);
+s.draw(g, t, {parts: [[0, A, 0, D * 0.2]]});
+const k = NB.cl((t - D * 0.3) / 0.5); NB.wash(g, [[180,1100],[180 + 700 * k,1100],[180 + 700 * k,1220],[180,1220]], 'rgba(181,40,31,1)', 0.9); NB.wash(g, [[180,900],[180 + 410 * k,900],[180 + 410 * k,1020],[180,1020]], 'rgba(60,110,160,1)', 0.9);
+NB.label(g, 'സത്യം', 280, 860, NB.cl((t - D * 0.3) / 0.25), {size: 42});
+NB.label(g, 'വ്യാജം', 280, 1060, NB.cl((t - D * 0.3) / 0.25), {size: 42});
+NB.note(g, '+70%', 820, 1300, {a: NB.cl((t - D * 0.7) / 0.3), size: 90, col: NB.RED});
+NB.note(g, '2018', 540, 700, {a: NB.cl((t - D * 0.2) / 0.3), size: 80, col: NB.RED});
+};
