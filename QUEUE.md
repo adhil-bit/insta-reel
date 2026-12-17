@@ -102,7 +102,6 @@ _Updated Thu 17 Dec, 01:13 PM IST. Times are approximate: each reel posts within
 - k2-velu-thampi-kundara-v2
 - k2-velu-thampi-kundara-v3
 - kunjali-marakkar
-- portuguese-words-malayalam
 - test-sat-map
 
 ## Recently posted
