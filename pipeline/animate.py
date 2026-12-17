@@ -21,7 +21,8 @@ EXTRA_JS = "".join(f'<script src="{u}"></script>' for u in [
     (config.ROOT / "vendor" / "gsap.min.js").resolve().as_uri(), (config.ROOT / "vendor" / "geo_lines.js").resolve().as_uri(),
     (Path(__file__).resolve().parent / "lib" / "globe3d.js").as_uri(), (Path(__file__).resolve().parent / "lib" / "cartoon.js").as_uri(),
     (Path(__file__).resolve().parent / "lib" / "planet.js").as_uri(),
-    (config.ROOT / "vendor" / "maplibre-gl.js").resolve().as_uri(), (Path(__file__).resolve().parent / "lib" / "vmap.js").as_uri()])   # VMAP: 3D vector maps
+    (config.ROOT / "vendor" / "maplibre-gl.js").resolve().as_uri(), (Path(__file__).resolve().parent / "lib" / "vmap.js").as_uri(),   # VMAP: 3D vector maps
+    (Path(__file__).resolve().parent / "lib" / "ink_plus.js").as_uri()])   # NBX: ink-notebook plus kit (camera, Kerala vocabulary, washes, wipes) on top of NB
 
 
 class AnimationError(Exception):

@@ -14,6 +14,7 @@ from playwright.sync_api import sync_playwright
 from PIL import Image
 
 job, out, D = Path(sys.argv[1]).resolve(), Path(sys.argv[2]).resolve(), 7.0
+TIMES = [float(x) for x in sys.argv[3].split(",")] if len(sys.argv) > 3 else (0.0, 2.0, D * 0.97)   # optional: 3 sample times, e.g. 0.4,2.5,6.5
 script = json.loads((job / "script.json").read_text()) if (job / "script.json").exists() else {}
 files = sorted(job.glob("anim_*.js"), key=lambda f: int(f.stem.split("_")[1]))
 tmp = Path(tempfile.mkdtemp()); tiles = []
@@ -31,7 +32,7 @@ with sync_playwright() as p:
                                   "SCENES": animate.SCENES_JS, "ACCENT": "#c2412d", "DURATION": D, "SEED": 1}
         hp = tmp / "pv.html"; hp.write_text(doc.replace("/*CODE*/", code), encoding="utf-8")
         errs = []; pg.on("pageerror", lambda e: errs.append(str(e))); pg.goto(hp.as_uri()); pg.wait_for_load_state("load"); pg.wait_for_timeout(700)
-        for t in (0.0, 2.0, D * 0.97):
+        for t in TIMES:
             pg.evaluate("t => window.renderFrame(t)", t); pf = tmp / f"t_{f.stem}_{t}.png"; pg.screenshot(path=str(pf)); tiles.append(pf)
         print(f.name, "errors:", errs[:2])
     b.close()

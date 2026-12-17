@@ -341,7 +341,7 @@ def render_pending() -> None:
     def mine(j):   # page-2 jobs (k2-*) only render in an account-2 run, and vice versa
         two = j.parent.name.startswith("k2-") or str(load_json(j, {}).get("account", "")) == "2"
         return two == (config.ACCOUNT == "2")
-    todo = [j for j in job_files if j.parent.name not in done and mine(j)]
+    todo = [j for j in job_files if j.parent.name not in done and mine(j) and not load_json(j, {}).get("demo")]   # "demo": true = design demo, never auto-rendered or queued
     limit = int(os.getenv("RENDER_LIMIT", config.RENDER_LIMIT))
     if limit > 0 and len(todo) > limit:
         print(f"Voicing only the {limit} most urgent reels this run (just-in-time); {len(todo) - limit} wait for the next run.")
@@ -532,7 +532,7 @@ def status_text() -> str:
     pending = sorted([h for h in hist if h["status"] == "pending"], key=lambda h: h.get("priority", 999))
     today = [h for h in posted if h.get("posted", "").startswith(now.strftime("%Y-%m-%d"))]
     known = {h["folder"] for h in hist}
-    waiting = sorted(p.parent.name for p in (config.ROOT / "jobs").glob("*/script.json") if p.parent.name not in known)
+    waiting = sorted(p.parent.name for p in (config.ROOT / "jobs").glob("*/script.json") if p.parent.name not in known and not load_json(p, {}).get("demo"))
     lines = [f"📊 Pipeline status · {now.strftime('%a %d %b, %I:%M %p')} IST",
              f"✅ Posted: {len(posted)} total ({len(today)} today)",
              f"⏳ Ready to post: {len(pending)}"]
@@ -576,7 +576,7 @@ def queue_md() -> None:
     hist = history()
     pending = sorted([h for h in hist if h["status"] == "pending"], key=lambda h: h.get("priority", 999))
     known = {h["folder"] for h in hist}
-    rendering = sorted(p.parent.name for p in (config.ROOT / "jobs").glob("*/script.json") if p.parent.name not in known)
+    rendering = sorted(p.parent.name for p in (config.ROOT / "jobs").glob("*/script.json") if p.parent.name not in known and not load_json(p, {}).get("demo"))
     plan, left = [], list(pending)
     for day in range(21):
         d = now + timedelta(days=day)
