@@ -296,9 +296,12 @@ const NBX = (() => {
     b.push(x, y, h / 300, 0, o.flip ? -1 : 1); const F = (pts, oo = {}) => b.fill(pts, { col, ...oo }), Sx = (pts, oo = {}) => b.curve(pts, { col, ...oo });
     F(ell(lean * 1.3 + (pose === 'slump' ? 8 : 0), -272 + yo + (pose === 'slump' ? 12 : 0), 25, 27, 0, TAU, 18).slice(0, -1), { L: 30 });
     if (woman) F(ell(lean * 1.3 - 24, -262 + yo, 14, 14, 0, TAU, 12).slice(0, -1), { L: 8 });
+    if (o.hat) { F(ell(lean * 1.3, -290 + yo, 46, 9, 0, TAU, 14).slice(0, -1), { L: 8 }); F([[lean * 1.3 - 24, -292 + yo], [lean * 1.3 - 20, -322 + yo], [lean * 1.3 + 20, -322 + yo], [lean * 1.3 + 24, -292 + yo]], { L: 8 }); }
     F([[-30 + lean, -243 + yo], [30 + lean, -243 + yo], [35 + lean * .5, -198 + yo], [27, -150 + yo], [-27, -150 + yo], [-35 + lean * .5, -198 + yo]], { smooth: false, L: 50 });
     if (sit) { const m = [[-28, -90], [28, -92], [86, -86], [90, -14], [56, -14], [50, -58], [-28, -56]]; b.fill(m, { col: 'paper', L: 20 }); b.poly([...m, m[0]], { w: 4.5, col }); b.line(62, -14, 82, -4, { w: 8, col, prof: 'tip' }); }
     else if (woman) { F([[-28, -152], [28, -152], [50, -8], [-50, -8]], { L: 60 }); b.line(-22, -236, 26, -160, { w: 3, col: 'paper', prof: 'flat' }); b.line(-20, -8, -20, 0, { w: 7, col, prof: 'flat' }); b.line(20, -8, 20, 0, { w: 7, col, prof: 'flat' }); }
+    else if (o.kind === 'pants' || o.kind === 'coat') { const sp = (o.stride ?? (pose === 'walk' ? 1 : 0)) * 14; F([[-27, -154], [27, -154], [25 + sp, -6], [5 + sp * .6, -6], [0, -104], [-5 - sp * .5, -6], [-25 - sp, -6]], { L: 40 });
+      b.line(-22 - sp, -3, -2 - sp * .6, -3, { w: 8, col, prof: 'flat' }); b.line(8 + sp * .6, -3, 32 + sp, -3, { w: 8, col, prof: 'flat' }); if (o.kind === 'coat') F([[-31, -162], [31, -162], [42, -66], [-42, -66]], { L: 30 }); }
     else { const sp = (o.stride ?? (pose === 'walk' ? 1 : 0)) * 14, m = [[-28, -152], [28, -152], [33 + sp, -30], [-33 - sp * .6, -30]]; b.fill(m, { col: 'paper', L: 30 }); b.poly([...m, m[0]], { w: 4.5, col }); b.line(6, -148, 12 + sp * .5, -34, { w: 2.6, col, prof: 'flat' });
       b.line(-15 - sp * .5, -30, -17 - sp, 0, { w: 9, col, prof: 'flat' }); b.line(15 + sp * .6, -30, 19 + sp * 1.2, 0, { w: 9, col, prof: 'flat' }); b.line(-17 - sp, 0, -3 - sp, 0, { w: 6, col, prof: 'tip' }); b.line(19 + sp * 1.2, 0, 35 + sp * 1.2, 0, { w: 6, col, prof: 'tip' }); }
     const sh = [28 + lean, -232 + yo], shb = [-28 + lean, -232 + yo], aw = { w: 13, prof: 'root', amp: .8 }; let hand = [34, -125];
@@ -351,10 +354,10 @@ const NBX = (() => {
 
   function coins(b, x, y, s = 1, o = {}) {     // stack of coins, (x, y) = base centre
     b.push(x, y, s); const n = o.n ?? 5; for (let i = 0; i < n; i++) { const yy = -i * 18, dx = (b.R() - .5) * 8; b.fill(ell(dx, yy - 9, 56, 18, 0, TAU, 16).slice(0, -1), { col: o.col ?? '#d9a23a', a: .9, L: 14 }); b.arc(dx, yy - 9, 56, 0, TAU, { w: 4 }, 18); b.arc(dx, yy, 56, .05, PI - .05, { w: 4 }, 18); b.line(dx - 56, yy - 9, dx - 56, yy, { w: 4 }); b.line(dx + 56, yy - 9, dx + 56, yy, { w: 4 }); }
-    b.text('₹', 0, -(n - 1) * 18 - 1, { size: 26, font: 'Inter', weight: '800', L: 8 }); const A = { top: b.pt(0, -n * 18) }; b.pop(); return A; }
+    b.text(o.sym ?? '₹', 0, -(n - 1) * 18 - 1, { size: 26, font: 'Inter', weight: '800', L: 8 }); const A = { top: b.pt(0, -n * 18) }; b.pop(); return A; }
   function notes(b, x, y, s = 1, o = {}) {     // bundle of currency notes, (x, y) = centre
     b.push(x, y, s, o.rot ?? -.08); for (let i = 2; i >= 0; i--) { const d = i * 9; b.fill([[-120 + d, -56 - d], [120 + d, -56 - d], [120 + d, 56 - d], [-120 + d, 56 - d]], { col: i ? '#cfe0c2' : '#dcebd0', L: 24 }); b.rect(-120 + d, -56 - d, 240, 112, { w: 4 }); }
-    b.circle(0, 0, 30, { w: 3.5 }); b.text('₹', 0, 16, { size: 44, font: 'Inter', weight: '800', L: 10 }); b.box(-22, -58, 44, 116, { col: 'accent', a: .8, L: 20 }); b.text('₹', 0, 16, { size: 44, font: 'Inter', weight: '800', col: 'paper', L: 10 });
+    b.circle(0, 0, 30, { w: 3.5 }); b.text(o.sym ?? '₹', 0, 16, { size: 44, font: 'Inter', weight: '800', L: 10 }); b.box(-22, -58, 44, 116, { col: 'accent', a: .8, L: 20 }); b.text(o.sym ?? '₹', 0, 16, { size: 44, font: 'Inter', weight: '800', col: 'paper', L: 10 });
     const A = { centre: b.pt(0, 0) }; b.pop(); return A; }
   function thought(b, x, y, s = 1, o = {}) {   // thought cloud, (x, y) = centre; tail goes down-left (flip for right)
     b.push(x, y, s, 0, o.flip ? -1 : 1); const p = []; for (let i = 0; i < 9; i++) { const a = i / 9 * TAU; p.push([Math.cos(a) * 170 * (1 + .12 * Math.sin(i * 2.6)), Math.sin(a) * 104 * (1 + .14 * Math.cos(i * 3.1))]); }
@@ -362,6 +365,114 @@ const NBX = (() => {
   function qmark(b, x, y, s = 1, o = {}) {     // big brush question mark, (x, y) = centre
     b.push(x, y, s, o.rot ?? 0); b.curve([[-70, -90], [-56, -168], [16, -190], [76, -140], [58, -70], [4, -30], [0, 40]], { w: 26, col: o.col ?? 'accent', prof: 'swell' }); b.disc(2, 110, 20, { col: o.col ?? 'accent', L: 20 }); b.pop(); return b; }
   function moon(b, x, y, r = 90, o = {}) { b.circle(x, y, r, { w: 5, col: o.col ?? 'gray' }); b.arc(x - r * .25, y - r * .2, r * .2, 0, TAU, { w: 2.4, prof: 'flat', col: 'pale' }); b.arc(x + r * .3, y + r * .3, r * .13, 0, TAU, { w: 2.4, prof: 'flat', col: 'pale' }); return b; }
+
+  // ------------------------------------------------------------------ vocabulary 2: history and science (ships, churches, seals, roads, craters)
+  function ship(b, x, y, s = 1, o = {}) {      // old sailing ship (plain sails, no emblem). (x, y) = waterline centre
+    b.push(x, y, s, 0, o.flip ? -1 : 1);
+    b.line(-40, -60, -40, -436, { w: 7, prof: 'flat' }); b.line(96, -60, 96, -352, { w: 6, prof: 'flat' }); b.line(-150, -70, -262, -150, { w: 5, prof: 'tip' });
+    b.line(-40, -430, -236, -132, { w: 2, prof: 'flat', col: 'gray' }); b.line(-40, -430, 180, -120, { w: 2, prof: 'flat', col: 'gray' });
+    const sail = [[-140, -404], [-40, -410], [60, -404], [70, -380], [86, -300], [72, -220], [66, -196], [-40, -190], [-146, -196], [-152, -220], [-166, -300], [-150, -380]]; b.fill(sail, { col: '#f4ecd8', L: 60, smooth: true }); b.loop(sail, { w: 5 }); b.curve([[-150, -300], [-40, -288], [74, -300]], { w: 2.2, prof: 'flat', col: 'gray' });
+    const lat = [[96, -350], [206, -150], [62, -176]]; b.fill(lat, { col: '#f4ecd8', L: 30 }); b.poly([...lat, lat[0]], { w: 4.5 });
+    b.curve([[-40, -434], [-80, -446], [-118, -430]], { w: 6, col: 'accent', prof: 'tip' }); b.box(-56, -196, 32, 14, { L: 8 });
+    b.fill([[-232, -70], [-198, -98], [-150, -62], [118, -62], [166, -124], [240, -130], [216, -40], [170, 8], [-150, 10], [-208, -24]]);
+    b.line(-190, -34, 204, -34, { w: 2.4, col: 'paper', prof: 'flat' }); for (const wx of [176, 200]) b.box(wx, -100, 10, 12, { col: 'paper', L: 4 });
+    const A = { deck: b.pt(0, -62), top: b.pt(-40, -436), stern: b.pt(240, -130) }; b.pop(); return A; }
+
+  function church(b, x, y, s = 1, o = {}) {    // old gabled church front with a side nave; one small cross on the gable. (x, y) = base centre of the front
+    b.push(x, y, s, 0, o.flip ? -1 : 1);
+    if (o.nave !== false) { b.fill([[168, -262], [198, -320], [452, -320], [452, -250], [168, -250]]); b.line(452, -250, 452, 0, { w: 6 }); b.line(170, 0, 470, 0, { w: 6 }); for (const wx of [250, 340]) { b.poly([[wx - 18, -110], [wx - 18, -170], ...ell(wx, -170, 18, 18, PI, TAU, 8), [wx + 18, -110], [wx - 18, -110]], { w: 4 }); } }
+    b.fill([[-170, 0], [-170, -290], [-150, -340], [-100, -350], [-80, -410], [-30, -440], [0, -470], [30, -440], [80, -410], [100, -350], [150, -340], [170, -290], [170, 0]], { col: o.wall ?? '#efe6d2', L: 80 });
+    b.curve([[-170, -290], [-150, -340], [-100, -350], [-80, -410], [-30, -440], [0, -470], [30, -440], [80, -410], [100, -350], [150, -340], [170, -290]], { w: 7 });
+    b.line(-170, 0, -170, -290, { w: 7 }); b.line(170, 0, 170, -290, { w: 7 }); b.line(-178, -290, 178, -290, { w: 5, prof: 'flat' });
+    for (const px of [-170, 170]) { b.box(px - 12, -330, 24, 40, { L: 8 }); b.fill([[px - 14, -330], [px, -356], [px + 14, -330]], { L: 6 }); }
+    b.line(0, -470, 0, -506, { w: 4, prof: 'flat', amp: .5 }); b.line(-11, -493, 11, -493, { w: 4, prof: 'flat', amp: .5 });
+    b.fill([[-44, 0], [-44, -120], ...ell(0, -120, 44, 44, PI, TAU, 10), [44, 0]], { L: 60 }); b.circle(0, -350, 24, { w: 5 });
+    for (const wx of [-104, 104]) { b.poly([[wx - 22, -150], [wx - 22, -226], ...ell(wx, -226, 22, 22, PI, TAU, 8), [wx + 22, -150], [wx - 22, -150]], { w: 4.5 }); b.line(wx, -246, wx, -150, { w: 2.4, prof: 'flat' }); }
+    b.poly([[-200, 0], [-200, 14], [200, 14], [200, 0]], { w: 4 }); b.line(-230, 14, 500, 14, { w: 6 });
+    const A = { door: b.pt(0, -70), top: b.pt(0, -506), base: b.pt(0, 14) }; b.pop(); return A; }
+
+  function tomb(b, x, y, s = 1, o = {}) {      // floor gravestone with a low rail around it. (x, y) = centre of the slab
+    b.push(x, y, s); const slab = [[-200, 46], [150, 46], [200, -46], [-150, -46]];
+    b.fill(slab, { col: o.stone ?? '#cfc5b0', L: 60 }); b.poly([...slab, slab[0]], { w: 6 }); b.poly([[-168, 30], [136, 30], [170, -30], [-136, -30], [-168, 30]], { w: 2.4, prof: 'flat' });
+    for (const [yy, k] of [[-12, .8], [4, .9], [18, .6]]) b.scribble(-110 - yy * .5, yy, 220 * k, { h: 4, w: 2.6 });
+    if (o.rail !== false) { const P = [[-236, 70], [176, 70], [236, -70], [-176, -70]]; for (const [px, py] of [...P, [-30, 70], [30, -70]]) { b.line(px, py, px, py - 74, { w: 6, prof: 'flat', col: '#8a6a2a' }); b.disc(px, py - 80, 8, { col: '#8a6a2a', L: 4 }); }
+      b.poly([[-236, -8], [176, -8], [236, -148], [-176, -148], [-236, -8]], { w: 4.5, prof: 'flat', col: '#8a6a2a' }); }
+    const A = { centre: b.pt(0, 0), front: b.pt(-25, 46) }; b.pop(); return A; }
+
+  // ancient-script signs (generic, drawn fresh: fish, jar, strokes, diamond, wheel, man, arrow, comb, rake, twin strokes)
+  function sign(b, id, x, y, s = 1, o = {}) { b.push(x, y, s); const w = o.w ?? 5, c = o.col ?? null, L = (p, oo = {}) => b.poly(p, { w, col: c, amp: .7, ...oo }), C = (p, oo = {}) => b.curve(p, { w, col: c, amp: .7, ...oo });
+    switch (id % 10) {
+      case 0: C([[-14, 24], [10, 6], [14, -12], [0, -26], [-14, -12], [-10, 6], [14, 24]]); L([[-16, -4], [-4, -8]]); L([[16, -4], [4, -8]]); break;
+      case 1: C([[-14, -22], [-16, 6], [0, 24], [16, 6], [14, -22]]); L([[-20, -22], [20, -22]]); L([[-18, -8], [-26, -14]]); L([[18, -8], [26, -14]]); break;
+      case 2: L([[-12, -22], [-12, 22]]); L([[0, -22], [0, 22]]); L([[12, -22], [12, 22]]); break;
+      case 3: L([[0, -26], [18, 0], [0, 26], [-18, 0], [0, -26]]); L([[0, -10], [0, 10]]); break;
+      case 4: b.circle(0, 0, 20, { w, col: c }); for (let i = 0; i < 3; i++) { const a = i * PI / 3; L([[Math.cos(a) * 20, Math.sin(a) * 20], [-Math.cos(a) * 20, -Math.sin(a) * 20]], { w: w * .6 }); } break;
+      case 5: L([[0, -6], [0, 12]]); L([[0, 12], [-12, 26]]); L([[0, 12], [12, 26]]); L([[-14, -2], [14, -2]]); b.circle(0, -16, 8, { w, col: c }); break;
+      case 6: L([[0, 26], [0, -24]]); L([[-12, -10], [0, -26], [12, -10]]); L([[-10, 14], [10, 14]]); break;
+      case 7: L([[-18, -18], [18, -18]]); for (const xx of [-16, -5, 6, 17]) L([[xx, -18], [xx, 20]]); break;
+      case 8: L([[0, -26], [0, 26]]); L([[-16, -26], [0, -8], [16, -26]]); L([[-16, -6], [0, 12], [16, -6]]); break;
+      default: L([[-8, -22], [-8, -4]]); L([[8, -22], [8, -4]]); C([[-18, 4], [0, 26], [18, 4]]); }
+    b.pop(); return b; }
+  function seal(b, x, y, s = 1, o = {}) {      // square stone seal: a row of signs above an animal. (x, y) = centre. Anchor .signs = sign centres
+    b.push(x, y, s, o.rot ?? 0); const r = 150, body = [];
+    for (const [cx, cy, a0] of [[r - 26, -r + 26, -PI / 2], [r - 26, r - 26, 0], [-r + 26, r - 26, PI / 2], [-r + 26, -r + 26, PI]]) for (let i = 0; i <= 5; i++) { const a = a0 + i / 5 * PI / 2; body.push([cx + Math.cos(a) * 26, cy + Math.sin(a) * 26]); }
+    b.fill(body, { col: o.stone ?? '#e2d5ba', L: 80 }); b.poly([...body, body[0]], { w: 10 }); b.rect(-r + 20, -r + 20, 2 * r - 40, 2 * r - 40, { w: 2.6, prof: 'flat' });
+    const ids = o.signs ?? [0, 2, 1, 7, 3], n = ids.length, pos = []; ids.forEach((id, i) => { const sx = (i - (n - 1) / 2) * (230 / Math.max(4, n)); if (!o.blank) sign(b, id, sx, -84, o.signScale ?? .9, { w: 5.5 }); pos.push(b.pt(sx, -84)); });
+    if (o.animal !== false) { b.fill([[-92, 96], [-96, 30], [-70, 8], [-30, -6], [30, 2], [60, -18], [84, -14], [100, 8], [92, 26], [70, 26], [66, 50], [70, 100], [52, 100], [46, 56], [-40, 56], [-46, 100], [-64, 100], [-66, 60], [-78, 96]], { L: 70 });
+      b.curve([[78, -14], [96, -44], [70, -58]], { w: 6, prof: 'tip' }); b.curve([[-94, 36], [-112, 60], [-106, 84]], { w: 5, prof: 'tip' }); b.disc(84, 4, 3.5, { col: 'paper', L: 2 }); }
+    const A = { signs: pos, centre: b.pt(0, 0), r: r * s }; b.pop(); return A; }
+
+  function mudCity(b, x, y, s = 1, o = {}) {   // ancient brick city: flat-roofed blocks, a raised mound with steps, a covered street drain
+    b.push(x, y, s); const R = b.R;
+    for (const [bx, w, h] of [[-360, 150, 230], [-200, 110, 150], [-80, 130, 190], [60, 100, 130], [170, 140, 170], [318, 90, 120]]) {
+      b.fill([[bx, 0], [bx, -h], [bx + w, -h], [bx + w, 0]], { col: o.wall ?? '#e6d9c0', L: 30 }); b.poly([[bx, 0], [bx, -h], [bx + w, -h], [bx + w, 0]], { w: 6 }); b.line(bx - 8, -h, bx + w + 8, -h, { w: 7, prof: 'flat' });
+      b.box(bx + w * .4, -54, 26, 54, { L: 14 }); for (let k = 0; k < Math.round(h / 60); k++) b.box(bx + 18 + (k % 2) * (w - 50), -h + 30 + k * 50, 12, 20, { L: 4 });
+      for (let k = 0; k < 6; k++) { const px = bx + 8 + R() * (w - 50), py = -h + 14 + R() * (h - 30); b.line(px, py, px + 26, py, { w: 2.2, prof: 'flat', col: 'gray', amp: .5 }); } }
+    for (let i = 0; i < 6; i++) b.line(-356 + i * 9, -230 - i * 0, -356 + i * 9, -230, { w: 1 });
+    b.poly([[-430, 0], [-400, -40], [-380, -40], [-380, 0]], { w: 4 }); for (let i = 1; i < 4; i++) b.line(-430 + i * 12, -i * 10, -380, -i * 10, { w: 2.2, prof: 'flat' });
+    b.line(-470, 0, 450, 0, { w: 6 }); b.line(-440, 26, 430, 26, { w: 4 }); for (let i = 0; i < 18; i++) b.line(-430 + i * 48, 2, -430 + i * 48, 24, { w: 2.4, prof: 'flat', col: 'gray', amp: .4 });
+    const A = { drain: [b.pt(-440, 14), b.pt(430, 14)], top: b.pt(-285, -230) }; b.pop(); return A; }
+
+  function key(b, x, y, s = 1, o = {}) { b.push(x, y, s, o.rot ?? 0); const st2 = { w: o.w ?? 9, col: o.col ?? null, dash: o.dash };
+    b.circle(-90, 0, 40, st2); if (!o.dash) b.circle(-90, 0, 20, { w: 4, col: o.col ?? null }); b.line(-50, 0, 120, 0, st2); b.poly([[76, 0], [76, 40], [96, 40], [96, 0]], st2); b.poly([[120, 0], [120, 30]], st2); b.pop(); return b; }
+  function padlock(b, x, y, s = 1, o = {}) { b.push(x, y, s); b.arc(0, -70, 44, PI, TAU, { w: 13, prof: 'flat' }, 56); b.line(-44, -70, -44, -40, { w: 13, prof: 'flat' }); b.line(44, -70, 44, -40, { w: 13, prof: 'flat' });
+    b.fill([[-72, -44], [72, -44], [76, 60], [-76, 60]]); b.disc(0, -4, 15, { col: 'paper', L: 6 }); b.fill([[-6, 0], [6, 0], [10, 34], [-10, 34]], { col: 'paper', L: 6 }); const A = { centre: b.pt(0, 0) }; b.pop(); return A; }
+  function slab(b, x, y, s = 1, o = {}) {      // inscribed stone with two different scripts (a "two-language stone"); dash: true = never found
+    b.push(x, y, s, o.rot ?? 0); const d = o.dash, out = [[-130, 150], [-150, 20], [-136, -110], [-70, -160], [40, -168], [126, -120], [150, 0], [136, 150]], c = o.col ?? null;
+    if (!d) b.fill(out, { col: '#c9c0ad', L: 60 }); b.poly([...out, out[0]], { w: 6, dash: d ? [10, 14] : null, col: c }); b.line(-140, 0, 144, 0, { w: 3, prof: 'flat', dash: d ? [6, 10] : null, col: c });
+    for (const yy of [-110, -74, -38]) b.scribble(-104 + (yy === -110 ? 30 : 0), yy, 208 - (yy === -110 ? 50 : 0), { h: 7, w: 3, col: c ?? (d ? 'gray' : null) });
+    for (const yy of [42, 80, 118]) { const p2 = []; for (let i = 0; i <= 16; i++) p2.push([-108 + i * 13.5, yy + (i % 4 < 2 ? -8 : 6)]); b.curve(p2, { w: 3, prof: 'flat', amp: .5, col: c ?? (d ? 'gray' : null) }); }
+    const A = { centre: b.pt(0, 0) }; b.pop(); return A; }
+
+  function car(b, x, y, s = 1, o = {}) {       // small car, side view, facing right. (x, y) = ground point between the wheels
+    b.push(x, y, s, o.rot ?? 0, o.flip ? -1 : 1); const col = o.col ?? null;
+    b.fill([[-152, -34], [-152, -72], [-122, -84], [-80, -130], [52, -130], [98, -84], [148, -74], [154, -34]], { col, L: 60 });
+    b.fill([[-68, -120], [-14, -120], [-14, -86], [-100, -86]], { col: 'paper', L: 10 }); b.fill([[-2, -120], [44, -120], [78, -86], [-2, -86]], { col: 'paper', L: 10 });
+    for (const wx of [-92, 94]) { b.disc(wx, -30, 31, { L: 14 }); b.disc(wx, -30, 12, { col: 'paper', L: 4 }); } b.box(136, -70, 14, 12, { col: 'accent', L: 4 });
+    const A = { top: b.pt(-10, -130), front: b.pt(154, -50) }; b.pop(); return A; }
+  function magnet(b, x, y, s = 1, o = {}) {    // horseshoe magnet, poles pointing up (rotate with o.rot). (x, y) = centre of the bend
+    b.push(x, y, s, o.rot ?? 0); const col = o.col ?? null, d = o.dash;
+    if (d) { b.poly([[-92, -120], [-92, 0], ...ell(0, 0, 92, 92, PI, 0, 14), [92, -120], [44, -120], [44, 0], ...ell(0, 0, 44, 44, 0, PI, 10), [-44, -120], [-92, -120]], { w: 5, dash: [10, 12], col }); }
+    else { b.fill([[-92, -80], [-92, 0], ...ell(0, 0, 92, 92, PI, 0, 14), [92, -80], [44, -80], [44, 0], ...ell(0, 0, 44, 44, 0, PI, 10), [-44, -80]], { col, L: 80 }); b.box(-92, -124, 48, 44, { col: 'accent', L: 14 }); b.box(44, -124, 48, 44, { col: '#8d8d8d', L: 14 }); b.rect(-92, -124, 48, 44, { w: 3 }); b.rect(44, -124, 48, 44, { w: 3 }); }
+    const A = { n: b.pt(-68, -124), s: b.pt(68, -124), centre: b.pt(0, -30) }; b.pop(); return A; }
+  function peaks(b, x0, x1, y, o = {}) {       // bare high mountains: jagged ink outline with snow lines
+    const n = o.n ?? 4, h = o.h ?? 260, R = b.R, w = (x1 - x0) / n, pts = [[x0, y]], tops = [];
+    for (let i = 0; i < n; i++) { const px = x0 + w * (i + .35 + R() * .3), ph = h * (.6 + R() * .4); pts.push([x0 + w * i + w * .12, y - ph * .3], [px - w * .12, y - ph * .78], [px, y - ph], [px + w * .14, y - ph * .7], [x0 + w * (i + 1) - w * .08, y - ph * .22 - R() * 20]); tops.push([px, y - ph, ph]); }
+    pts.push([x1, y]); if (o.fill) b.fill(pts, { col: o.fill, a: o.fillA ?? .8, L: 80 }); b.poly(pts, { w: o.w ?? 6, col: o.col ?? null });
+    for (const [px, py, ph] of tops) { b.poly([[px - w * .1, py + ph * .2], [px - w * .03, py + ph * .14], [px + w * .02, py + ph * .24], [px + w * .08, py + ph * .16], [px + w * .12, py + ph * .27]], { w: 3, prof: 'flat', col: o.col ?? 'gray' }); for (let k = 0; k < 3; k++) b.line(px + w * (.05 + k * .05), py + ph * (.42 + k * .12), px + w * (.12 + k * .06), py + ph * (.62 + k * .1), { w: 2.4, prof: 'flat', col: 'gray' }); }
+    return tops; }
+  function crater(b, x, y, s = 1, o = {}) {    // impact crater seen at an angle: rim, inner slope, trees on the rim. Fill the lake with NBX.pool at .lake
+    b.push(x, y, s); const R = b.R, rim = [], n = 30; for (let i = 0; i < n; i++) { const a = i / n * TAU; rim.push([Math.cos(a) * 330 * (1 + .03 * Math.sin(a * 4 + 1)), Math.sin(a) * 122 * (1 + .05 * Math.sin(a * 3))]); }
+    b.fill(rim, { col: o.earth ?? '#d8c6a4', a: .9, L: 80 }); b.loop(rim, { w: 7 }); b.arc(0, -10, 338, PI * 1.08, PI * 1.92, { w: 5 }, 128);
+    for (let i = 0; i < 26; i++) { const a = i / 26 * TAU + R() * .1, c1 = Math.cos(a), s1 = Math.sin(a); b.line(c1 * 318, s1 * 114, c1 * 252, s1 * 88 + 6, { w: 2.6, prof: 'tip', col: 'gray', amp: .6 }); }
+    for (let i = 0; i < 9; i++) { const a = PI * 1.1 + i / 8 * PI * .8, tx = Math.cos(a) * 336, ty = Math.sin(a) * 126 - 8; b.disc(tx, ty - 12, 11 + R() * 6, { col: '#3f5a3a', L: 4 }); b.line(tx, ty, tx, ty - 8, { w: 3, prof: 'flat' }); }
+    const c = b.pt(0, 8), A = { lake: [c[0], c[1], 236 * s, 82 * s], front: b.pt(0, 122), back: b.pt(0, -130) }; b.pop(); return A; }
+  function signboard(b, x, y, s = 1, o = {}) { // road sign on two posts. (x, y) = ground centre
+    b.push(x, y, s, o.rot ?? 0); const w = o.w ?? 200, h = o.h ?? 110, top = -(o.post ?? 250);
+    b.line(-w * .34, 0, -w * .34, top + h, { w: 8, prof: 'flat' }); b.line(w * .34, 0, w * .34, top + h, { w: 8, prof: 'flat' });
+    b.box(-w / 2, top, w, h, { col: o.bg ?? '#f4d35e', L: 30 }); b.rect(-w / 2, top, w, h, { w: 6 });
+    if (o.text) b.text(o.text, 0, top + (o.sub ? h * .46 : h * .64), { size: o.size ?? 34, font: 'Baloo, Noto, Inter', weight: '800', L: 30 }); if (o.sub) b.text(o.sub, 0, top + h * .84, { size: (o.size ?? 34) * .8, font: 'Baloo, Noto, Inter', weight: '800', L: 20 });
+    const A = { centre: b.pt(0, top + h / 2), top: b.pt(0, top) }; b.pop(); return A; }
 
   // ------------------------------------------------------------------ live pieces (drawn every frame; cheap)
   function flame(g, x, y, s = 1, t = 0, o = {}) { const f = 1 + .14 * Math.sin(t * 11) + .07 * Math.sin(t * 17.3), a = o.a ?? 1; if (a <= 0) return; g.save(); g.globalAlpha *= a;
@@ -400,7 +511,7 @@ const NBX = (() => {
     g.strokeStyle = st().ink; g.lineCap = 'round'; g.lineWidth = r * .15; g.beginPath(); g.arc(0, 0, r, 0, TAU); g.stroke(); g.lineWidth = r * .2; g.beginPath(); g.moveTo(Math.cos(rot) * r * 1.08, Math.sin(rot) * r * 1.08); g.lineTo(Math.cos(rot) * r * 2.1, Math.sin(rot) * r * 2.1); g.stroke();
     g.strokeStyle = 'rgba(255,255,255,0.8)'; g.lineWidth = r * .06; g.beginPath(); g.arc(0, 0, r * .74, PI * 1.1, PI * 1.45); g.stroke(); g.restore(); }
   function coin(g, x, y, r, spin = 0, o = {}) { const sx = Math.cos(spin); g.save(); g.translate(x, y); g.globalAlpha *= o.a ?? 1; g.scale(Math.max(.12, Math.abs(sx)), 1); g.fillStyle = o.col ?? '#d9a23a'; g.strokeStyle = st().ink; g.lineWidth = Math.max(3, r * .12); g.beginPath(); g.arc(0, 0, r, 0, TAU); g.fill(); g.stroke();
-    if (Math.abs(sx) > .3) { g.fillStyle = st().ink; g.font = `800 ${r * 1.1}px Inter`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('₹', 0, r * .06); } g.restore(); }
+    if (Math.abs(sx) > .3) { g.fillStyle = st().ink; g.font = `800 ${r * 1.1}px Inter`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(o.sym ?? '₹', 0, r * .06); } g.restore(); }
   function pulse(g, x, y, r, t, o = {}) { const n = o.n ?? 3, a = o.a ?? 1; if (a <= 0) return; g.save(); g.strokeStyle = colOf(o.col ?? 'accent'); for (let i = 0; i < n; i++) { const ph = (t * (o.speed ?? .7) + i / n) % 1; g.globalAlpha = a * (1 - ph) * .8; g.lineWidth = (o.w ?? 6) * (1 - ph * .6); g.beginPath(); g.ellipse(x, y, r * (.25 + ph * .75), r * (.25 + ph * .75) * (o.squash ?? 1), 0, 0, TAU); g.stroke(); } g.restore(); }
   function eyes(g, x, y, s = 1, t = 0, o = {}) {    // a pair of eyes in the dark; they blink
     const a = o.a ?? 1; if (a <= 0) return; const bl = Math.pow(Math.max(0, Math.sin(t * 1.9 + (o.phase ?? 0))), 40), open = 1 - bl; g.save(); g.globalAlpha *= a; for (const sx of [-1, 1]) { g.fillStyle = o.col ?? '#f3e2a8'; g.beginPath(); g.ellipse(x + sx * 20 * s, y, 11 * s, 7 * s * open + .5, sx * -.2, 0, TAU); g.fill(); g.fillStyle = '#111'; g.beginPath(); g.ellipse(x + sx * 20 * s + Math.sin(t * .8) * 2 * s, y, 3 * s, 6 * s * open, 0, 0, TAU); g.fill(); } g.restore(); }
@@ -423,6 +534,24 @@ const NBX = (() => {
       else { g.strokeStyle = 'rgba(40,36,32,0.5)'; g.lineWidth = 6; g.lineCap = 'round'; const rows = h > 80 ? 2 : 1; for (let r = 0; r < rows; r++) { g.beginPath(); g.moveTo(20, h / 2 + (r - (rows - 1) / 2) * 24); g.lineTo(q.w - 20 - r * 40, h / 2 + (r - (rows - 1) / 2) * 24); g.stroke(); } }
       g.restore(); } }
   function rain(g, t, o = {}) { const R = rng(o.seed ?? 4), n = o.n ?? 60, a = o.a ?? 1; if (a <= 0) return; g.save(); g.strokeStyle = colOf(o.col ?? 'gray'); g.lineWidth = 2.5; g.lineCap = 'round'; for (let i = 0; i < n; i++) { const v = .6 + R() * .8, x = (R() * (W + 300) - t * 150 * v) % (W + 300), y = (R() * (H + 100) + t * 1000 * v) % (H + 100) - 50; g.globalAlpha = a * (.2 + .3 * v); g.beginPath(); g.moveTo((x + W + 300) % (W + 300) - 100, y); g.lineTo((x + W + 300) % (W + 300) - 112, y + 44 * v); g.stroke(); } g.restore(); }
+
+  const mixCol = (c1, c2, u) => `rgb(${Math.round(mix(c1[0], c2[0], u))},${Math.round(mix(c1[1], c2[1], u))},${Math.round(mix(c1[2], c2[2], u))})`;   // c = [r, g, b]
+  function pool(g, x, y, rx, ry, col, a = 1, t = 0, o = {}) {   // a body of water seen from above at an angle; colour can change every frame
+    if (a <= 0) return; g.save(); g.globalAlpha *= a; g.fillStyle = col; g.beginPath(); for (let i = 0; i <= 36; i++) { const an = i / 36 * TAU, k = 1 + .035 * Math.sin(an * 5 + (o.seed ?? 1)) + .02 * Math.sin(an * 9); i ? g.lineTo(x + Math.cos(an) * rx * k, y + Math.sin(an) * ry * k) : g.moveTo(x + rx * k, y); } g.fill();
+    g.strokeStyle = 'rgba(255,255,255,0.5)'; g.lineWidth = 3; g.lineCap = 'round'; for (let i = 0; i < (o.glints ?? 5); i++) { const px = x + Math.sin(i * 2.4 + 1) * rx * .6 + Math.sin(t * .5 + i) * 14, py = y + Math.cos(i * 1.7) * ry * .55, l = 30 + (i * 17 % 30); g.globalAlpha = a * (.35 + .35 * Math.sin(t * 1.6 + i * 2)); g.beginPath(); g.moveTo(px - l / 2, py); g.quadraticCurveTo(px, py - 5, px + l / 2, py); g.stroke(); }
+    g.restore(); }
+  function meteor(g, x, y, ang, s = 1, t = 0, a = 1) {          // burning rock with a tail streaming back along ang
+    if (a <= 0) return; g.save(); g.globalAlpha *= a; g.translate(x, y); g.rotate(ang); const L = 300 * s * (1 + .06 * Math.sin(t * 23));
+    for (const [col, w, l] of [['rgba(240,170,60,0.35)', 46, 1], [st().accent, 26, .72], ['#f0aa3c', 14, .5]]) { g.fillStyle = col; g.beginPath(); g.moveTo(0, -w * s / 2); g.lineTo(-L * l, (Math.sin(t * 17 + w) * 5) * s); g.lineTo(0, w * s / 2); g.fill(); }
+    g.fillStyle = st().ink; g.beginPath(); for (let i = 0; i <= 10; i++) { const an = i / 10 * TAU, r = 24 * s * (1 + .18 * Math.sin(i * 2.3)); i ? g.lineTo(Math.cos(an) * r, Math.sin(an) * r) : g.moveTo(r, 0); } g.fill(); g.restore(); }
+  function microbes(g, cx, cy, r, t, n = 14, o = {}) {          // rod-shaped microbes drifting inside a circle of radius r
+    const R = rng(o.seed ?? 8); g.save(); g.lineCap = 'round'; for (let i = 0; i < n; i++) { const a0 = R() * TAU, d = Math.sqrt(R()) * r * .82, sp = .2 + R() * .5, ph = R() * TAU, len = (o.len ?? 34) * (.7 + R() * .6);
+      const x = cx + Math.cos(a0 + t * sp * .25) * d + Math.sin(t * 1.3 + ph) * 8, y = cy + Math.sin(a0 + t * sp * .25) * d + Math.cos(t * 1.1 + ph) * 8, an = ph + t * sp, grow = cl((o.grow ?? 1) * n - i);
+      if (grow <= 0) continue; g.globalAlpha = (o.a ?? 1) * grow; g.strokeStyle = o.col ?? '#d9677f'; g.lineWidth = (o.w ?? 15) * (.7 + .3 * grow); g.beginPath(); g.moveTo(x - Math.cos(an) * len / 2, y - Math.sin(an) * len / 2); g.lineTo(x + Math.cos(an) * len / 2, y + Math.sin(an) * len / 2); g.stroke();
+      g.strokeStyle = 'rgba(255,255,255,0.45)'; g.lineWidth = 3; g.beginPath(); g.moveTo(x - Math.cos(an) * len * .3, y - Math.sin(an) * len * .3 - 3); g.lineTo(x + Math.cos(an) * len * .1, y + Math.sin(an) * len * .1 - 3); g.stroke(); }
+    g.restore(); }
+  function fieldLines(g, x, y, s, t, a = 1, o = {}) {           // pulsing dashed arcs above a magnet's poles
+    if (a <= 0) return; g.save(); g.strokeStyle = colOf(o.col ?? 'accent'); g.lineWidth = 4; g.setLineDash([10, 12]); g.lineDashOffset = -t * 40; for (let i = 0; i < 3; i++) { g.globalAlpha = a * (.75 - i * .2); g.beginPath(); g.ellipse(x, y, 68 * s, (70 + i * 62) * s, 0, PI, TAU); g.stroke(); } g.setLineDash([]); g.restore(); }
 
   // ------------------------------------------------------------------ overlay marks: emphasis, numbers, labels (screen space)
   function roll(g, text, x, y, p, o = {}) {         // odometer: digits spin and settle left to right. p 0 -> 1
@@ -450,7 +579,7 @@ const NBX = (() => {
     if (p <= 0) return 0; const size = o.size ?? 56; g.save(); g.font = `${o.weight ?? ''} ${size}px ${o.font ?? 'Chilanka, Hand'}`; g.textAlign = 'left'; const w = g.measureText(text).width, x0 = o.align === 'left' ? x : o.align === 'right' ? x - w : x - w / 2; y = cl(y, SAFE.y0 - 60, SAFE.y1);
     g.beginPath(); g.rect(x0 - 10, y - size * 1.2, (w + 20) * eio(cl(p)), size * 1.7); g.clip(); g.fillStyle = colOf(o.col ?? null); g.fillText(text, x0, y); g.restore(); return w; }
   function tag(g, text, x, y, a, o = {}) {          // paper label that stays inside the safe band; optional leader line to o.to
-    if (a <= 0) return; const yy = cl(y, SAFE.y0 + 10, SAFE.y1 - 40), xx = cl(x, SAFE.x0 + 120, SAFE.x1 - 120);
+    if (a <= 0) return; const yy = o.free ? y : cl(y, SAFE.y0 + 10, SAFE.y1 - 40), xx = o.free ? x : cl(x, SAFE.x0 + 120, SAFE.x1 - 120);   // free: true = local coordinates (inside a moved or rotated group), no clamping
     if (o.to) { g.save(); g.globalAlpha = a; g.strokeStyle = colOf(o.lineCol ?? null); g.lineWidth = 3.5; g.setLineDash([3, 11]); g.lineCap = 'round'; g.beginPath(); g.moveTo(xx, yy); g.lineTo(mix(xx, o.to[0], a), mix(yy, o.to[1], a)); g.stroke(); g.setLineDash([]); g.fillStyle = colOf(o.lineCol ?? null); g.beginPath(); g.arc(o.to[0], o.to[1], 7 * a, 0, TAU); g.fill(); g.restore(); }
     NB.label(g, text, xx, yy - (1 - a) * 14, a, { size: o.size ?? 46, rot: o.rot ?? -.025, bg: o.bg, col: o.col, font: o.font, weight: o.weight }); }
   function kicker(g, text, x, y, a, o = {}) { if (a <= 0) return; g.save(); g.globalAlpha = a; g.font = `800 ${o.size ?? 28}px Inter`; g.textAlign = 'center'; g.fillStyle = colOf(o.col ?? 'accent'); g.fillText(text.toUpperCase().split('').join('\u200a'), x, cl(y, SAFE.y0 - 70, SAFE.y1)); g.restore(); }
@@ -461,6 +590,7 @@ const NBX = (() => {
   function guides(g) { g.save(); g.strokeStyle = 'rgba(0,120,255,0.6)'; g.lineWidth = 3; g.setLineDash([12, 10]); g.strokeRect(SAFE.x0, SAFE.y0, SAFE.x1 - SAFE.x0, SAFE.y1 - SAFE.y0); g.fillStyle = 'rgba(255,0,0,0.08)'; g.fillRect(0, 0, W, 384); g.fillRect(0, 1440, W, 480); g.restore(); }
 
   return { SAFE, cl, mix, eio, eout, back, rng, builder, now, paintAll, scene, wipe,
+    ship, church, tomb, crater, sign, seal, mudCity, key, padlock, slab, car, magnet, peaks, signboard, mixCol, pool, meteor, microbes, fieldLines,
     ground, house, palm, boat, fort, bungalow, teaShop, teaGlass, lantern, oilLamp, tunnel, doorFrame, scroll, ola, person, crowd, brain, ticket, phone, coins, notes, thought, qmark, moon,
     flame, steam, birds, water, ripples, footprints, doorLeaf, magnifier, coin, pulse, eyes, burst, splat, beam, bubbles, rain,
     roll, hilite, underline, ring, cross, arrow, write, tag, kicker, stamp, ticks, guides };

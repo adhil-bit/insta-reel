@@ -63,6 +63,13 @@ height; `crowd` (rows of heads and shoulders, grey for the back row).
 **Mind, money, media**: `brain` (anchors: reward, front, back), `ticket` (generic, no real branding),
 `phone` + `bubbles` (chat, typing dots), `coins`, `notes`, `coin` (spinning), `thought`, `qmark`.
 
+**History and science** (added with the first four real reels): `ship` (plain sails), `church` (one small
+cross on the gable, nothing larger), `tomb` (floor stone with rail), `seal` + `sign` (generic ancient signs),
+`mudCity`, `key`, `padlock`, `slab` (two-script stone; `dash: true` = never found), `car`, `magnet`, `peaks`,
+`signboard`, `crater`; live: `pool` (water whose colour changes with t), `meteor`, `microbes`, `fieldLines`;
+`person` also takes `kind: 'pants' | 'coat'` and `hat: true`. `tag(..., { free: true })` skips the safe-band
+clamp when the label is drawn inside a moved or rotated group.
+
 **Live pieces** (drawn every frame, cheap): `flame`, `steam`, `birds` (`bat: true`), `water`, `ripples`,
 `rain`, `footprints`, `magnifier`, `pulse`, `eyes`, `burst`, `splat`, `beam`.
 
@@ -153,6 +160,24 @@ No per-pixel JavaScript. Finished ink, washes, ridges and the night tone are cac
   `python main.py render jobs/demo-nbx-mystery` still works when asked for by name.
 - To write the next real reel in this style: copy the `anim_N.js` of the recipe you need from a demo job,
   change coordinates and text, run `python3 tools/preview.py jobs/<slug> /tmp/sheet.jpg`.
+
+## 8b. First real reels in NBX (branch `nbx-mystery`)
+
+| Job | Sheet (t = 0, 2.8, 6.4 s) |
+|---|---|
+| `jobs/indus-script-unread` | `docs/design-previews/indus-script-unread.jpg` |
+| `jobs/vasco-empty-grave-kochi` | `docs/design-previews/vasco-empty-grave-kochi.jpg` |
+| `jobs/lonar-pink-lake` | `docs/design-previews/lonar-pink-lake.jpg` |
+| `jobs/magnetic-hill-ladakh` | `docs/design-previews/magnetic-hill-ladakh.jpg` |
+
+Ink wipe: used once per reel only, 0.13 s, on the cut into the "ഇത് അറിയാമോ?" scene; every other cut is plain.
+New recipes that came out of these: **Colour Flood** (a `pool` changes colour from one shore, Lonar 0 and 2),
+**Impact** (meteor, shake, the crater is brushed in where it hit, Lonar 1), **Process Cut-away** (a level, a
+colour and a count all driven by t, then reversed, Lonar 4), **True Level** (show what the eye sees, draw a
+red level line, swing the whole picture to its real tilt, Magnetic Hill 3), **Carried Away** (an object
+leaves on an arc, a dashed outline stays, Vasco 4).
+
+Do not name a scene variable `W` or `H`: the cinematic pass shares the scene's scope and needs the frame size.
 
 ## 9. Not done, worth doing next
 
