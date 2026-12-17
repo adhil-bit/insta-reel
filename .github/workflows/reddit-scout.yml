@@ -5,6 +5,7 @@ on:
       mode: {description: "scout | inspect", default: "scout"}
       page: {description: "1 (unexplored.truths) | 2 (kathayum.sathyangalum) | mystery (mystery-only searches)", default: "1"}
       skip: {description: "skip the first N queries (resume)", default: "0"}
+      window: {description: "postedWithin: blank = alternate daily | this-month | this-year", default: ""}
   schedule:
     - cron: "30 1 * * *"   # 07:00 IST daily
 jobs:
@@ -18,7 +19,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Run
-        env: {MONID_API_KEY: "${{ secrets.MONID_API_KEY }}", MAX_CALLS: "30", PAGE: "${{ matrix.page }}", SKIP: "${{ inputs.skip || '0' }}"}
+        env: {MONID_API_KEY: "${{ secrets.MONID_API_KEY }}", MAX_CALLS: "30", PAGE: "${{ matrix.page }}", SKIP: "${{ inputs.skip || '0' }}", WINDOW: "${{ inputs.window || '' }}"}
         run: |
           if [ "${{ inputs.mode }}" = "inspect" ]; then python3 tools/reddit_scout.py --inspect; else python3 tools/reddit_scout.py; fi
       - name: Commit
