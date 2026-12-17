@@ -108,12 +108,12 @@
     "post_on": "2099-01-01"
   },
   {
-    "title": "The day Lonar lake turned pink",
-    "category": "HISTORY",
+    "title": "Lonar: the meteor lake that turned pink",
+    "category": "SPACE",
     "folder": "lonar-pink-lake",
-    "status": "pending",
-    "voice": "Despina",
-    "created": "2026-12-17T09:21",
+    "status": "dropped",
+    "voice": "Puck",
+    "created": "2026-10-26T07:13",
     "priority": 14,
     "post_on": "2099-01-01"
   },
@@ -1933,5 +1933,14 @@
     "voice": "Zephyr",
     "post_on": "2099-01-01",
     "created": "2026-12-17T08:34"
+  },
+  {
+    "title": "Vasco da Gama's empty grave in Kochi",
+    "category": "HISTORY",
+    "folder": "vasco-empty-grave-kochi",
+    "status": "pending",
+    "voice": "Despina",
+    "post_on": "2099-01-01",
+    "created": "2026-12-17T09:22"
   }
 ]

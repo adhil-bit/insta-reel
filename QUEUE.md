@@ -112,7 +112,6 @@ _Updated Thu 17 Dec, 02:52 PM IST. Times are approximate: each reel posts within
 - k2-velu-thampi-kundara-v3
 - magnetic-hill-ladakh
 - test-sat-map
-- vasco-empty-grave-kochi
 
 ## Recently posted
 
