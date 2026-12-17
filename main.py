@@ -102,8 +102,18 @@ def build_reel(topic: dict, script: dict, folder: Path, codes: list[str] | None 
                 provider = "edge"; script["_voice_fallback"] = True
             else:
                 print(f"  one-take recording couldn't be split ({str(e)[:100]}); recording line by line with {voice['name']}")
-                for i, s in enumerate(scenes):
-                    media.generate_voice(s["voiceover"], work / f"voice_{i}.mp3", voice["id"], provider="gemini")
+                try:
+                    for i, s in enumerate(scenes):
+                        media.generate_voice(s["voiceover"], work / f"voice_{i}.mp3", voice["id"], provider="gemini")
+                except Exception as e2:
+                    if not ("daily" in str(e2).lower() or "limit" in str(e2).lower() or "quota" in str(e2).lower()):
+                        raise
+                    # Owner's rule: a voice limit never stops a reel (Midhun + narration.txt).
+                    print("  Gemini voice limit hit while recording line by line; building with Microsoft Midhun (narration.txt attached)")
+                    voice = dict(config.EDGE_VOICE_POOL[0], provider="edge")
+                    for i, s in enumerate(scenes):
+                        media.generate_voice(s["voiceover"], work / f"voice_{i}.mp3", voice["id"], provider="edge")
+                    provider = "edge"; script["_voice_fallback"] = True
     else:
         for i, s in enumerate(scenes):
             if i == 0 and provider == "elevenlabs":
