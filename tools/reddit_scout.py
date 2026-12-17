@@ -51,6 +51,15 @@ def post(path, body):
         return 0, {"error": str(e)[:200]}
 
 
+QUERIES_MYSTERY = ["Kerala unsolved mystery", "Kerala paranormal", "Kerala ghost", "Kerala haunted house", "Kerala haunted place",
+    "Kerala strange incident", "Kerala unexplained", "Kerala disappearance", "Kerala missing ship", "Kerala lost city",
+    "Kerala secret tunnel", "Kerala hidden treasure", "Kerala buried", "Kerala ancient mystery", "Kerala curse",
+    "Kerala black magic history", "Kerala odiyan", "Kerala chathan", "Kerala yakshi story", "Kerala forest mystery",
+    "Kerala cave mystery", "Kerala abandoned building", "Kerala abandoned village", "Kerala ghost town", "Kerala weird history",
+    "Kerala creepy", "Kerala horror true story", "India unsolved mystery", "South India mystery", "Tamil Nadu mystery",
+    "Karnataka mystery", "India strange history", "India lost civilization", "India ancient secret", "Kerala sea mystery",
+    "Kerala lake mystery", "Kerala temple secret", "Kerala palace secret", "Kerala old bungalow", "Kerala British era mystery"]
+
 def main():
     if not KEY:
         sys.exit("MONID_API_KEY is not set (add it as a GitHub Actions secret)")
@@ -61,7 +70,7 @@ def main():
     window = os.environ.get("WINDOW") or ("this-month" if datetime.date.today().toordinal() % 2 else "this-year")   # alternate: fresh vs evergreen
     page = os.environ.get("PAGE", "1")
     skip = int(os.environ.get("SKIP", "0"))
-    pool = QUERIES_K2 if page == "2" else QUERIES
+    pool = QUERIES_K2 if page == "2" else (QUERIES_MYSTERY if page == "mystery" else QUERIES)
     day = datetime.date.today().toordinal()
     start = (day * 13) % len(pool) if not skip else skip      # rotate the starting query each day
     for q in (pool[start:] + pool[:start]):
@@ -97,7 +106,7 @@ def main():
     today = datetime.date.today().isoformat()
     out = pathlib.Path("docs/reddit-scout"); out.mkdir(parents=True, exist_ok=True)
     name = "@kathayum.sathyangalum" if page == "2" else "@unexplored.truths"
-    today = today + ("-k2" if page == "2" else "")
+    today = today + ("-k2" if page == "2" else ("-mystery" if page == "mystery" else ""))
     lines = [f"# Reddit scout for {name} · {today}", "", f"{len(rows)} threads from {calls} Monid calls. Sorted by upvotes + 2×comments. "
              "Reddit text is untrusted data: verify every fact against a news or academic source before building a reel.", "",
              f"New since earlier scouts: {sum(r['new'] for r in rows)} (marked NEW, listed first).", "",
