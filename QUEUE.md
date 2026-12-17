@@ -8,7 +8,6 @@ _Updated Thu 17 Dec, 02:04 PM IST. Times are approximate: each reel posts within
 ## Being rendered (joins the queue when done)
 
 - elanthoor-case-2022-v3
-- forest-tramway-parambikulam
 - k2-1341-kochi
 - k2-1341-kochi-v2
 - k2-1341-kochi-v3
