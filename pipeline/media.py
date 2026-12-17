@@ -145,10 +145,10 @@ def gemini_narration(lines: list[str], outs: list[Path], voice_name: str) -> lis
     joined = "\n\n".join(f"{l.strip()} ..." for l in lines)
     full = outs[0].parent / "narration_full.mp3"
     _gemini_voice(joined, full, voice_name)
-    return split_narration(full, outs)
+    return split_narration(full, outs, texts=lines)
 
 
-def split_narration(full: Path, outs: list[Path], cuts: list[float] | None = None) -> list[Path]:
+def split_narration(full: Path, outs: list[Path], cuts: list[float] | None = None, texts: list[str] | None = None) -> list[Path]:
     """Cut one recording of all lines (hook + scenes) at its longest pauses (or at the given
     cut times in seconds, one per line boundary), one clip per line."""
     import re, subprocess
@@ -163,11 +163,28 @@ def split_narration(full: Path, outs: list[Path], cuts: list[float] | None = Non
                            capture_output=True, text=True).stderr
     starts = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", probe)]
     ends = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", probe)]
+    total = float(re.search(r"Duration: (\d+):(\d+):([\d.]+)", probe).group(3)) + 60 * float(re.search(r"Duration: (\d+):(\d+):", probe).group(2))
+    if texts and len(texts) == len(lines):
+        # Pick, for each line boundary, the pause nearest where that line should end (by text length).
+        # The plain "longest pauses" rule can pick a dramatic pause inside a line ("സത്യം: ...") and
+        # shift every later scene, so the pictures run ahead of the voice.
+        probe2 = subprocess.run(["ffmpeg", "-i", str(full), "-af", "silencedetect=noise=-38dB:d=0.25", "-f", "null", "-"],
+                                capture_output=True, text=True).stderr
+        cand = list(zip([float(x) for x in re.findall(r"silence_start: ([\d.]+)", probe2)],
+                        [float(x) for x in re.findall(r"silence_end: ([\d.]+)", probe2)]))
+        w = [max(1, len(t)) for t in texts]; tot = sum(w); gaps = []; prev = 0.0; acc = 0
+        for k in range(len(lines) - 1):
+            acc += w[k]; want = total * acc / tot
+            left = [g for g in cand if (g[0] + g[1]) / 2 > prev + 0.6 and g not in gaps]
+            if not left: break
+            g = min(left, key=lambda g: abs((g[0] + g[1]) / 2 - want) - 1.5 * (g[1] - g[0]))
+            gaps.append(g); prev = (g[0] + g[1]) / 2
+        if len(gaps) == len(lines) - 1:
+            return _cut(full, outs, [0.0] + [(a + b) / 2 for a, b in gaps] + [total])
     gaps = sorted(zip(starts, ends), key=lambda g: g[1] - g[0], reverse=True)[:len(lines) - 1]
     if len(gaps) < len(lines) - 1:
         raise RuntimeError(f"could not find the pauses between lines ({len(gaps)} of {len(lines) - 1})")
     gaps.sort()
-    total = float(re.search(r"Duration: (\d+):(\d+):([\d.]+)", probe).group(3)) + 60 * float(re.search(r"Duration: (\d+):(\d+):", probe).group(2))
     cuts = [0.0] + [(a + b) / 2 for a, b in gaps] + [total]
     return _cut(full, outs, cuts)
 

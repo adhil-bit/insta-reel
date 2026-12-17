@@ -1,0 +1,114 @@
+{
+  "priority": 0,
+  "post_on": "2099-01-01",
+  "category": "PSYCHOLOGY",
+  "english_sub": "FAKE NEWS SPEED",
+  "series": "സത്യം #29",
+  "topic": {
+    "title": "വ്യാജ വാർത്ത വേഗം ഓടുന്നത് എന്തുകൊണ്ട്?",
+    "category": "PSYCHOLOGY",
+    "angle": "Story: a forwarded 'ban from tomorrow' message flies through family WhatsApp groups; the correction does not. Truth: Vosoughi, Roy & Aral (2018, Science) studied ~126,000 stories on Twitter: false news was 70% more likely to be retweeted; novelty drives it; humans, not bots, spread it.",
+    "key_facts": [
+      "Vosoughi, Roy & Aral (2018, Science): ~126,000 rumor cascades on Twitter 2006–2017; falsehood was 70% more likely to be retweeted than truth.",
+      "False news was more novel and evoked surprise/disgust; bots spread true and false at similar rates, so humans drove the difference."
+    ],
+    "sources": []
+  },
+  "headline": [
+    "വ്യാജ വാർത്ത",
+    "വേഗം ഓടും"
+  ],
+  "accent_words": [
+    "വേഗം"
+  ],
+  "thumbnail_ml": "സത്യത്തേക്കാൾ വേഗം ഓടുന്ന വ്യാജം",
+  "thumbnail_accent": [
+    "വേഗം"
+  ],
+  "cover_visual": "",
+  "hook_voiceover": "ഫാമിലി ഗ്രൂപ്പിൽ ഒരു മെസ്സേജ്. നാളെ മുതൽ നിരോധനം. എല്ലാവർക്കും ഫോർവേഡ് ചെയ്യൂ. പത്ത് മിനിറ്റിൽ അമ്പത് ഗ്രൂപ്പുകളിൽ.",
+  "scenes": [
+    {
+      "voiceover": "അമ്മാവൻ ഫോർവേഡ് ചെയ്തു. ആന്റി ഫോർവേഡ് ചെയ്തു. ആരും ചോദിച്ചില്ല: ഇത് സത്യമാണോ?",
+      "caption": "ആരും ചോദിച്ചില്ല",
+      "highlight": "ചോദിച്ചില്ല",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "പിറ്റേന്ന് തിരുത്ത് വന്നു: അത് വ്യാജം. പക്ഷേ ആ തിരുത്ത് ആരും ഫോർവേഡ് ചെയ്തില്ല.",
+      "caption": "തിരുത്ത് ആരും അയച്ചില്ല",
+      "highlight": "തിരുത്ത്",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "സത്യം: 2018-ൽ എം.ഐ.ടി ഗവേഷകർ ട്വിറ്ററിലെ ഒരു ലക്ഷത്തിലധികം വാർത്തകൾ പഠിച്ചു. സത്യത്തേക്കാൾ എഴുപത് ശതമാനം കൂടുതൽ ഷെയർ ആയത് വ്യാജ വാർത്ത.",
+      "caption": "വ്യാജം: 70% കൂടുതൽ",
+      "highlight": "70%",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "കാരണം പുതുമയും ഞെട്ടലും. ആദ്യം പറയുന്നവനാകാൻ നമുക്ക് ആഗ്രഹം. റോബോട്ടുകളല്ല, മനുഷ്യരാണ് അത് പരത്തുന്നത്.",
+      "caption": "പരത്തുന്നത് നമ്മൾ",
+      "highlight": "നമ്മൾ",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "ഫോർവേഡ് ചെയ്യും മുമ്പ് ഒന്ന് നിൽക്കൂ. ഈ വീഡിയോ ഫാമിലി ഗ്രൂപ്പിലേക്ക് അയക്കൂ.",
+      "caption": "ഫാമിലി ഗ്രൂപ്പിലേക്ക്",
+      "highlight": "ഫാമിലി",
+      "kicker": "",
+      "labels": []
+    }
+  ],
+  "search_ml": [
+    "വ്യാജ വാർത്ത",
+    "ഫോർവേഡ് മെസ്സേജ്",
+    "ഫാമിലി ഗ്രൂപ്പ്"
+  ],
+  "hashtags": [
+    "KathayumSathyangalum",
+    "FakeNews",
+    "WhatsApp",
+    "Psychology",
+    "MalayalamReels"
+  ],
+  "fact_check": [
+    "Vosoughi, Roy & Aral 2018 Science: ~126,000 cascades, 70% more likely retweeted, humans not bots.",
+    "No real rumour, party or group named."
+  ],
+  "sound_plan": {
+    "drone": "A",
+    "layers": [
+      {
+        "type": "gong",
+        "clip": 3,
+        "at": 0.3,
+        "f": 147
+      }
+    ]
+  },
+  "reach": {
+    "relatable": "every family WhatsApp group",
+    "emotion": "recognition + humour",
+    "useful": "pause before forwarding",
+    "identity": "the uncle who forwards everything",
+    "question": "ഫാമിലി ഗ്രൂപ്പിലേക്ക്",
+    "curiosity": "why the correction never spreads",
+    "score": 8
+  },
+  "instagram_caption": "സത്യത്തേക്കാൾ വേഗം ഓടുന്ന വ്യാജം 📲\n\nനാളെ മുതൽ നിരോധനം, എല്ലാവർക്കും ഫോർവേഡ് ചെയ്യൂ. പത്ത് മിനിറ്റിൽ അമ്പത് ഗ്രൂപ്പുകളിൽ. പിറ്റേന്ന് തിരുത്ത് വന്നു; അത് ആരും അയച്ചില്ല.\n\nസത്യം: 2018-ൽ MIT ഗവേഷകർ (Vosoughi, Roy & Aral, Science) ട്വിറ്ററിലെ ഏകദേശം 1,26,000 വാർത്തകൾ പഠിച്ചു. വ്യാജ വാർത്ത റീട്വീറ്റ് ആകാനുള്ള സാധ്യത സത്യത്തേക്കാൾ 70% കൂടുതൽ. കാരണം പുതുമയും ഞെട്ടലും; അത് പരത്തുന്നത് റോബോട്ടുകളല്ല, മനുഷ്യരാണ്.\n\nഫോർവേഡ് ചെയ്യും മുമ്പ് നിങ്ങൾ ചെക്ക് ചെയ്യാറുണ്ടോ? 👇\nഎല്ലാം ഫോർവേഡ് ചെയ്യുന്ന ആ ഫാമിലി ഗ്രൂപ്പിലേക്ക് അയക്കൂ 📩\n\nSources: Vosoughi, Roy & Aral (2018), Science · Illustrations: animated\n\n#KathayumSathyangalum #FakeNews #WhatsApp #Psychology #MalayalamReels",
+  "caption_final": "സത്യത്തേക്കാൾ വേഗം ഓടുന്ന വ്യാജം 📲\n\nനാളെ മുതൽ നിരോധനം, എല്ലാവർക്കും ഫോർവേഡ് ചെയ്യൂ. പത്ത് മിനിറ്റിൽ അമ്പത് ഗ്രൂപ്പുകളിൽ. പിറ്റേന്ന് തിരുത്ത് വന്നു; അത് ആരും അയച്ചില്ല.\n\nസത്യം: 2018-ൽ MIT ഗവേഷകർ (Vosoughi, Roy & Aral, Science) ട്വിറ്ററിലെ ഏകദേശം 1,26,000 വാർത്തകൾ പഠിച്ചു. വ്യാജ വാർത്ത റീട്വീറ്റ് ആകാനുള്ള സാധ്യത സത്യത്തേക്കാൾ 70% കൂടുതൽ. കാരണം പുതുമയും ഞെട്ടലും; അത് പരത്തുന്നത് റോബോട്ടുകളല്ല, മനുഷ്യരാണ്.\n\nഫോർവേഡ് ചെയ്യും മുമ്പ് നിങ്ങൾ ചെക്ക് ചെയ്യാറുണ്ടോ? 👇\nഎല്ലാം ഫോർവേഡ് ചെയ്യുന്ന ആ ഫാമിലി ഗ്രൂപ്പിലേക്ക് അയക്കൂ 📩\n\nSources: Vosoughi, Roy & Aral (2018), Science · Illustrations: animated\n\n#KathayumSathyangalum #FakeNews #WhatsApp #Psychology #MalayalamReels",
+  "style": "naadu",
+  "twist_scene": 3,
+  "theme": "inkwash",
+  "template": "explainer",
+  "opening": {
+    "type": "hero"
+  },
+  "account": "2",
+  "voice_provider": "auto"
+}

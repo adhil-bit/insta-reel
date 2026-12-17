@@ -1,0 +1,10 @@
+NB.use('inkwash'); const c = makeCanvas(), g = c.getContext('2d');
+const s = NB.sketch(407); s.line(140, 700, 140, 1400, {w: 4}); const A = s.mark();
+window.renderFrame = function (t) { const D = DURATION; NB.paper(g);
+s.draw(g, t, {parts: [[0, A, 0, D * 0.2]]});
+NB.label(g, 'കസേര  =  cadeira', 540, 760, NB.cl((t - D * 0.15) / 0.25), {size: 50});
+NB.label(g, 'മേശ  =  mesa', 540, 890, NB.cl((t - D * 0.25) / 0.25), {size: 50});
+NB.label(g, 'ജനാല  =  janela', 540, 1020, NB.cl((t - D * 0.35) / 0.25), {size: 50});
+NB.label(g, 'അലമാര  =  armário', 540, 1150, NB.cl((t - D * 0.45000000000000007) / 0.25), {size: 50});
+NB.label(g, 'ചാവി  =  chave', 540, 1280, NB.cl((t - D * 0.55) / 0.25), {size: 50});
+};
