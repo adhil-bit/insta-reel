@@ -182,3 +182,16 @@ Skip: crime-alert, sex/relationship, party-politics and drug-statistics threads 
 - **Fake online "Kerala lottery" sites** (scam thread, 3 subs): follow-up to the near-miss reel; authority and urgency tricks; report at 1930. No site names.
 - **Abroad-job scams** (Estonia job thread): sunk cost and hope; check the recruiting agency is registered (eMigrate).
 - **"The good, bad and ugly of abroad life"** (2 threads): loneliness abroad, the Gulf/West homesick brain.
+
+## 17 Dec mystery scout (mystery + mystery2 lists, 45 searches, this year)
+### @unexplored.truths: mystery picks, ranked
+1. **Rome went broke buying our pepper.** Pliny complained that India drained Rome of about 50 million sesterces a year (TIL, 23.6K upvotes). Tie-in: Roman coin hoards found in Kerala. VERIFY Pliny's figure (Natural History 6.26 / 12.41).
+2. **Kuldhara: the village that emptied overnight** (Rajasthan, c. 1825 legend). Legend versus what historians say (water and taxes). No caste angle.
+3. **The temples the 2004 tsunami uncovered at Mahabalipuram.** The sea pulled back and showed stone structures; later underwater surveys (NIO/ASI). Use this, not the disputed "Gulf of Khambhat city".
+4. **The $17 billion galleon:** the San José, sunk in 1708, first objects recovered by Colombia (2.8K upvotes).
+5. **The TV hijack nobody solved:** the Max Headroom broadcast intrusion, Chicago, 1987.
+6. **The man who bought an island for £8,000 and planted 16,000 trees:** Brendon Grimshaw, Moyenne Island, Seychelles (6.4K upvotes). VERIFY the figures.
+7. **A 101-year-old time capsule everyone forgot** (9.1K upvotes). What people buried, and what they expected.
+8. **Kerala's matrilineal inheritance** (marumakkathayam): why property passed through women (TIL thread on Kerala wills).
+9. **There is another Kochi:** Kōchi city in Japan (fun fact, short reel).
+Skip: Lavasa (politics and litigation), stone temple car and Mahapurana thread (religious), crime cases, film and TV threads.
