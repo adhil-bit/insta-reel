@@ -1,0 +1,20 @@
+// recipe "Postcard Pan": slow sideways pan over 4 parallax layers; things keep moving after the brush stops (palms, boat, water, birds).
+NB.use('inkwash'); const c = makeCanvas(), g = c.getContext('2d'), D = DURATION, cl = NBX.cl;
+const S = NBX.scene({ seed: 12, wipeIn: true, wipeOut: true });
+S.cam([[0, 450, 1010, 1.05], [D, 640, 1000, 1.1]]);
+const sky = S.layer(0.15), far = S.layer(0.45), mid = S.layer(1), near = S.layer(1.75);
+sky.wash({ e: [800, 700, 120, 120] }, NB.GOLD, 0.6, { t0: 0, dur: 0.8 });
+sky.live((g, t) => NBX.birds(g, t, { n: 4, y: 640, speed: 34 }));
+far.ridge(1020, 120, 'rgba(70,100,80,0.30)', { seed: 8 });
+far.wash({ r: [600, 900, 330, 120] }, NB.BROWN, 0.3, { t0: 0.5, dur: 1 });
+far.ink(0.2, 1.3, b => NBX.fort(b, 760, 1030, 0.5, { blocks: 9 }), { pen: false });
+far.live((g, t) => NBX.tag(g, 'പഴയ കോട്ട', 850, 790, cl((t - D * 0.5) / 0.3), { to: [800, 905], size: 44 }));
+mid.wash({ r: [-260, 1285, 1700, 190] }, NB.BLUE, 0.34, { t0: 0.3, dur: 1.2, blur: 22 });
+mid.wash({ e: [330, 1180, 250, 90] }, NB.GREEN, 0.25, { t0: 0.8, dur: 1 });
+mid.ink(0.3, 1.7, b => { NBX.house(b, 330, 1250, 0.92); NBX.ground(b, -220, 1320, 1256, { tufts: 10 }); });
+mid.ink(1.0, 1.9, b => NBX.palm(b, 640, 1256, 0.84, { lean: 50, flip: true }), { pivot: [640, 1256], sway: 0.014, pen: false });
+mid.ink(1.2, 2.0, b => NBX.palm(b, 60, 1256, 0.7, { lean: 70, flip: true }), { pivot: [60, 1256], sway: 0.016, phase: 1.7, pen: false });
+mid.live((g, t) => { NBX.water(g, -200, 1300, 1300, 1440, t, { n: 26, a: cl(t / 1.2) }); NBX.ripples(g, 760 + 30 * Math.sin(t * 0.27 + 1), 1408, 300, t, { a: cl((t - 2) / 0.6) }); });
+mid.ink(1.5, 2.4, b => NBX.boat(b, 760, 1392, 0.78, { man: true }), { pivot: [760, 1392], bob: 5, drift: 30, sway: 0.012, hz: 0.45, phase: 1 });
+near.ink(0.2, 1.2, b => NBX.palm(b, -60, 1640, 1.7, { lean: 170 }), { pivot: [-60, 1640], sway: 0.02, phase: 3, pen: false });
+window.renderFrame = function (t) { S.render(g, t, (g, t) => { NBX.ticks(g, 1, 6, t); }); };

@@ -92,3 +92,9 @@ window.renderFrame = t => { const rise = ease.inOut(clamp((t / DURATION - 0.45) 
 ## 5. Sound
 The music bed adds a deep boom at frame 1 and a soft pulse; narration carries the story. Keep the
 hook spoken within the first second; no silent intro.
+
+## 6. Ink notebook plus (`NBX`, `pipeline/lib/ink_plus.js`)
+For ink-notebook reels (`"theme": "inkwash"`) build scenes with `NBX` on top of `NB`: paper camera with parallax
+layers, Kerala places and people drawn as ink silhouettes, washes, idle motion after the brush stops, ink wipes,
+number roll and safe-band labels. Plan, rules and the 11 scene recipes: `docs/design-plan-fable.md`.
+Copy a scene from `jobs/demo-nbx-mystery` (page 1) or `jobs/demo-nbx-psych` (page 2) and adapt it.

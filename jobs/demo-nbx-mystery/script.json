@@ -1,0 +1,100 @@
+{
+  "priority": 999,
+  "post_on": "2099-01-01",
+  "category": "MYSTERY",
+  "english_sub": "THE DOOR UNDER THE FORT",
+  "series": "",
+  "topic": {
+    "title": "കോട്ടയ്ക്കടിയിലെ വാതിൽ (ഡെമോ)",
+    "category": "MYSTERY",
+    "angle": "DEMO placeholder: an invented local legend about a sealed door and a tunnel under a coastal fort, used only to show the NBX scene designs. Not a real place, not for posting.",
+    "key_facts": [
+      "Placeholder story: no real fort, person or record is referred to."
+    ],
+    "sources": []
+  },
+  "headline": [
+    "കോട്ടയ്ക്കടിയിലെ",
+    "വാതിൽ"
+  ],
+  "accent_words": [
+    "വാതിൽ"
+  ],
+  "thumbnail_ml": "കോട്ടയ്ക്കടിയിലെ വാതിൽ",
+  "thumbnail_accent": [
+    "വാതിൽ"
+  ],
+  "cover_visual": "",
+  "hook_voiceover": "കോട്ടയ്ക്കടിയിൽ ഒരു വാതിൽ. നൂറ്റാണ്ടുകളായി ആരും തുറന്നിട്ടില്ല. അതിനപ്പുറം എന്താണെന്ന് നിങ്ങൾക്കറിയാമോ?",
+  "scenes": [
+    {
+      "voiceover": "കടലിനോട് ചേർന്ന ഒരു പഴയ കോട്ട. ചുറ്റും തെങ്ങുകൾ, വള്ളങ്ങൾ, ശാന്തമായ ഒരു ഗ്രാമം.",
+      "caption": "കടലോരത്തെ കോട്ട",
+      "highlight": "കോട്ട",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "ഒരു രാത്രി കാവൽക്കാരൻ ഒരു ശബ്ദം കേട്ടു. പഴയ വാതിൽ പാതി തുറന്നു കിടക്കുന്നു. അകത്തേക്ക് കാൽപ്പാടുകൾ.",
+      "caption": "പാതി തുറന്ന വാതിൽ",
+      "highlight": "വാതിൽ",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "താഴെ ഒരു തുരങ്കം. നാട്ടുകാർ പറയുന്നത് ഇത് കടൽ വരെ നീളുമെന്നാണ്. മുന്നൂറ് മീറ്റർ.",
+      "caption": "കടൽ വരെ ഒരു തുരങ്കം",
+      "highlight": "തുരങ്കം",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "പക്ഷേ പഴയ രേഖകളിൽ ഇങ്ങനെയൊരു തുരങ്കമില്ല. ഒരു വരി പോലും ഇല്ല.",
+      "caption": "രേഖകളിൽ ഇല്ല",
+      "highlight": "ഇല്ല",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "നിങ്ങളുടെ നാട്ടിലും ഇങ്ങനെയൊരു കഥയുണ്ടോ? കമന്റിൽ പറയൂ.",
+      "caption": "നിങ്ങളുടെ നാട്ടിലോ?",
+      "highlight": "നാട്ടിലോ",
+      "kicker": "",
+      "labels": []
+    }
+  ],
+  "search_ml": [
+    "ഡെമോ"
+  ],
+  "hashtags": [
+    "Demo"
+  ],
+  "fact_check": [
+    "DEMO: invented placeholder legend for the NBX design demo. Not for posting."
+  ],
+  "sound_plan": {
+    "drone": "A",
+    "layers": [
+      {
+        "type": "gong",
+        "clip": 3,
+        "at": 0.3,
+        "f": 147
+      }
+    ]
+  },
+  "reach": {
+    "score": 0,
+    "question": "നിങ്ങളുടെ നാട്ടിലോ?"
+  },
+  "instagram_caption": "DEMO: NBX design demo. Not for posting.",
+  "caption_final": "DEMO: NBX design demo. Not for posting.",
+  "theme": "inkwash",
+  "template": "explainer",
+  "opening": {
+    "type": "hero"
+  },
+  "account": "1",
+  "demo": true,
+  "twist_scene": 2
+}

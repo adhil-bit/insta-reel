@@ -1,0 +1,118 @@
+{
+  "priority": 999,
+  "post_on": "2099-01-01",
+  "category": "PSYCHOLOGY",
+  "english_sub": "NEAR-MISS EFFECT",
+  "series": "സത്യം #0 (ഡെമോ)",
+  "topic": {
+    "title": "ഒരു അക്കം മാറി: നിയർ-മിസ് ഇഫക്ട്",
+    "category": "PSYCHOLOGY",
+    "angle": "Story: a man misses the first prize by one digit and buys two tickets next day. Truth: near-miss effect (Clark et al., 2009, Neuron): near-misses activate reward-related brain areas and raise the urge to play, though in a lottery every number has the same chance.",
+    "key_facts": [
+      "Clark, Lawrence, Astley-Jones & Gray (2009, Neuron): near-misses recruited reward-related brain circuitry (ventral striatum, insula) and increased desire to play.",
+      "In a lottery draw every ticket number has the same probability; 'close' numbers are not closer to winning.",
+      "Kerala started India's first state lottery in 1967."
+    ],
+    "sources": []
+  },
+  "headline": [
+    "ഒരു അക്കം",
+    "മാറി"
+  ],
+  "accent_words": [
+    "അക്കം"
+  ],
+  "thumbnail_ml": "ഒരു അക്കത്തിന് പോയ ഒന്നാം സമ്മാനം",
+  "thumbnail_accent": [
+    "ഒരു"
+  ],
+  "cover_visual": "",
+  "hook_voiceover": "ഒരു അക്കം. ഒരേ ഒരു അക്കം മാറി. ഒന്നാം സമ്മാനം കയ്യിൽ നിന്ന് പോയി. അടുത്ത ദിവസം അയാൾ എന്ത് ചെയ്തു?",
+  "scenes": [
+    {
+      "voiceover": "രാജു ചേട്ടൻ. എല്ലാ ആഴ്ചയും ഒരു ടിക്കറ്റ്. ഇന്ന് റിസൾട്ട് വരുന്ന ദിവസം.",
+      "caption": "റിസൾട്ട് ദിവസം",
+      "highlight": "റിസൾട്ട്",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "ഒന്നാം സമ്മാനം: അയാളുടെ നമ്പറിൽ നിന്ന് ഒരു അക്കം മാത്രം വ്യത്യാസം. ഇത്തവണ തൊട്ടടുത്ത് എത്തി! പിറ്റേന്ന് അയാൾ രണ്ട് ടിക്കറ്റ് എടുത്തു.",
+      "caption": "തൊട്ടടുത്ത് എത്തി!",
+      "highlight": "തൊട്ടടുത്ത്",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "സത്യം: ഇതിന്റെ പേര് നിയർ-മിസ് ഇഫക്ട്. 2009-ലെ ഒരു പഠനം: ജയത്തിന് തൊട്ടടുത്തുള്ള തോൽവി, തലച്ചോറിലെ ജയത്തിന്റെ ഭാഗങ്ങളെ ഉണർത്തുന്നു. വീണ്ടും കളിക്കാനുള്ള ആഗ്രഹം കൂടുന്നു.",
+      "caption": "നിയർ-മിസ് ഇഫക്ട്",
+      "highlight": "നിയർ-മിസ്",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "പക്ഷേ ലോട്ടറിയിൽ തൊട്ടടുത്ത് എന്നൊന്നില്ല. ഓരോ നമ്പറിനും ഒരേ സാധ്യത. ഒരക്കം മാറിയാലും എല്ലാം മാറിയാലും തോൽവി തോൽവി തന്നെ.",
+      "caption": "ഓരോ നമ്പറിനും ഒരേ സാധ്യത",
+      "highlight": "ഒരേ",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "ഒരു അക്കത്തിന് സമ്മാനം പോയ അനുഭവം നിങ്ങൾക്കുണ്ടോ? കമന്റിൽ പറയൂ.",
+      "caption": "നിങ്ങൾക്കുണ്ടോ?",
+      "highlight": "നിങ്ങൾക്കുണ്ടോ",
+      "kicker": "",
+      "labels": []
+    }
+  ],
+  "search_ml": [
+    "ലോട്ടറി സൈക്കോളജി",
+    "നിയർ മിസ്",
+    "കേരള ലോട്ടറി"
+  ],
+  "hashtags": [
+    "KathayumSathyangalum",
+    "NearMiss",
+    "Psychology",
+    "KeralaLottery",
+    "MalayalamReels"
+  ],
+  "fact_check": [
+    "DEMO: NBX design demo adapted from k2-lottery-near-miss-v2. Not for posting.",
+    "Clark et al. 2009 Neuron: near-miss reward activity and desire to play.",
+    "Kerala state lottery 1967 (caption).",
+    "Fictional character; no real winner or agent named; no gambling encouragement."
+  ],
+  "sound_plan": {
+    "drone": "A",
+    "layers": [
+      {
+        "type": "gong",
+        "clip": 3,
+        "at": 0.3,
+        "f": 147
+      }
+    ]
+  },
+  "reach": {
+    "relatable": "every Kerala household knows a ticket buyer",
+    "emotion": "surprise",
+    "useful": "why 'so close' is a trap",
+    "identity": "the friend who buys every week",
+    "question": "ഒരക്കത്തിന് പോയിട്ടുണ്ടോ?",
+    "curiosity": "what he did next",
+    "score": 8
+  },
+  "instagram_caption": "ഒരു അക്കം മാറി, ഒന്നാം സമ്മാനം പോയി 🎟️\n\nഒരു അക്കത്തിന്റെ വ്യത്യാസത്തിൽ ഒന്നാം സമ്മാനം പോയപ്പോൾ രാജു ചേട്ടൻ കരുതി: ഇത്തവണ തൊട്ടടുത്ത് എത്തി. പിറ്റേന്ന് രണ്ട് ടിക്കറ്റ്.\n\nസത്യം: നിയർ-മിസ് ഇഫക്ട് (Clark et al., 2009). ജയത്തിന് തൊട്ടടുത്തുള്ള തോൽവി തലച്ചോറിലെ ജയത്തിന്റെ ഭാഗങ്ങളെ ഉണർത്തുന്നു; വീണ്ടും കളിക്കാനുള്ള ആഗ്രഹം കൂട്ടുന്നു. പക്ഷേ ലോട്ടറിയിൽ ഓരോ നമ്പറിനും ഒരേ സാധ്യതയാണ്; തൊട്ടടുത്ത് എന്നൊന്നില്ല. (1967-ൽ ഇന്ത്യയിലെ ആദ്യ സംസ്ഥാന ലോട്ടറി തുടങ്ങിയത് കേരളമാണ്.)\n\nഒരു അക്കത്തിന് സമ്മാനം പോയ അനുഭവം ഉണ്ടോ? 👇\nഎല്ലാ ആഴ്ചയും ടിക്കറ്റ് എടുക്കുന്ന ആ സുഹൃത്തിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: Clark et al. (2009), Neuron · Kerala State Lotteries · Illustrations: animated\n\n#KathayumSathyangalum #NearMiss #Psychology #KeralaLottery #MalayalamReels",
+  "caption_final": "ഒരു അക്കം മാറി, ഒന്നാം സമ്മാനം പോയി 🎟️\n\nഒരു അക്കത്തിന്റെ വ്യത്യാസത്തിൽ ഒന്നാം സമ്മാനം പോയപ്പോൾ രാജു ചേട്ടൻ കരുതി: ഇത്തവണ തൊട്ടടുത്ത് എത്തി. പിറ്റേന്ന് രണ്ട് ടിക്കറ്റ്.\n\nസത്യം: നിയർ-മിസ് ഇഫക്ട് (Clark et al., 2009). ജയത്തിന് തൊട്ടടുത്തുള്ള തോൽവി തലച്ചോറിലെ ജയത്തിന്റെ ഭാഗങ്ങളെ ഉണർത്തുന്നു; വീണ്ടും കളിക്കാനുള്ള ആഗ്രഹം കൂട്ടുന്നു. പക്ഷേ ലോട്ടറിയിൽ ഓരോ നമ്പറിനും ഒരേ സാധ്യതയാണ്; തൊട്ടടുത്ത് എന്നൊന്നില്ല. (1967-ൽ ഇന്ത്യയിലെ ആദ്യ സംസ്ഥാന ലോട്ടറി തുടങ്ങിയത് കേരളമാണ്.)\n\nഒരു അക്കത്തിന് സമ്മാനം പോയ അനുഭവം ഉണ്ടോ? 👇\nഎല്ലാ ആഴ്ചയും ടിക്കറ്റ് എടുക്കുന്ന ആ സുഹൃത്തിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: Clark et al. (2009), Neuron · Kerala State Lotteries · Illustrations: animated\n\n#KathayumSathyangalum #NearMiss #Psychology #KeralaLottery #MalayalamReels",
+  "style": "naadu",
+  "twist_scene": 3,
+  "theme": "inkwash",
+  "template": "explainer",
+  "opening": {
+    "type": "hero"
+  },
+  "account": "2",
+  "voice_provider": "auto",
+  "demo": true
+}
