@@ -1,6 +1,6 @@
 # Posting queue
 
-_Updated Wed 16 Dec, 05:02 PM IST. Times are approximate: each reel posts within about an hour of its slot._
+_Updated Thu 17 Dec, 07:02 AM IST. Times are approximate: each reel posts within about an hour of its slot._
 
 | # | Expected slot (IST) | Reel | Voice |
 |---|---|---|---|
@@ -183,6 +183,7 @@ _Updated Wed 16 Dec, 05:02 PM IST. Times are approximate: each reel posts within
 
 | Reel | Posted (UTC) |
 |---|---|
+| ഇത് ഞാൻ തന്നെ: ബാർണം ഇഫക്ട് | 2026-12-17T01:32 |
 | എല്ലാവരും സമ്മതിച്ചുപോയ ചെലവുകൾ | 2026-12-16T01:33 |
 | പഠിച്ചവരും വിടാത്ത അന്ധവിശ്വാസങ്ങൾ | 2026-12-15T01:33 |
 | ദേജാ വു: ആദ്യമായി വന്ന സ്ഥലം, പക്ഷേ മുൻപ് കണ്ടതുപോലെ | 2026-12-11T01:34 |
@@ -192,4 +193,3 @@ _Updated Wed 16 Dec, 05:02 PM IST. Times are approximate: each reel posts within
 | ഒടിയൻ: ഇരുട്ടിലെ രൂപങ്ങൾ | 2026-12-08T08:41 |
 | ഗഫൂർ കാ ദോസ്ത്: 1987ലെ ഡയലോഗ് ഇന്നും ചിരിപ്പിക്കുന്നത് | 2026-12-10T01:33 |
 | കാണാത്ത ഫേസ്ബുക്ക് സുഹൃത്ത് | 2026-12-05T01:32 |
-| പ്രവാസിയുടെ ലീവ് | 2026-12-07T01:32 |
