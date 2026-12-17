@@ -174,3 +174,11 @@ Skip: crime-alert, sex/relationship, party-politics and drug-statistics threads 
 - **Chit funds: trap or tool?** Present bias; no company names.
 - Vastu "debunk": careful, tradition topic; only if framed gently.
 - Skip: Tamil vs Malayali threads (regional tension).
+
+## 17 Dec scout
+### @unexplored.truths
+- **Malayalam word origins, part 2** (3 new threads: where "എന്ത്", "കളി", "തെയ്യം" come from). Natural follow-up to the Portuguese-words reel (Tue 22). VERIFY each etymology (Gundert dictionary).
+### @kathayum.sathyangalum
+- **Fake online "Kerala lottery" sites** (scam thread, 3 subs): follow-up to the near-miss reel; authority and urgency tricks; report at 1930. No site names.
+- **Abroad-job scams** (Estonia job thread): sunk cost and hope; check the recruiting agency is registered (eMigrate).
+- **"The good, bad and ugly of abroad life"** (2 threads): loneliness abroad, the Gulf/West homesick brain.
