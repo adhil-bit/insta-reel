@@ -81,7 +81,6 @@ _Updated Thu 17 Dec, 02:17 PM IST. Times are approximate: each reel posts within
 - janmi-kudiyan
 - jatinga-birds
 - k2-fake-lottery-win
-- k2-habit-loop-phone
 - k2-kalluvathukkal-facebook-v3
 - k2-overthinking-ok
 - kalabhra-missing-300-years
