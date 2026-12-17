@@ -1,6 +1,6 @@
 # Posting queue
 
-_Updated Thu 17 Dec, 01:14 PM IST. Times are approximate: each reel posts within about an hour of its slot._
+_Updated Thu 17 Dec, 01:24 PM IST. Times are approximate: each reel posts within about an hour of its slot._
 
 | # | Expected slot (IST) | Reel | Voice |
 |---|---|---|---|
@@ -37,6 +37,7 @@ _Updated Thu 17 Dec, 01:14 PM IST. Times are approximate: each reel posts within
 - k2-exam-testing-effect
 - k2-exam-testing-effect-v2
 - k2-fake-news-speed
+- k2-fake-news-speed-v2
 - k2-flood-99-v2
 - k2-gafoor-ka-dost
 - k2-gafoor-ka-dost-v2
@@ -59,7 +60,9 @@ _Updated Thu 17 Dec, 01:14 PM IST. Times are approximate: each reel posts within
 - k2-kunjali-naadu-v2
 - k2-kunjali-naadu-v3
 - k2-loan-app-blackmail
+- k2-loan-app-blackmail-v2
 - k2-lottery-near-miss
+- k2-lottery-near-miss-v2
 - k2-malayali-habits
 - k2-malayali-habits-ink
 - k2-malayali-habits-ink-v2
@@ -80,6 +83,7 @@ _Updated Thu 17 Dec, 01:14 PM IST. Times are approximate: each reel posts within
 - k2-romancham-ideomotor
 - k2-romancham-ideomotor-v2
 - k2-rosy-retrospection
+- k2-rosy-retrospection-v2
 - k2-sleep-paralysis
 - k2-spotlight-effect
 - k2-sunk-cost-legal-scams
@@ -101,6 +105,10 @@ _Updated Thu 17 Dec, 01:14 PM IST. Times are approximate: each reel posts within
 - k2-velu-thampi-kundara
 - k2-velu-thampi-kundara-v2
 - k2-velu-thampi-kundara-v3
+- kannur-fort-four-flags-v2
+- kunjali-marakkar-v2
+- portuguese-words-malayalam-v2
+- surangam-water-tunnels-v2
 - test-sat-map
 
 ## Recently posted
