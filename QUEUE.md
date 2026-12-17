@@ -1,6 +1,6 @@
 # Posting queue
 
-_Updated Thu 17 Dec, 02:53 PM IST. Times are approximate: each reel posts within about an hour of its slot._
+_Updated Thu 17 Dec, 02:54 PM IST. Times are approximate: each reel posts within about an hour of its slot._
 
 | # | Expected slot (IST) | Reel | Voice |
 |---|---|---|---|
@@ -8,7 +8,6 @@ _Updated Thu 17 Dec, 02:53 PM IST. Times are approximate: each reel posts within
 ## Being rendered (joins the queue when done)
 
 - elanthoor-case-2022-v3
-- indus-script-unread
 - k2-1341-kochi
 - k2-1341-kochi-v2
 - k2-1341-kochi-v3
