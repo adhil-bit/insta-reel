@@ -1,0 +1,142 @@
+{
+  "priority": 0,
+  "post_on": "2099-01-01",
+  "template": "explainer",
+  "style": "naadu",
+  "account": "2",
+  "category": "SCIENCE",
+  "english_sub": "OCCAM'S RAZOR",
+  "opening": {
+    "type": "none"
+  },
+  "design": "planet",
+  "topic": {
+    "title": "കേരളത്തിലെ ചുവന്ന മഴ, 2001",
+    "category": "SCIENCE",
+    "angle": "Red rain in Kerala 2001: alien-cell theory went global; the government-commissioned study found spores of the alga Trentepohlia. Truth: Occam's razor.",
+    "key_facts": [
+      "From July 2001, red rain fell in Kottayam and Idukki districts.",
+      "A hypothesis of extraterrestrial cells from a meteor drew worldwide attention.",
+      "The CESS/TBGRI study (2001) attributed the colour to spores of the lichen-forming alga Trentepohlia found on local trees."
+    ],
+    "sources": [
+      "CESS & TBGRI report, 2001",
+      "News reports"
+    ]
+  },
+  "planet": {
+    "km": 50,
+    "tex": 6144,
+    "ex": 1.15,
+    "center": {
+      "q": "Changanassery, Kerala",
+      "lat": 9.4447,
+      "lon": 76.541
+    },
+    "pins": [
+      {
+        "en": "CHANGANASSERY",
+        "q": "Changanassery, Kerala",
+        "lat": 9.4447,
+        "lon": 76.541
+      },
+      {
+        "en": "KOTTAYAM",
+        "q": "Kottayam, Kerala",
+        "lat": 9.5916,
+        "lon": 76.5222
+      }
+    ]
+  },
+  "headline": [
+    "ചുവന്ന",
+    "മഴ"
+  ],
+  "accent_words": [
+    "ചുവന്ന"
+  ],
+  "thumbnail_ml": "2001-ൽ കേരളത്തിൽ ചുവന്ന മഴ",
+  "thumbnail_accent": [
+    "ചുവന്ന"
+  ],
+  "cover_visual": "",
+  "series": "സത്യം #20",
+  "twist_scene": 3,
+  "hook_voiceover": "2001-ൽ കേരളത്തിൽ ചുവന്ന മഴ പെയ്തു. ചിലർ പറഞ്ഞു, അത് അന്യഗ്രഹ ജീവികളാണെന്ന്.",
+  "scenes": [
+    {
+      "voiceover": "ജൂലൈ 2001. കോട്ടയത്തും ഇടുക്കിയിലും ആളുകൾ കണ്ടു: രക്തം പോലെ ചുവന്ന മഴവെള്ളം. തുണികൾക്ക് പിങ്ക് നിറം.",
+      "caption": "ചുവന്ന മഴ",
+      "highlight": "ചുവന്ന",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "ഒരു സിദ്ധാന്തം വന്നു: ഉൽക്കയിൽ നിന്നുള്ള അന്യഗ്രഹ കോശങ്ങൾ. ലോകം മുഴുവൻ ആ വാർത്ത പടർന്നു.",
+      "caption": "അന്യഗ്രഹ കോശങ്ങൾ?",
+      "highlight": "അന്യഗ്രഹ",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "പക്ഷേ സർക്കാർ നിയോഗിച്ച പഠനം കണ്ടെത്തിയത്: ട്രെന്റെപോളിയ എന്ന ആൽഗയുടെ സ്പോറുകൾ. നാട്ടിലെ മരങ്ങളിൽ തന്നെ വളരുന്നവ.",
+      "caption": "ആൽഗയുടെ സ്പോറുകൾ",
+      "highlight": "ആൽഗയുടെ",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "സത്യം: ഓക്കാമിന്റെ കത്തി. അത്ഭുതകരമായ ഉത്തരം മനസ്സ് ആദ്യം പിടിക്കും. പക്ഷേ ലളിതമായ ഉത്തരം പലപ്പോഴും ശരിയായിരിക്കും.",
+      "caption": "ലളിതമായ ഉത്തരം",
+      "highlight": "ലളിതമായ",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "നിങ്ങൾ ആദ്യം കേട്ടപ്പോൾ ഏത് വിശ്വസിച്ചു? അന്യഗ്രഹമോ, ആൽഗയോ?",
+      "caption": "ഏത് വിശ്വസിച്ചു?",
+      "highlight": "ഏത്",
+      "kicker": "",
+      "labels": []
+    }
+  ],
+  "search_ml": [
+    "ചുവന്ന മഴ",
+    "കേരളം 2001",
+    "ഏലിയൻ മഴ"
+  ],
+  "hashtags": [
+    "KathayumSathyangalum",
+    "RedRain",
+    "KeralaScience",
+    "OccamsRazor",
+    "MalayalamReels"
+  ],
+  "fact_check": [
+    "Start month July 2001, districts Kottayam/Idukki: CESS-TBGRI report.",
+    "Alien hypothesis described as 'a theory', no names."
+  ],
+  "sound_plan": {
+    "drone": "A",
+    "layers": [
+      {
+        "type": "gong",
+        "clip": 3,
+        "at": 0.3,
+        "f": 147
+      }
+    ]
+  },
+  "reach": {
+    "relatable": "everyone heard the alien story",
+    "emotion": "surprise",
+    "useful": "check the simple explanation first",
+    "identity": "the friend who sees aliens in everything",
+    "question": "അന്യഗ്രഹമോ, ആൽഗയോ?",
+    "curiosity": "what made the rain red",
+    "score": 7
+  },
+  "instagram_caption": "2001-ൽ കേരളത്തിൽ ചുവന്ന മഴ പെയ്തു 🌧️🔴\n\n2001 ജൂലൈയിൽ കോട്ടയം, ഇടുക്കി ജില്ലകളിൽ ആളുകൾ രക്തം പോലെ ചുവന്ന മഴ കണ്ടു. ഉൽക്കയിൽ നിന്നുള്ള അന്യഗ്രഹ കോശങ്ങളാണെന്ന ഒരു സിദ്ധാന്തം ലോകം മുഴുവൻ വാർത്തയായി. പക്ഷേ CESS-ഉം TBGRI-യും നടത്തിയ പഠനം കണ്ടെത്തിയത്: ട്രെന്റെപോളിയ എന്ന ആൽഗയുടെ സ്പോറുകൾ, നാട്ടിലെ മരങ്ങളിൽ തന്നെ വളരുന്നവ.\n\nസത്യം: ഓക്കാമിന്റെ കത്തി (Occam's razor). ഒരേ കാര്യം വിശദീകരിക്കുന്ന രണ്ട് ഉത്തരങ്ങളിൽ, കുറഞ്ഞ ഊഹങ്ങൾ വേണ്ടതാണ് പലപ്പോഴും ശരി. അത്ഭുതകരമായ ഉത്തരം മനസ്സ് ആദ്യം പിടിക്കും; തെളിവ് നോക്കുന്നതാണ് ശീലമാക്കേണ്ടത്.\n\nനിങ്ങൾ ആദ്യം കേട്ടപ്പോൾ ഏത് വിശ്വസിച്ചു: അന്യഗ്രഹമോ, ആൽഗയോ? 👇\nഎല്ലാത്തിലും ഏലിയൻസിനെ കാണുന്ന ആ സുഹൃത്തിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: CESS & TBGRI study report (2001) · news reports · Map: Copernicus Sentinel-2, Copernicus DEM, © OpenStreetMap\n\n#KathayumSathyangalum #RedRain #KeralaScience #OccamsRazor #MalayalamReels",
+  "caption_final": "2001-ൽ കേരളത്തിൽ ചുവന്ന മഴ പെയ്തു 🌧️🔴\n\n2001 ജൂലൈയിൽ കോട്ടയം, ഇടുക്കി ജില്ലകളിൽ ആളുകൾ രക്തം പോലെ ചുവന്ന മഴ കണ്ടു. ഉൽക്കയിൽ നിന്നുള്ള അന്യഗ്രഹ കോശങ്ങളാണെന്ന ഒരു സിദ്ധാന്തം ലോകം മുഴുവൻ വാർത്തയായി. പക്ഷേ CESS-ഉം TBGRI-യും നടത്തിയ പഠനം കണ്ടെത്തിയത്: ട്രെന്റെപോളിയ എന്ന ആൽഗയുടെ സ്പോറുകൾ, നാട്ടിലെ മരങ്ങളിൽ തന്നെ വളരുന്നവ.\n\nസത്യം: ഓക്കാമിന്റെ കത്തി (Occam's razor). ഒരേ കാര്യം വിശദീകരിക്കുന്ന രണ്ട് ഉത്തരങ്ങളിൽ, കുറഞ്ഞ ഊഹങ്ങൾ വേണ്ടതാണ് പലപ്പോഴും ശരി. അത്ഭുതകരമായ ഉത്തരം മനസ്സ് ആദ്യം പിടിക്കും; തെളിവ് നോക്കുന്നതാണ് ശീലമാക്കേണ്ടത്.\n\nനിങ്ങൾ ആദ്യം കേട്ടപ്പോൾ ഏത് വിശ്വസിച്ചു: അന്യഗ്രഹമോ, ആൽഗയോ? 👇\nഎല്ലാത്തിലും ഏലിയൻസിനെ കാണുന്ന ആ സുഹൃത്തിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: CESS & TBGRI study report (2001) · news reports · Map: Copernicus Sentinel-2, Copernicus DEM, © OpenStreetMap\n\n#KathayumSathyangalum #RedRain #KeralaScience #OccamsRazor #MalayalamReels",
+  "voice_provider": "auto"
+}
