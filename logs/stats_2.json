@@ -1,26 +1,45 @@
 {
   "account": {
     "username": "kathayum.sathyangalum",
-    "followers_count": 34,
+    "followers_count": 35,
     "follows_count": 43,
-    "media_count": 43,
+    "media_count": 44,
     "id": "28928446133444446"
   },
   "reels": [
     {
+      "id": "17910594216672120",
+      "timestamp": "2026-12-18T01:32:44+0000",
+      "like_count": 21,
+      "comments_count": 0,
+      "permalink": "https://www.instagram.com/reel/DhElKU_uJ5N/",
+      "title": "മലയാളി ശീലങ്ങൾ · ചായ ശീലം · മലയാളി",
+      "views": 1243,
+      "reach": 1023,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 21,
+      "ig_reels_avg_watch_time": 14096,
+      "ig_reels_video_view_total_time": 12277945,
+      "extra_errors": {
+        "follows": "The Media Insights API does not support the follows metric for this media product type.",
+        "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
+      }
+    },
+    {
       "id": "17914226013596660",
       "timestamp": "2026-12-17T01:32:30+0000",
-      "like_count": 1,
+      "like_count": 3,
       "comments_count": 0,
       "permalink": "https://www.instagram.com/reel/DhCATcmQtoD/",
       "title": "ബാർണം ഇഫക്ട് · ജാതകം കൃത്യം · പേഴ്സണാലിറ്റി ക്വിസ്",
-      "views": 131,
-      "reach": 122,
+      "views": 135,
+      "reach": 126,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 1,
-      "ig_reels_avg_watch_time": 4089,
-      "ig_reels_video_view_total_time": 507100,
+      "total_interactions": 3,
+      "ig_reels_avg_watch_time": 4078,
+      "ig_reels_video_view_total_time": 526157,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -223,13 +242,13 @@
       "comments_count": 1,
       "permalink": "https://www.instagram.com/reel/Dggh-2MgtRI/",
       "title": "കണ്ണൂർ പ്രേതകഥ · വെള്ളിക്കീൽ · വളപട്ടണം പാലം",
-      "views": 1935,
+      "views": 1936,
       "reach": 1739,
       "saved": 10,
       "shares": 150,
       "total_interactions": 178,
-      "ig_reels_avg_watch_time": 8705,
-      "ig_reels_video_view_total_time": 15321414,
+      "ig_reels_avg_watch_time": 8700,
+      "ig_reels_video_view_total_time": 15322380,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -553,25 +572,6 @@
       "total_interactions": 4,
       "ig_reels_avg_watch_time": 6911,
       "ig_reels_video_view_total_time": 815594,
-      "extra_errors": {
-        "follows": "The Media Insights API does not support the follows metric for this media product type.",
-        "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
-      }
-    },
-    {
-      "id": "18100379936542647",
-      "timestamp": "2026-11-20T02:36:02+0000",
-      "like_count": 11,
-      "comments_count": 0,
-      "permalink": "https://www.instagram.com/reel/Df8mGWKFcew/",
-      "title": "ചേരമാൻ പെരുമാൾ · കൊടുങ്ങല്ലൂർ · മഹോദയപുരം · കേരള ചരിത്രം",
-      "views": 351,
-      "reach": 321,
-      "saved": 0,
-      "shares": 0,
-      "total_interactions": 11,
-      "ig_reels_avg_watch_time": 7963,
-      "ig_reels_video_view_total_time": 2556188,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
