@@ -1,6 +1,6 @@
 # Posting queue
 
-_Updated Fri 18 Dec, 03:01 PM IST. Times are approximate: each reel posts within about an hour of its slot._
+_Updated Sat 19 Dec, 07:02 AM IST. Times are approximate: each reel posts within about an hour of its slot._
 
 | # | Expected slot (IST) | Reel | Voice |
 |---|---|---|---|
@@ -197,6 +197,7 @@ _Updated Fri 18 Dec, 03:01 PM IST. Times are approximate: each reel posts within
 
 | Reel | Posted (UTC) |
 |---|---|
+| ഒരു അക്കം മാറി: നിയർ-മിസ് ഇഫക്ട് | 2026-12-19T01:32 |
 | പുറത്തുള്ളവർക്ക് വിചിത്രമായ മലയാളി ശീലങ്ങൾ | 2026-12-18T01:32 |
 | ഇത് ഞാൻ തന്നെ: ബാർണം ഇഫക്ട് | 2026-12-17T01:32 |
 | എല്ലാവരും സമ്മതിച്ചുപോയ ചെലവുകൾ | 2026-12-16T01:33 |
@@ -206,4 +207,3 @@ _Updated Fri 18 Dec, 03:01 PM IST. Times are approximate: each reel posts within
 | വാങ്ങാൻ തീരുമാനിച്ചു. ഇപ്പോൾ എല്ലായിടത്തും അത്. | 2026-12-12T01:32 |
 | രാത്രി 3 മണി: നെഞ്ചിൽ ആരോ ഇരിക്കുന്നു | 2026-12-08T09:38 |
 | ഒടിയൻ: ഇരുട്ടിലെ രൂപങ്ങൾ | 2026-12-08T08:41 |
-| ഗഫൂർ കാ ദോസ്ത്: 1987ലെ ഡയലോഗ് ഇന്നും ചിരിപ്പിക്കുന്നത് | 2026-12-10T01:33 |
