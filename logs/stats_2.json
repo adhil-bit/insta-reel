@@ -3,24 +3,43 @@
     "username": "kathayum.sathyangalum",
     "followers_count": 36,
     "follows_count": 43,
-    "media_count": 45,
+    "media_count": 46,
     "id": "28928446133444446"
   },
   "reels": [
     {
+      "id": "18256779064314190",
+      "timestamp": "2026-12-20T01:33:10+0000",
+      "like_count": 10,
+      "comments_count": 0,
+      "permalink": "https://www.instagram.com/reel/DhJuyOhMjI8/",
+      "title": "ലോൺ ആപ്പ് ഭീഷണി · സൈബർ ക്രൈം 1930 · ലോൺ ആപ്പ് തട്ടിപ്പ്",
+      "views": 1119,
+      "reach": 699,
+      "saved": 5,
+      "shares": 5,
+      "total_interactions": 20,
+      "ig_reels_avg_watch_time": 7335,
+      "ig_reels_video_view_total_time": 5208412,
+      "extra_errors": {
+        "follows": "The Media Insights API does not support the follows metric for this media product type.",
+        "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
+      }
+    },
+    {
       "id": "18008473875012738",
       "timestamp": "2026-12-19T01:32:46+0000",
-      "like_count": 13,
+      "like_count": 16,
       "comments_count": 0,
       "permalink": "https://www.instagram.com/reel/DhHJ9CGysWR/",
       "title": "ലോട്ടറി സൈക്കോളജി · നിയർ മിസ് · കേരള ലോട്ടറി",
-      "views": 1161,
-      "reach": 1008,
-      "saved": 0,
-      "shares": 1,
-      "total_interactions": 14,
-      "ig_reels_avg_watch_time": 11284,
-      "ig_reels_video_view_total_time": 11397804,
+      "views": 1557,
+      "reach": 1448,
+      "saved": 1,
+      "shares": 2,
+      "total_interactions": 19,
+      "ig_reels_avg_watch_time": 11685,
+      "ig_reels_video_view_total_time": 16897212,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -33,13 +52,13 @@
       "comments_count": 0,
       "permalink": "https://www.instagram.com/reel/DhElKU_uJ5N/",
       "title": "മലയാളി ശീലങ്ങൾ · ചായ ശീലം · മലയാളി",
-      "views": 1547,
-      "reach": 1547,
+      "views": 1548,
+      "reach": 1550,
       "saved": 1,
       "shares": 1,
       "total_interactions": 29,
-      "ig_reels_avg_watch_time": 14382,
-      "ig_reels_video_view_total_time": 20207966,
+      "ig_reels_avg_watch_time": 14373,
+      "ig_reels_video_view_total_time": 20209560,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -553,25 +572,6 @@
       "total_interactions": 8,
       "ig_reels_avg_watch_time": 6401,
       "ig_reels_video_view_total_time": 857788,
-      "extra_errors": {
-        "follows": "The Media Insights API does not support the follows metric for this media product type.",
-        "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
-      }
-    },
-    {
-      "id": "18126628681908935",
-      "timestamp": "2026-11-23T02:36:02+0000",
-      "like_count": 37,
-      "comments_count": 0,
-      "permalink": "https://www.instagram.com/reel/DgEUg9dj-C1/",
-      "title": "ഉണ്ണിയാർച്ച: വടക്കൻ പാട്ടിലെ പോരാളി ⚔️",
-      "views": 1754,
-      "reach": 1628,
-      "saved": 11,
-      "shares": 3,
-      "total_interactions": 51,
-      "ig_reels_avg_watch_time": 9136,
-      "ig_reels_video_view_total_time": 14837241,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
