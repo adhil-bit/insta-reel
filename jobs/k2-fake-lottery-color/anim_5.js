@@ -1,0 +1,16 @@
+// Closing: he sends this reel on. Green paper planes fly to an older couple, who get it in time and smile.
+NB.use('inkwash'); const c = makeCanvas(), g = c.getContext('2d'), D = DURATION, cl = NBX.cl;
+const SAJ = { shirt: '#5a8f5a', bottom: 'mundu', hair: 'short', glasses: true };
+const seal = (g, x, y, r, t = 0) => { g.save(); g.translate(x, y); g.rotate(Math.sin(t * 1.2) * 0.05); g.fillStyle = '#d9a23a'; g.strokeStyle = '#2b2420'; g.lineWidth = 5; g.beginPath(); for (let i = 0; i < 24; i++) { const a = i / 24 * 6.283, rr = i % 2 ? r : r * 0.9; i ? g.lineTo(Math.cos(a) * rr, Math.sin(a) * rr) : g.moveTo(rr, 0); } g.closePath(); g.fill(); g.stroke(); g.beginPath(); g.arc(0, 0, r * 0.66, 0, 6.283); g.stroke(); g.fillStyle = '#2b2420'; g.beginPath(); for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, rr = i % 2 ? r * 0.2 : r * 0.46; i ? g.lineTo(Math.cos(a) * rr, Math.sin(a) * rr) : g.moveTo(Math.cos(a) * rr, Math.sin(a) * rr); } g.fill(); g.restore(); };
+const photo = (g, x, y, w) => { g.save(); g.fillStyle = '#cfd6dc'; g.strokeStyle = '#2b2420'; g.lineWidth = 5; g.fillRect(x - w / 2, y - w * 0.6, w, w * 1.2); g.strokeRect(x - w / 2, y - w * 0.6, w, w * 1.2); g.fillStyle = '#7d8790'; g.beginPath(); g.arc(x, y - w * 0.16, w * 0.22, 0, 6.283); g.fill(); g.beginPath(); g.ellipse(x, y + w * 0.5, w * 0.36, w * 0.34, 0, Math.PI, 0); g.fill(); g.restore(); };
+const confetti = (g, t, a = 1) => { for (let i = 0; i < 26; i++) { const ph = ((t * 0.35 + i * 0.137) % 1), x = 160 + ((i * 197) % 760), y = 620 + ph * 760; g.save(); g.globalAlpha = a * Math.sin(Math.PI * ph); g.translate(x + Math.sin(ph * 8 + i) * 24, y); g.rotate(t * 4 + i); g.fillStyle = ['#c2412d', '#f6c85a', '#5a8f5a', '#3d8ac4', '#b58ad0'][i % 5]; g.fillRect(-9, -5, 18, 10); g.restore(); } };
+const S = NBX.scene({ seed: 256 });
+S.cam([[0, 540, 1070, 1.08], [D, 540, 1060, 1.0]]);
+const back = S.layer(0.7), mid = S.layer(1), GO = D * 0.3;
+NBX.backdrop(back, '#cfe3f2', '#dcebd0', 1390, { top: 640, bottom: 1470, t0: 0 });
+mid.ink(-0.3, 0.3, b => b.line(-200, 1390, 1280, 1390, { w: 6 }), { pen: false });
+mid.live((g, t) => { const got = cl((t - GO - 1.0) / 0.5), P = NBX.pal(g, 250, 1390, 310, t, { ...SAJ, pose: 'phone', mood: 0.8 }); NBX.miniPhone(g, P.hand[0] + 6, P.hand[1] - 34, 0.8, { col: '#5a8f5a', msg: '#5a8f5a' });
+  for (let i = 0; i < 5; i++) { const ph = ((t - GO) * 0.6 + i / 5) % 1; if (t > GO) NBX.envelope(g, NBX.mix(340, 700, ph), 1080 - 170 * Math.sin(Math.PI * ph), 1.1, { col: '#5a8f5a', rot: -0.5 + ph, a: Math.sin(Math.PI * ph) }); }
+  NBX.pal(g, 730, 1390, 290, t + 1, { shirt: '#f6f1e4', bottom: 'mundu', hair: 'grey', glasses: true, pose: got > 0 ? 'wave' : 'down', mood: 0.1 + 0.9 * got, flip: true }); NBX.pal(g, 880, 1392, 270, t + 2, { shirt: '#b58ad0', bottom: 'sari', bottomCol: '#7a3a8a', hair: 'grey', pose: 'down', mood: 0.1 + 0.9 * got, flip: true });
+  NBX.bubbles(g, [{ x: 620, y: 900, w: 280, h: 84, t0: GO + 1.4, side: 'r', text: 'നന്ദി മോനേ!', size: 38, col: '#dcebd0' }], t); });
+window.renderFrame = function (t) { S.render(g, t, (g, t) => { const w = NBX.write(g, 'ഇപ്പോൾ തന്നെ അയക്കൂ', 540, 740, cl((t - D * 0.1) / 0.7), { size: 80, font: 'Baloo, Noto', weight: 800 }); NBX.underline(g, 540 - w / 2, 770, w, cl((t - D * 0.1 - 0.6) / 0.5)); NBX.ticks(g, 5, 6, t); }); };
