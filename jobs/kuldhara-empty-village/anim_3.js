@@ -1,0 +1,13 @@
+// TWIST · the legend: a tall shadow of the minister falls across a doorway; the villagers slip away with lanterns; the lintel cracks and a dark stain spreads.
+NB.use('inkwash'); const c = makeCanvas(), g = c.getContext('2d'), D = DURATION, cl = NBX.cl;
+const S = NBX.scene({ seed: 114, wipeIn: true, wipeDur: 0.13, tone: ['#1f1a2a', 0.6] });
+const CR = D * 0.6; S.cam([[0, 540, 1050, 1.0], [D, 520, 1070, 1.08]]); S.shake(CR, 16, 0.5);
+const wall = S.layer(0.8), mid = S.layer(1);
+wall.ink(-1, -0.5, b => { for (let r = 0; r < 8; r++) for (let k = 0; k < 6; k++) { if (b.R() < 0.45) continue; const x = -60 + k * 210 + (r % 2) * 100, y = 680 + r * 84; b.line(x, y, x + 120, y, { w: 3, col: 'pale', prof: 'flat' }); if (b.R() < 0.5) b.line(x, y, x, y + 80, { w: 3, col: 'pale', prof: 'flat' }); } });
+wall.live((g, t) => { const a = cl((t - 0.3) / 0.8), sway = Math.sin(t * 0.8) * 10; g.save(); g.globalAlpha = a; g.translate(250 + sway, 1360); g.scale(2.3, 2.6); NBX.now(g, b => { NBX.person(b, 0, 0, 300, { pose: 'point', kind: 'coat', col: '#8f8a92' }); b.fill([[-34, -296], [0, -330], [34, -296], [30, -280], [-30, -280]], { col: '#8f8a92' }); }, 2); g.restore(); });
+mid.wash({ e: [600, 1370, 420, 60] }, '#1b1418', 0.75, { t0: CR, dur: 2.2, blur: 22 });
+mid.ink(-0.6, 0.7, b => { NBX.doorFrame(b, 600, 1350, 1.15); NBX.ground(b, -200, 1280, 1352, { tufts: 2, stones: 5 }); });
+mid.ink(CR, CR + 0.5, b => { b.poly([[560, 850], [590, 900], [572, 950], [610, 1010], [596, 1070]], { w: 6, col: 'accent' }); b.poly([[590, 900], [630, 920], [650, 970]], { w: 4, col: 'accent' }); b.poly([[700, 1352], [760, 1380], [840, 1372], [900, 1400]], { w: 5, col: 'accent' }); b.poly([[500, 1352], [440, 1384], [380, 1380]], { w: 5, col: 'accent' }); }, { ghost: 0, pen: false });
+mid.live((g, t) => { for (let i = 0; i < 4; i++) { const u = cl((t - 1.0 - i * 0.5) / (D * 0.5)), x = 640 + 480 * u, a = cl((t - 0.9 - i * 0.5) / 0.3) * (1 - cl((u - 0.8) / 0.2)); if (a <= 0) continue; const stp = Math.abs(Math.sin(t * 6 + i)); g.globalAlpha = a; let P; NBX.now(g, b => { P = NBX.person(b, x, 1352 - stp * 3, 170, { pose: 'carry', kind: i % 2 ? 'woman' : undefined, stride: stp }); }, 5 + i); NBX.flame(g, P.hand[0] + 4, P.hand[1] + 20, 0.6, t + i, { glow: 200 }); g.globalAlpha = 1; }
+  NBX.burst(g, 600, 900, 220, cl((t - CR) / 0.45), { n: 14 }); NBX.tag(g, 'മന്ത്രി', 250, 760, cl((t - 0.9) / 0.3), { size: 46 }); NBX.tag(g, 'ഒറ്റ രാത്രിയിൽ', 780, 1130, cl((t - D * 0.32) / 0.3), { size: 44 }); });
+window.renderFrame = function (t) { S.render(g, t, (g, t) => { NBX.kicker(g, 'ഐതിഹ്യം', 760, 690, cl((t - 0.3) / 0.4), { size: 40 }); NBX.stamp(g, 'ശാപം', 780, 800, t, CR + 0.4, { size: 110, rot: -0.08 }); NBX.ticks(g, 3, 6, t); }); };
