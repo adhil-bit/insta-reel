@@ -299,7 +299,7 @@ const NBX = (() => {
     if (o.hat) { F(ell(lean * 1.3, -290 + yo, 46, 9, 0, TAU, 14).slice(0, -1), { L: 8 }); F([[lean * 1.3 - 24, -292 + yo], [lean * 1.3 - 20, -322 + yo], [lean * 1.3 + 20, -322 + yo], [lean * 1.3 + 24, -292 + yo]], { L: 8 }); }
     F([[-30 + lean, -243 + yo], [30 + lean, -243 + yo], [35 + lean * .5, -198 + yo], [27, -150 + yo], [-27, -150 + yo], [-35 + lean * .5, -198 + yo]], { smooth: false, L: 50 });
     if (sit) { const m = [[-28, -90], [28, -92], [86, -86], [90, -14], [56, -14], [50, -58], [-28, -56]]; b.fill(m, { col: 'paper', L: 20 }); b.poly([...m, m[0]], { w: 4.5, col }); b.line(62, -14, 82, -4, { w: 8, col, prof: 'tip' }); }
-    else if (woman) { F([[-28, -152], [28, -152], [50, -8], [-50, -8]], { L: 60 }); b.line(-22, -236, 26, -160, { w: 3, col: 'paper', prof: 'flat' }); b.line(-20, -8, -20, 0, { w: 7, col, prof: 'flat' }); b.line(20, -8, 20, 0, { w: 7, col, prof: 'flat' }); }
+    else if (woman || o.kind === 'toga') { F([[-28, -152], [28, -152], [50, -8], [-50, -8]], { L: 60 }); b.line(-22, -236, 26, -160, { w: 3, col: 'paper', prof: 'flat' }); if (o.kind === 'toga') { const rb = [[-30, -243], [30, -243], [35, -198], [50, -8], [-50, -8], [-35, -198]]; b.fill(rb, { col: '#f4ecd8', L: 30 }); b.poly([...rb, rb[0]], { w: 4.5, col }); b.curve([[28, -236], [-6, -170], [-30, -120], [-40, -20]], { w: 3, col, prof: 'flat' }); b.curve([[30, -200], [14, -110], [20, -14]], { w: 2.4, col, prof: 'flat' }); b.curve([[-24, -236], [8, -200], [30, -196]], { w: 3, col, prof: 'flat' }); } b.line(-20, -8, -20, 0, { w: 7, col, prof: 'flat' }); b.line(20, -8, 20, 0, { w: 7, col, prof: 'flat' }); }
     else if (o.kind === 'pants' || o.kind === 'coat') { const sp = (o.stride ?? (pose === 'walk' ? 1 : 0)) * 14; F([[-27, -154], [27, -154], [25 + sp, -6], [5 + sp * .6, -6], [0, -104], [-5 - sp * .5, -6], [-25 - sp, -6]], { L: 40 });
       b.line(-22 - sp, -3, -2 - sp * .6, -3, { w: 8, col, prof: 'flat' }); b.line(8 + sp * .6, -3, 32 + sp, -3, { w: 8, col, prof: 'flat' }); if (o.kind === 'coat') F([[-31, -162], [31, -162], [42, -66], [-42, -66]], { L: 30 }); }
     else { const sp = (o.stride ?? (pose === 'walk' ? 1 : 0)) * 14, m = [[-28, -152], [28, -152], [33 + sp, -30], [-33 - sp * .6, -30]]; b.fill(m, { col: 'paper', L: 30 }); b.poly([...m, m[0]], { w: 4.5, col }); b.line(6, -148, 12 + sp * .5, -34, { w: 2.6, col, prof: 'flat' });
@@ -474,6 +474,26 @@ const NBX = (() => {
     if (o.text) b.text(o.text, 0, top + (o.sub ? h * .46 : h * .64), { size: o.size ?? 34, font: 'Baloo, Noto, Inter', weight: '800', L: 30 }); if (o.sub) b.text(o.sub, 0, top + h * .84, { size: (o.size ?? 34) * .8, font: 'Baloo, Noto, Inter', weight: '800', L: 20 });
     const A = { centre: b.pt(0, top + h / 2), top: b.pt(0, top) }; b.pop(); return A; }
 
+  function chest(b, x, y, s = 1, o = {}) {     // open treasure chest heaped with coins. (x, y) = base centre. Anchor .mouth
+    b.push(x, y, s, 0, o.flip ? -1 : 1); b.fill([[-140, -150], [-120, -250], [130, -262], [140, -150]], { col: '#6a4c2e', L: 40 }); b.poly([[-140, -150], [-120, -250], [130, -262], [140, -150]], { w: 6 });
+    b.fill([[-124, -150], [-90, -196], [-30, -214], [50, -206], [110, -180], [126, -150]], { col: '#d9a23a', smooth: true, L: 40 }); for (let i = 0; i < 9; i++) b.arc(-96 + i * 24, -168 - (i % 3) * 12, 15, 0, TAU, { w: 2.6, prof: 'flat' }, 7);
+    b.box(-140, -150, 280, 150, { col: '#7a5a38', L: 60 }); b.rect(-140, -150, 280, 150, { w: 7 }); for (const xx of [-84, 84]) b.box(xx - 11, -150, 22, 150, { col: '#d9a23a', L: 10 }); b.box(-20, -112, 40, 44, { col: '#d9a23a', L: 8 }); b.disc(0, -86, 7, { L: 3 });
+    const A = { mouth: b.pt(0, -205) }; b.pop(); return A; }
+  function sack(b, x, y, s = 1, o = {}) {      // tied gunny sack, (x, y) = base centre; open: true shows peppercorns on top
+    b.push(x, y, s, o.rot ?? 0); const p = [[-62, 0], [-74, -70], [-56, -128], [-22, -150], [22, -150], [56, -128], [74, -70], [62, 0]]; b.fill(p, { col: o.col ?? '#c9b38a', smooth: true, L: 40 }); b.loop(p, { w: 6 });
+    if (o.open) { b.fill(ell(0, -138, 44, 16, 0, TAU, 14).slice(0, -1), { L: 12 }); for (let i = 0; i < 6; i++) b.disc(-30 + i * 12, -150 - (i % 2) * 7, 7, { L: 2 }); } else { b.curve([[-22, -146], [0, -138], [22, -146]], { w: 5 }); b.curve([[-10, -148], [-22, -178], [-34, -170]], { w: 5, prof: 'tip' }); b.curve([[10, -148], [20, -180], [34, -172]], { w: 5, prof: 'tip' }); }
+    b.hatch(-40, -100, 70, 70, 6, { dx: 12, dy: 0, col: 'gray' }); const A = { top: b.pt(0, -150) }; b.pop(); return A; }
+  function pepperHeap(b, x, y, s = 1, o = {}) { // heap of black peppercorns, (x, y) = base centre
+    b.push(x, y, s); b.fill([[-170, 0], [-110, -60], [-40, -112], [10, -124], [70, -100], [130, -50], [176, 0]], { smooth: true, L: 60 }); for (let i = 0; i < 26; i++) { const u = b.R(), px = -170 + u * 346, top = -122 * Math.sin(PI * u) * .95; b.disc(px, Math.min(-6, top + (b.R() - .3) * 26), 8 + b.R() * 4, { L: 2 }); }
+    for (let i = 0; i < 8; i++) b.disc(-210 + b.R() * 420, -4 - b.R() * 8, 7, { L: 2 }); for (let i = 0; i < 7; i++) b.arc(-80 + i * 26, -60 - (i % 3) * 18, 5, PI, TAU * .9, { w: 2, col: 'paper', prof: 'flat', amp: .3 }); const A = { top: b.pt(0, -124) }; b.pop(); return A; }
+  function pepperVine(b, x, y, s = 1, o = {}) { // pepper vine climbing a tree trunk. (x, y) = base; h = height
+    const h = o.h ?? 520; b.push(x, y, s, 0, o.flip ? -1 : 1); b.curve([[0, 0], [6, -h * .4], [-4, -h * .8], [4, -h]], { w: 30, prof: 'root', col: '#5b4630', amp: 1 });
+    if (o.crown !== false) for (const [cx, cy, r] of [[-70, -h - 20, 80], [50, -h - 50, 96], [120, -h + 10, 70], [-10, -h - 90, 74]]) b.fill(ell(cx, cy, r, r * .72, 0, TAU, 14).slice(0, -1), { col: '#4c6a44', a: .9, L: 30 });
+    const vine = []; for (let i = 0; i <= 14; i++) { const u = i / 14; vine.push([Math.sin(u * 9) * 26, -20 - u * (h - 60)]); } b.curve(vine, { w: 5, col: '#2f4a2c' });
+    for (let i = 1; i < 14; i++) { const [vx, vy] = vine[i], sd = i % 2 ? 1 : -1, lx = vx + sd * 34, ly = vy - 4; b.fill([[vx + sd * 6, vy], [lx - sd * 6, ly - 22], [lx + sd * 20, ly - 10], [lx + sd * 8, ly + 22]], { col: '#4f7a45', smooth: true, L: 8 }); b.line(vx + sd * 6, vy, lx + sd * 12, ly + 2, { w: 2, col: '#2f4a2c', prof: 'flat', amp: .3 });
+      if (i % 3 === 0) { const sx = vx - sd * 20; b.line(vx, vy, sx, vy + 12, { w: 2.4, prof: 'flat' }); for (let k = 0; k < 6; k++) b.disc(sx + (k % 2 ? 4 : -4), vy + 14 + k * 9, 5.5, { col: k < 2 ? '#4f7a45' : null, L: 2 }); } }
+    const A = { top: b.pt(0, -h) }; b.pop(); return A; }
+
   // ------------------------------------------------------------------ live pieces (drawn every frame; cheap)
   function flame(g, x, y, s = 1, t = 0, o = {}) { const f = 1 + .14 * Math.sin(t * 11) + .07 * Math.sin(t * 17.3), a = o.a ?? 1; if (a <= 0) return; g.save(); g.globalAlpha *= a;
     if (o.glow !== 0) { const r = (o.glow ?? 150) * s * (.94 + .06 * f), gl = g.createRadialGradient(x, y - 14 * s, 3, x, y - 14 * s, r); gl.addColorStop(0, 'rgba(240,170,60,0.5)'); gl.addColorStop(.45, 'rgba(240,170,60,0.16)'); gl.addColorStop(1, 'rgba(240,170,60,0)'); g.fillStyle = gl; g.fillRect(x - r, y - r - 14 * s, 2 * r, 2 * r); }
@@ -590,7 +610,7 @@ const NBX = (() => {
   function guides(g) { g.save(); g.strokeStyle = 'rgba(0,120,255,0.6)'; g.lineWidth = 3; g.setLineDash([12, 10]); g.strokeRect(SAFE.x0, SAFE.y0, SAFE.x1 - SAFE.x0, SAFE.y1 - SAFE.y0); g.fillStyle = 'rgba(255,0,0,0.08)'; g.fillRect(0, 0, W, 384); g.fillRect(0, 1440, W, 480); g.restore(); }
 
   return { SAFE, cl, mix, eio, eout, back, rng, builder, now, paintAll, scene, wipe,
-    ship, church, tomb, crater, sign, seal, mudCity, key, padlock, slab, car, magnet, peaks, signboard, mixCol, pool, meteor, microbes, fieldLines,
+    ship, church, tomb, crater, chest, sack, pepperHeap, pepperVine, sign, seal, mudCity, key, padlock, slab, car, magnet, peaks, signboard, mixCol, pool, meteor, microbes, fieldLines,
     ground, house, palm, boat, fort, bungalow, teaShop, teaGlass, lantern, oilLamp, tunnel, doorFrame, scroll, ola, person, crowd, brain, ticket, phone, coins, notes, thought, qmark, moon,
     flame, steam, birds, water, ripples, footprints, doorLeaf, magnifier, coin, pulse, eyes, burst, splat, beam, bubbles, rain,
     roll, hilite, underline, ring, cross, arrow, write, tag, kicker, stamp, ticks, guides };
