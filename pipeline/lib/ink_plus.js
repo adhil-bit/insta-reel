@@ -617,6 +617,21 @@ const NBX = (() => {
     g.strokeStyle = 'rgba(255,255,255,0.7)'; g.lineWidth = 5; g.lineCap = 'round'; g.beginPath(); for (let y = y0; y <= y1; y += 20) { const x = edge + (y - y0) * (o.slant ?? -.25) + Math.sin(y * .04 + t * 2) * 12; y === y0 ? g.moveTo(x, y) : g.lineTo(x, y); } g.stroke();
     g.strokeStyle = 'rgba(255,255,255,0.4)'; g.lineWidth = 3; for (let i = 0; i < 7; i++) { const yy = y0 + 20 + i * (y1 - y0 - 30) / 7, x = Math.max(edge + 60, edge + 90 + ((i * 173 + t * 30) % 500)); g.beginPath(); g.moveTo(x, yy); g.quadraticCurveTo(x + 40, yy - 8, x + 80, yy); g.stroke(); } g.restore(); }
 
+  function note(g, x, y, s = 1, o = {}) {                      // a music note (o.two = beamed pair)
+    const a = o.a ?? 1; if (a <= 0) return; g.save(); g.globalAlpha *= a; g.translate(x, y); g.rotate(o.rot ?? 0); g.scale(s, s); g.fillStyle = g.strokeStyle = colOf(o.col ?? null); g.lineWidth = 6; g.lineCap = 'round';
+    const head = hx => { g.beginPath(); g.ellipse(hx, 0, 17, 12, -.4, 0, TAU); g.fill(); g.beginPath(); g.moveTo(hx + 15, -4); g.lineTo(hx + 15, -70); g.stroke(); };
+    head(0); if (o.two) { head(48); g.lineWidth = 12; g.beginPath(); g.moveTo(15, -68); g.lineTo(63, -68); g.stroke(); } else { g.beginPath(); g.moveTo(15, -70); g.quadraticCurveTo(44, -58, 36, -30); g.stroke(); } g.restore(); }
+  function musicNotes(g, x, y, t, o = {}) {                    // notes drifting up and out of a point, looping
+    const n = o.n ?? 5, a = o.a ?? 1; if (a <= 0) return; for (let i = 0; i < n; i++) { const ph = ((t * (o.speed ?? .35) + i / n) % 1), dir = (o.dir ?? 1), xx = x + dir * ph * (o.reach ?? 220) + Math.sin(ph * 7 + i * 2) * 26, yy = y - ph * (o.rise ?? 200) + Math.cos(i * 3) * 20;
+      note(g, xx, yy, (o.s ?? .7) * (.7 + .5 * ph), { a: a * Math.sin(PI * ph), rot: Math.sin(t * 2 + i) * .25, two: i % 2 === 0, col: o.col }); } }
+  function soundWaves(g, x, y, t, o = {}) { const a = o.a ?? 1; if (a <= 0) return; g.save(); g.strokeStyle = colOf(o.col ?? 'accent'); g.lineCap = 'round'; const ang = o.ang ?? 0; for (let i = 0; i < 3; i++) { const ph = ((t * 1.2 + i / 3) % 1), r = (o.r ?? 120) * (.3 + ph * .7); g.globalAlpha = a * (1 - ph); g.lineWidth = 7 * (1 - ph * .5); g.beginPath(); g.arc(x, y, r, ang - .7, ang + .7); g.stroke(); } g.restore(); }
+  function face(g, x, y, r, mood = 0, t = 0, o = {}) {         // simple face; mood -1 (annoyed) .. 0 .. +1 (delighted)
+    const a = o.a ?? 1; if (a <= 0) return; const m = cl(mood, -1, 1); g.save(); g.globalAlpha *= a; g.translate(x, y); g.fillStyle = o.col ?? mixCol([226, 150, 130], [242, 205, 120], (m + 1) / 2); g.strokeStyle = st().ink; g.lineWidth = r * .07; g.lineCap = 'round';
+    g.beginPath(); g.arc(0, 0, r, 0, TAU); g.fill(); g.stroke(); const bl = Math.pow(Math.max(0, Math.sin(t * 1.9 + x)), 40);
+    for (const sx of [-1, 1]) { g.fillStyle = st().ink; g.beginPath(); g.ellipse(sx * r * .36, -r * .14, r * .09, r * .12 * (1 - bl) * (m > .5 ? .5 : 1) + 1, 0, 0, TAU); g.fill(); g.beginPath(); g.moveTo(sx * r * .56, -r * .42 - r * .12 * Math.min(0, m) * -1 * -1 + (m < 0 ? r * .1 * m : 0)); g.lineTo(sx * r * .2, -r * .42 + (m < 0 ? -r * .16 * m : 0) - (m > 0 ? r * .06 * m : 0)); g.stroke(); }
+    g.beginPath(); g.moveTo(-r * .4, r * .42 - m * r * .08); g.quadraticCurveTo(0, r * .42 + m * r * .42, r * .4, r * .42 - m * r * .08); g.stroke(); g.restore(); }
+  function shield(b, x, y, s = 1, o = {}) { b.push(x, y, s); const p = [[0, -110], [86, -78], [80, 10], [50, 70], [0, 110], [-50, 70], [-80, 10], [-86, -78]]; b.fill(p, { col: o.col ?? '#5a8f5a', L: 50 }); b.poly([...p, p[0]], { w: 8 }); b.poly([[-36, -4], [-8, 30], [42, -40]], { w: 13, col: 'paper' }); const A = { centre: b.pt(0, 0) }; b.pop(); return A; }
+
   // ------------------------------------------------------------------ overlay marks: emphasis, numbers, labels (screen space)
   function roll(g, text, x, y, p, o = {}) {         // odometer: digits spin and settle left to right. p 0 -> 1
     if (p <= 0) return; const size = o.size ?? 120; g.save(); g.font = `${o.weight ?? 800} ${size}px ${o.font ?? 'Baloo, Inter'}`; g.textBaseline = 'alphabetic'; g.textAlign = 'left'; g.fillStyle = colOf(o.col ?? null);
@@ -654,7 +669,7 @@ const NBX = (() => {
   function guides(g) { g.save(); g.strokeStyle = 'rgba(0,120,255,0.6)'; g.lineWidth = 3; g.setLineDash([12, 10]); g.strokeRect(SAFE.x0, SAFE.y0, SAFE.x1 - SAFE.x0, SAFE.y1 - SAFE.y0); g.fillStyle = 'rgba(255,0,0,0.08)'; g.fillRect(0, 0, W, 384); g.fillRect(0, 1440, W, 480); g.restore(); }
 
   return { SAFE, cl, mix, eio, eout, back, rng, builder, now, paintAll, scene, wipe,
-    heart, ecg, desk, calendar, firework, stepTower, stoneLion, seaEdge, ship, church, tomb, crater, chest, sack, pepperHeap, pepperVine, sign, seal, mudCity, key, padlock, slab, car, magnet, peaks, signboard, mixCol, pool, meteor, microbes, fieldLines,
+    heart, ecg, desk, calendar, firework, note, musicNotes, soundWaves, face, shield, stepTower, stoneLion, seaEdge, ship, church, tomb, crater, chest, sack, pepperHeap, pepperVine, sign, seal, mudCity, key, padlock, slab, car, magnet, peaks, signboard, mixCol, pool, meteor, microbes, fieldLines,
     ground, house, palm, boat, fort, bungalow, teaShop, teaGlass, lantern, oilLamp, tunnel, doorFrame, scroll, ola, person, crowd, brain, ticket, phone, coins, notes, thought, qmark, moon,
     flame, steam, birds, water, ripples, footprints, doorLeaf, magnifier, coin, pulse, eyes, burst, splat, beam, bubbles, rain,
     roll, hilite, underline, ring, cross, arrow, write, tag, kicker, stamp, ticks, guides };
