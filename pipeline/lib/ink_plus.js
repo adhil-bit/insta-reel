@@ -630,7 +630,7 @@ const NBX = (() => {
   function face(g, x, y, r, mood = 0, t = 0, o = {}) {         // simple face; mood -1 (annoyed) .. 0 .. +1 (delighted)
     const a = o.a ?? 1; if (a <= 0) return; const m = cl(mood, -1, 1); g.save(); g.globalAlpha *= a; g.translate(x, y); g.fillStyle = o.col ?? mixCol([226, 150, 130], [242, 205, 120], (m + 1) / 2); g.strokeStyle = st().ink; g.lineWidth = r * .07; g.lineCap = 'round';
     g.beginPath(); g.arc(0, 0, r, 0, TAU); g.fill(); g.stroke(); const bl = Math.pow(Math.max(0, Math.sin(t * 1.9 + x)), 40);
-    for (const sx of [-1, 1]) { g.fillStyle = st().ink; g.beginPath(); g.ellipse(sx * r * .36, -r * .14, r * .09, r * .12 * (1 - bl) * (m > .5 ? .5 : 1) + 1, 0, 0, TAU); g.fill(); g.beginPath(); g.moveTo(sx * r * .56, -r * .42 - r * .12 * Math.min(0, m) * -1 * -1 + (m < 0 ? r * .1 * m : 0)); g.lineTo(sx * r * .2, -r * .42 + (m < 0 ? -r * .16 * m : 0) - (m > 0 ? r * .06 * m : 0)); g.stroke(); }
+    for (const sx of [-1, 1]) { g.fillStyle = st().ink; g.beginPath(); g.ellipse(sx * r * .36, -r * .14, r * .09, r * .12 * (1 - bl) * (m > .5 ? .5 : 1) + 1, 0, 0, TAU); g.fill(); const am = Math.max(0, -m), sd = o.sad ? -1 : 1; g.beginPath(); g.moveTo(sx * r * .56, -r * .42 - sd * r * .1 * am - (sd < 0 ? 0 : r * .12 * am)); g.lineTo(sx * r * .2, -r * .42 + sd * r * .16 * am - (m > 0 ? r * .06 * m : 0)); g.stroke(); }   // o.sad: worried brows (inner ends up) instead of angry ones
     g.beginPath(); g.moveTo(-r * .4, r * .42 - m * r * .08); g.quadraticCurveTo(0, r * .42 + m * r * .42, r * .4, r * .42 - m * r * .08); g.stroke(); g.restore(); }
   function shield(b, x, y, s = 1, o = {}) { b.push(x, y, s); const p = [[0, -110], [86, -78], [80, 10], [50, 70], [0, 110], [-50, 70], [-80, 10], [-86, -78]]; b.fill(p, { col: o.col ?? '#5a8f5a', L: 50 }); b.poly([...p, p[0]], { w: 8 }); b.poly([[-36, -4], [-8, 30], [42, -40]], { w: 13, col: 'paper' }); const A = { centre: b.pt(0, 0) }; b.pop(); return A; }
 
@@ -654,7 +654,7 @@ const NBX = (() => {
     if (bot === 'sari') { g.fillStyle = o.bottomCol ?? '#b5456a'; P([[-40, -150], [-40, -190], [30, -240], [40, -236], [40, -210], [-20, -130]]); }
     arm(1, R[0], R[1]); hand = R;
     if (o.hair === 'bun') { g.fillStyle = o.hairCol ?? '#2b2420'; g.beginPath(); g.arc(-44, -346, 24, 0, TAU); g.fill(); g.stroke(); }
-    g.restore(); const hy = y - 296 * k, hx = x; face(g, hx, hy, 62 * k, o.mood ?? 0, t, { col: skin, a });
+    g.restore(); const hy = y - 296 * k, hx = x; face(g, hx, hy, 62 * k, o.mood ?? 0, t, { col: skin, a, sad: o.sad });
     g.save(); g.globalAlpha *= a; g.translate(hx, hy); g.scale(k * f, k); g.fillStyle = o.hairCol ?? (o.hair === 'grey' ? '#b9b4ac' : '#2b2420'); g.strokeStyle = ink; g.lineWidth = 5;
     if (o.hair === 'cap') { g.fillStyle = o.capCol ?? '#c2412d'; g.beginPath(); g.arc(0, -2, 64, PI * 1.13, PI * 1.87); g.closePath(); g.fill(); g.stroke(); g.beginPath(); g.roundRect(18, -40, 72, 14, 7); g.fill(); g.stroke(); }
     else if (o.hair !== 'bald') { g.beginPath(); g.arc(0, 0, 63, PI * 1.08, PI * 1.92); g.quadraticCurveTo(20, -34, 0, -40); g.quadraticCurveTo(-30, -30, -59, -24); g.closePath(); g.fill(); }
