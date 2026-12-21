@@ -3,24 +3,43 @@
     "username": "kathayum.sathyangalum",
     "followers_count": 36,
     "follows_count": 43,
-    "media_count": 46,
+    "media_count": 47,
     "id": "28928446133444446"
   },
   "reels": [
     {
+      "id": "18665812396045958",
+      "timestamp": "2026-12-21T01:32:50+0000",
+      "like_count": 4,
+      "comments_count": 0,
+      "permalink": "https://www.instagram.com/reel/DhMTiuBszfW/",
+      "title": "90s kids കേരളം · നൊസ്റ്റാൾജിയ സൈക്കോളജി · റോസി റിട്രോസ്പെക്ഷൻ",
+      "views": 323,
+      "reach": 274,
+      "saved": 1,
+      "shares": 0,
+      "total_interactions": 5,
+      "ig_reels_avg_watch_time": 9595,
+      "ig_reels_video_view_total_time": 2609982,
+      "extra_errors": {
+        "follows": "The Media Insights API does not support the follows metric for this media product type.",
+        "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
+      }
+    },
+    {
       "id": "18256779064314190",
       "timestamp": "2026-12-20T01:33:10+0000",
-      "like_count": 10,
+      "like_count": 18,
       "comments_count": 0,
       "permalink": "https://www.instagram.com/reel/DhJuyOhMjI8/",
       "title": "ലോൺ ആപ്പ് ഭീഷണി · സൈബർ ക്രൈം 1930 · ലോൺ ആപ്പ് തട്ടിപ്പ്",
-      "views": 1119,
-      "reach": 699,
-      "saved": 5,
-      "shares": 5,
-      "total_interactions": 20,
-      "ig_reels_avg_watch_time": 7335,
-      "ig_reels_video_view_total_time": 5208412,
+      "views": 1483,
+      "reach": 1339,
+      "saved": 7,
+      "shares": 7,
+      "total_interactions": 32,
+      "ig_reels_avg_watch_time": 7890,
+      "ig_reels_video_view_total_time": 10785820,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -29,17 +48,17 @@
     {
       "id": "18008473875012738",
       "timestamp": "2026-12-19T01:32:46+0000",
-      "like_count": 16,
+      "like_count": 18,
       "comments_count": 0,
       "permalink": "https://www.instagram.com/reel/DhHJ9CGysWR/",
       "title": "ലോട്ടറി സൈക്കോളജി · നിയർ മിസ് · കേരള ലോട്ടറി",
-      "views": 1557,
-      "reach": 1448,
+      "views": 1560,
+      "reach": 1451,
       "saved": 1,
       "shares": 2,
-      "total_interactions": 19,
-      "ig_reels_avg_watch_time": 11685,
-      "ig_reels_video_view_total_time": 16897212,
+      "total_interactions": 22,
+      "ig_reels_avg_watch_time": 11663,
+      "ig_reels_video_view_total_time": 16912466,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -48,7 +67,7 @@
     {
       "id": "17910594216672120",
       "timestamp": "2026-12-18T01:32:44+0000",
-      "like_count": 27,
+      "like_count": 28,
       "comments_count": 0,
       "permalink": "https://www.instagram.com/reel/DhElKU_uJ5N/",
       "title": "മലയാളി ശീലങ്ങൾ · ചായ ശീലം · മലയാളി",
@@ -56,7 +75,7 @@
       "reach": 1550,
       "saved": 1,
       "shares": 1,
-      "total_interactions": 29,
+      "total_interactions": 30,
       "ig_reels_avg_watch_time": 14373,
       "ig_reels_video_view_total_time": 20209560,
       "extra_errors": {
@@ -76,8 +95,8 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 3,
-      "ig_reels_avg_watch_time": 4059,
-      "ig_reels_video_view_total_time": 527789,
+      "ig_reels_avg_watch_time": 4040,
+      "ig_reels_video_view_total_time": 529322,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -553,25 +572,6 @@
       "total_interactions": 4,
       "ig_reels_avg_watch_time": 6418,
       "ig_reels_video_view_total_time": 847215,
-      "extra_errors": {
-        "follows": "The Media Insights API does not support the follows metric for this media product type.",
-        "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
-      }
-    },
-    {
-      "id": "18105209843652240",
-      "timestamp": "2026-11-24T02:35:58+0000",
-      "like_count": 7,
-      "comments_count": 0,
-      "permalink": "https://www.instagram.com/reel/DgG5UDZkWbs/",
-      "title": "തലശ്ശേരി കോട്ട · തലശ്ശേരി · കണ്ണൂർ ചരിത്രം",
-      "views": 152,
-      "reach": 128,
-      "saved": 1,
-      "shares": 0,
-      "total_interactions": 8,
-      "ig_reels_avg_watch_time": 6401,
-      "ig_reels_video_view_total_time": 857788,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
