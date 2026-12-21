@@ -586,6 +586,17 @@ const NBX = (() => {
     if (o.paper !== false) { b.fill([[-60, -152], [40, -152], [56, -176], [-44, -176]], { col: '#fbf7ee', L: 8 }); b.poly([[-60, -152], [40, -152], [56, -176], [-44, -176], [-60, -152]], { w: 3.5 }); }
     const A = { top: b.pt(0, -152), paper: b.pt(0, -164) }; b.pop(); return A; }
 
+  function calendar(b, x, y, s = 1, o = {}) {  // tear-off calendar page. (x, y) = centre. o.head = month, o.big = day number
+    b.push(x, y, s, o.rot ?? 0); b.box(-130, -150, 260, 300, { col: '#fbf7ee', L: 40 }); b.box(-130, -150, 260, 78, { col: 'accent', L: 30 }); b.rect(-130, -150, 260, 300, { w: 7 }); for (const rx of [-70, 70]) b.arc(rx, -150, 13, PI * .9, PI * 2.1, { w: 6 }, 24);
+    if (o.head) b.text(o.head, 0, -92, { size: o.headSize ?? 44, col: 'paper', font: 'Baloo, Noto', weight: '800', L: 20 }); if (o.big != null) b.text(String(o.big), 0, 104, { size: o.bigSize ?? 170, font: 'Baloo, Inter', weight: '800', L: 40 });
+    const A = { centre: b.pt(0, 0), num: b.pt(0, 104) }; b.pop(); return A; }
+  function firework(g, x, y, r, p, o = {}) {                   // one firework shell: p 0 -> 1 (rise, burst, fade)
+    if (p <= 0 || p >= 1) return; const n = o.n ?? 16, col = o.col ?? st().accent; g.save(); g.lineCap = 'round';
+    if (p < .25) { g.strokeStyle = col; g.lineWidth = 4; g.globalAlpha *= .8; const yy = y + (1 - p / .25) * (o.rise ?? 380); g.beginPath(); g.moveTo(x, yy + 50); g.lineTo(x, yy); g.stroke(); }
+    else { const u = (p - .25) / .75, e = eout(u); g.globalAlpha *= 1 - u * u; for (let i = 0; i < n; i++) { const a = i / n * TAU + (o.rot ?? 0), r1 = r * e, r0 = r * e * .55, drop = u * u * r * .25; g.strokeStyle = i % 2 ? col : (o.col2 ?? '#d9a23a'); g.lineWidth = 5;
+        g.beginPath(); g.moveTo(x + Math.cos(a) * r0, y + Math.sin(a) * r0 + drop); g.lineTo(x + Math.cos(a) * r1, y + Math.sin(a) * r1 + drop); g.stroke(); g.fillStyle = g.strokeStyle; g.beginPath(); g.arc(x + Math.cos(a) * r1 * 1.08, y + Math.sin(a) * r1 * 1.08 + drop, 4.5, 0, TAU); g.fill(); } }
+    g.restore(); }
+
   // ------------------------------------------------------------------ overlay marks: emphasis, numbers, labels (screen space)
   function roll(g, text, x, y, p, o = {}) {         // odometer: digits spin and settle left to right. p 0 -> 1
     if (p <= 0) return; const size = o.size ?? 120; g.save(); g.font = `${o.weight ?? 800} ${size}px ${o.font ?? 'Baloo, Inter'}`; g.textBaseline = 'alphabetic'; g.textAlign = 'left'; g.fillStyle = colOf(o.col ?? null);
@@ -623,7 +634,7 @@ const NBX = (() => {
   function guides(g) { g.save(); g.strokeStyle = 'rgba(0,120,255,0.6)'; g.lineWidth = 3; g.setLineDash([12, 10]); g.strokeRect(SAFE.x0, SAFE.y0, SAFE.x1 - SAFE.x0, SAFE.y1 - SAFE.y0); g.fillStyle = 'rgba(255,0,0,0.08)'; g.fillRect(0, 0, W, 384); g.fillRect(0, 1440, W, 480); g.restore(); }
 
   return { SAFE, cl, mix, eio, eout, back, rng, builder, now, paintAll, scene, wipe,
-    heart, ecg, desk, ship, church, tomb, crater, chest, sack, pepperHeap, pepperVine, sign, seal, mudCity, key, padlock, slab, car, magnet, peaks, signboard, mixCol, pool, meteor, microbes, fieldLines,
+    heart, ecg, desk, calendar, firework, ship, church, tomb, crater, chest, sack, pepperHeap, pepperVine, sign, seal, mudCity, key, padlock, slab, car, magnet, peaks, signboard, mixCol, pool, meteor, microbes, fieldLines,
     ground, house, palm, boat, fort, bungalow, teaShop, teaGlass, lantern, oilLamp, tunnel, doorFrame, scroll, ola, person, crowd, brain, ticket, phone, coins, notes, thought, qmark, moon,
     flame, steam, birds, water, ripples, footprints, doorLeaf, magnifier, coin, pulse, eyes, burst, splat, beam, bubbles, rain,
     roll, hilite, underline, ring, cross, arrow, write, tag, kicker, stamp, ticks, guides };
