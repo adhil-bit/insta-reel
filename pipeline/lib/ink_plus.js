@@ -573,6 +573,30 @@ const NBX = (() => {
   function fieldLines(g, x, y, s, t, a = 1, o = {}) {           // pulsing dashed arcs above a magnet's poles
     if (a <= 0) return; g.save(); g.strokeStyle = colOf(o.col ?? 'accent'); g.lineWidth = 4; g.setLineDash([10, 12]); g.lineDashOffset = -t * 40; for (let i = 0; i < 3; i++) { g.globalAlpha = a * (.75 - i * .2); g.beginPath(); g.ellipse(x, y, 68 * s, (70 + i * 62) * s, 0, PI, TAU); g.stroke(); } g.setLineDash([]); g.restore(); }
 
+  function heart(g, x, y, s = 1, t = 0, o = {}) {              // beating heart; o.bpm sets the pace, o.col the fill
+    const bpm = o.bpm ?? 80, ph = (t * bpm / 60) % 1, k = s * (1 + (o.amp ?? .16) * (Math.exp(-ph * 9) + .5 * Math.exp(-Math.pow((ph - .22) * 14, 2)))), a = o.a ?? 1; if (a <= 0) return; g.save(); g.globalAlpha *= a; g.translate(x, y); g.scale(k, k);
+    g.fillStyle = o.col ?? st().accent; g.strokeStyle = st().ink; g.lineWidth = 6 / k; g.lineJoin = 'round'; g.beginPath(); g.moveTo(0, 46); g.bezierCurveTo(-70, -6, -62, -66, -28, -66); g.bezierCurveTo(-10, -66, 0, -52, 0, -40); g.bezierCurveTo(0, -52, 10, -66, 28, -66); g.bezierCurveTo(62, -66, 70, -6, 0, 46); g.closePath(); g.fill(); g.stroke();
+    g.strokeStyle = 'rgba(255,255,255,0.6)'; g.lineWidth = 5 / k; g.lineCap = 'round'; g.beginPath(); g.arc(-26, -36, 16, PI * 1.05, PI * 1.5); g.stroke(); g.restore(); }
+  function ecg(g, x0, x1, y, t, o = {}) {                      // scrolling heartbeat trace between x0 and x1
+    const bpm = o.bpm ?? 80, a = o.a ?? 1, amp = o.amp ?? 60; if (a <= 0) return; g.save(); g.globalAlpha *= a; g.strokeStyle = colOf(o.col ?? 'accent'); g.lineWidth = o.w ?? 6; g.lineJoin = 'round'; g.lineCap = 'round'; g.beginPath();
+    for (let x = x0; x <= x1; x += 6) { const ph = (((x - x0) / (o.span ?? 260) * (bpm / 80) - t * bpm / 60) % 1 + 1) % 1, v = ph < .08 ? -ph / .08 * .25 : ph < .14 ? -.25 + (ph - .08) / .06 * 1.25 : ph < .2 ? 1 - (ph - .14) / .06 * 1.5 : ph < .26 ? -.5 + (ph - .2) / .06 * .5 : 0; x === x0 ? g.moveTo(x, y - v * amp) : g.lineTo(x, y - v * amp); }
+    g.stroke(); g.restore(); }
+  function desk(b, x, y, s = 1, o = {}) {      // school desk, side view. (x, y) = floor under the centre. Anchor .top = desk surface centre
+    b.push(x, y, s, 0, o.flip ? -1 : 1); b.box(-120, -150, 240, 18, { L: 20 }); b.line(-104, -132, -110, 0, { w: 9, prof: 'flat' }); b.line(104, -132, 110, 0, { w: 9, prof: 'flat' }); b.line(-106, -60, 106, -60, { w: 4, prof: 'flat' });
+    if (o.paper !== false) { b.fill([[-60, -152], [40, -152], [56, -176], [-44, -176]], { col: '#fbf7ee', L: 8 }); b.poly([[-60, -152], [40, -152], [56, -176], [-44, -176], [-60, -152]], { w: 3.5 }); }
+    const A = { top: b.pt(0, -152), paper: b.pt(0, -164) }; b.pop(); return A; }
+
+  function calendar(b, x, y, s = 1, o = {}) {  // tear-off calendar page. (x, y) = centre. o.head = month, o.big = day number
+    b.push(x, y, s, o.rot ?? 0); b.box(-130, -150, 260, 300, { col: '#fbf7ee', L: 40 }); b.box(-130, -150, 260, 78, { col: 'accent', L: 30 }); b.rect(-130, -150, 260, 300, { w: 7 }); for (const rx of [-70, 70]) b.arc(rx, -150, 13, PI * .9, PI * 2.1, { w: 6 }, 24);
+    if (o.head) b.text(o.head, 0, -92, { size: o.headSize ?? 44, col: 'paper', font: 'Baloo, Noto', weight: '800', L: 20 }); if (o.big != null) b.text(String(o.big), 0, 104, { size: o.bigSize ?? 170, font: 'Baloo, Inter', weight: '800', L: 40 });
+    const A = { centre: b.pt(0, 0), num: b.pt(0, 104) }; b.pop(); return A; }
+  function firework(g, x, y, r, p, o = {}) {                   // one firework shell: p 0 -> 1 (rise, burst, fade)
+    if (p <= 0 || p >= 1) return; const n = o.n ?? 16, col = o.col ?? st().accent; g.save(); g.lineCap = 'round';
+    if (p < .25) { g.strokeStyle = col; g.lineWidth = 4; g.globalAlpha *= .8; const yy = y + (1 - p / .25) * (o.rise ?? 380); g.beginPath(); g.moveTo(x, yy + 50); g.lineTo(x, yy); g.stroke(); }
+    else { const u = (p - .25) / .75, e = eout(u); g.globalAlpha *= 1 - u * u; for (let i = 0; i < n; i++) { const a = i / n * TAU + (o.rot ?? 0), r1 = r * e, r0 = r * e * .55, drop = u * u * r * .25; g.strokeStyle = i % 2 ? col : (o.col2 ?? '#d9a23a'); g.lineWidth = 5;
+        g.beginPath(); g.moveTo(x + Math.cos(a) * r0, y + Math.sin(a) * r0 + drop); g.lineTo(x + Math.cos(a) * r1, y + Math.sin(a) * r1 + drop); g.stroke(); g.fillStyle = g.strokeStyle; g.beginPath(); g.arc(x + Math.cos(a) * r1 * 1.08, y + Math.sin(a) * r1 * 1.08 + drop, 4.5, 0, TAU); g.fill(); } }
+    g.restore(); }
+
   // ------------------------------------------------------------------ overlay marks: emphasis, numbers, labels (screen space)
   function roll(g, text, x, y, p, o = {}) {         // odometer: digits spin and settle left to right. p 0 -> 1
     if (p <= 0) return; const size = o.size ?? 120; g.save(); g.font = `${o.weight ?? 800} ${size}px ${o.font ?? 'Baloo, Inter'}`; g.textBaseline = 'alphabetic'; g.textAlign = 'left'; g.fillStyle = colOf(o.col ?? null);
@@ -610,7 +634,7 @@ const NBX = (() => {
   function guides(g) { g.save(); g.strokeStyle = 'rgba(0,120,255,0.6)'; g.lineWidth = 3; g.setLineDash([12, 10]); g.strokeRect(SAFE.x0, SAFE.y0, SAFE.x1 - SAFE.x0, SAFE.y1 - SAFE.y0); g.fillStyle = 'rgba(255,0,0,0.08)'; g.fillRect(0, 0, W, 384); g.fillRect(0, 1440, W, 480); g.restore(); }
 
   return { SAFE, cl, mix, eio, eout, back, rng, builder, now, paintAll, scene, wipe,
-    ship, church, tomb, crater, chest, sack, pepperHeap, pepperVine, sign, seal, mudCity, key, padlock, slab, car, magnet, peaks, signboard, mixCol, pool, meteor, microbes, fieldLines,
+    heart, ecg, desk, calendar, firework, ship, church, tomb, crater, chest, sack, pepperHeap, pepperVine, sign, seal, mudCity, key, padlock, slab, car, magnet, peaks, signboard, mixCol, pool, meteor, microbes, fieldLines,
     ground, house, palm, boat, fort, bungalow, teaShop, teaGlass, lantern, oilLamp, tunnel, doorFrame, scroll, ola, person, crowd, brain, ticket, phone, coins, notes, thought, qmark, moon,
     flame, steam, birds, water, ripples, footprints, doorLeaf, magnifier, coin, pulse, eyes, burst, splat, beam, bubbles, rain,
     roll, hilite, underline, ring, cross, arrow, write, tag, kicker, stamp, ticks, guides };
