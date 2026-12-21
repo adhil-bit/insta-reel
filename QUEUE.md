@@ -1,6 +1,6 @@
 # Posting queue
 
-_Updated Mon 21 Dec, 04:09 PM IST. Times are approximate: each reel posts within about an hour of its slot._
+_Updated Mon 21 Dec, 04:10 PM IST. Times are approximate: each reel posts within about an hour of its slot._
 
 | # | Expected slot (IST) | Reel | Voice |
 |---|---|---|---|
@@ -84,7 +84,6 @@ _Updated Mon 21 Dec, 04:09 PM IST. Times are approximate: each reel posts within
 - jatinga-birds
 - k2-fake-lottery-color
 - k2-fake-news-color
-- k2-giving-color
 - k2-kalluvathukkal-facebook-v3
 - k2-overthinking-color
 - kalabhra-missing-300-years
