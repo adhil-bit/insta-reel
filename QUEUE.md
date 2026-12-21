@@ -8,7 +8,6 @@ _Updated Mon 21 Dec, 04:10 PM IST. Times are approximate: each reel posts within
 ## Being rendered (joins the queue when done)
 
 - elanthoor-case-2022-v3
-- forest-tramway-color
 - k2-1341-kochi
 - k2-1341-kochi-v2
 - k2-1341-kochi-v3
