@@ -1,0 +1,15 @@
+// HOOK · Rahul on the sofa with his phone, on the paper at frame 1. A "why did I pick this up?" bubble, then reels stream out of the screen and the minutes roll to twenty.
+NB.use('inkwash'); const c = makeCanvas(), g = c.getContext('2d'), D = DURATION, cl = NBX.cl;
+const RAHUL = { shirt: '#e0863a', bottom: 'pants', bottomCol: '#3d4a6a', hair: 'short' };
+const bell = (g, x, y, s, t, ring = 1) => { g.save(); g.translate(x, y); g.rotate(Math.sin(t * 26) * 0.22 * ring); g.scale(s, s); g.fillStyle = '#f6c85a'; g.strokeStyle = '#2b2420'; g.lineWidth = 6; g.lineJoin = 'round'; g.beginPath(); g.moveTo(-50, 30); g.quadraticCurveTo(-40, -60, 0, -64); g.quadraticCurveTo(40, -60, 50, 30); g.closePath(); g.fill(); g.stroke(); g.beginPath(); g.arc(0, 40, 14, 0, 6.283); g.fill(); g.stroke(); g.fillStyle = '#c2412d'; g.beginPath(); g.arc(40, -50, 20, 0, 6.283); g.fill(); g.stroke(); g.restore(); };
+const reelCard = (g, x, y, w, h, i, a = 1) => { g.save(); g.globalAlpha *= a; g.fillStyle = ['#f7c9bd', '#cfe3f2', '#dcebd0', '#fbe6a8', '#e6d4f0'][((i % 5) + 5) % 5]; g.strokeStyle = '#2b2420'; g.lineWidth = 4; g.beginPath(); g.roundRect(x - w / 2, y - h / 2, w, h, 12); g.fill(); g.stroke(); g.fillStyle = 'rgba(43,36,32,0.75)'; g.beginPath(); g.moveTo(x - 12, y - 16); g.lineTo(x + 16, y); g.lineTo(x - 12, y + 16); g.fill(); g.restore(); };
+const S = NBX.scene({ seed: 241 });
+S.cam([[0, 540, 1060, 1.0], [1.3, 540, 1070, 1.05, 'out'], [D, 560, 1070, 1.08]]);
+const back = S.layer(0.8), mid = S.layer(1);
+NBX.backdrop(back, '#bfe0c8', '#c98f6a', 1370, { top: 640, bottom: 1470 });
+mid.ink(-2.2, 0.1, b => { b.box(160, 1150, 520, 150, { col: '#3d8a8a' }); b.rect(160, 1150, 520, 150, { w: 7 }); b.box(140, 1040, 560, 120, { col: '#2f7070' }); b.rect(140, 1040, 560, 120, { w: 7 }); b.box(120, 1120, 60, 200, { col: '#2f7070' }); b.rect(120, 1120, 60, 200, { w: 7 }); b.box(660, 1120, 60, 200, { col: '#2f7070' }); b.rect(660, 1120, 60, 200, { w: 7 }); b.line(-200, 1370, 1280, 1370, { w: 6 }); b.line(190, 1300, 180, 1370, { w: 8 }); b.line(650, 1300, 660, 1370, { w: 8 }); });
+mid.live((g, t) => { const P = NBX.pal(g, 400, 1320, 300, t, { ...RAHUL, pose: 'phone', mood: t < 1.2 ? -0.1 : 0.2 });
+  for (let i = 0; i < 5; i++) { const ph = ((t - 1.2) * 0.9 + i / 5) % 1; if (t > 1.2) reelCard(g, P.hand[0] + 90 + ph * 300, P.hand[1] - 60 - ph * 330 + Math.sin(ph * 5 + i) * 20, 80 + ph * 40, 120 + ph * 60, i + Math.floor((t - 1.2) * 0.9), Math.sin(Math.PI * ph)); }
+  NBX.miniPhone(g, P.hand[0] + 6, P.hand[1] - 34, 0.8, { col: '#2b2420' }); NB.glow(g, P.hand[0] + 6, P.hand[1] - 34, 120, 'rgba(200,230,255,0.5)', 0.9);
+  NBX.bubbles(g, [{ x: 150, y: 850, w: 330, h: 84, t0: 0.4, text: 'എന്തിനാ എടുത്തത്?', size: 34 }], t); });
+window.renderFrame = function (t) { S.render(g, t, (g, t) => { NBX.roll(g, '20 മിനിറ്റ്', 340, 740, cl((t - 1.4) / 1.4), { size: 84, col: 'accent', font: 'Baloo, Noto' }); NBX.stamp(g, 'ഇപ്പോഴും സ്ക്രോൾ', 560, 1420, t, 3.0, { size: 60, rot: -0.04 }); NBX.ticks(g, 0, 6, t); }); };
