@@ -195,3 +195,33 @@ Skip: crime-alert, sex/relationship, party-politics and drug-statistics threads 
 8. **Kerala's matrilineal inheritance** (marumakkathayam): why property passed through women (TIL thread on Kerala wills).
 9. **There is another Kochi:** Kōchi city in Japan (fun fact, short reel).
 Skip: Lavasa (politics and litigation), stone temple car and Mahapurana thread (religious), crime cases, film and TV threads.
+
+## 21 Dec scout, ranked by Instagram signals
+Score = sends ×3 + hook ×2 + watch-through ×2 + comments ×1 (each 1–5, max 40). Instagram's head has said watch time, likes per reach and sends per reach are the main Reel signals, and that sends matter most for reaching non-followers. Our own data agrees: Kerala identity and pride reels get shared (Kasaragod 21 shares; Ezhimala and Kothayi thousands).
+
+### @unexplored.truths
+| # | Topic | Score | Hook line |
+|---|---|---|---|
+| 1 | Malabar is also in Australia: a Sydney suburb named after the SS Malabar wreck (1931), plus other "Malabars" worldwide | 37 | "Malabar in Australia?" |
+| 2 | Polish children saved by an Indian maharaja (1942); Poland still honours him | 36 | "Poland has a school named after an Indian king" |
+| 3 | Kappa (tapioca) isn't from Kerala: South America, then the Portuguese, then a Travancore famine | 36 | "Kerala's favourite food came from Brazil" |
+| 4 | The ₹50 note's stone chariot: Hampi, destroyed in 1565, forgotten for centuries (₹100 note: Rani ki Vav could be part 2) | 34 | "Look at your ₹50 note" |
+| 5 | Karolina Olsson slept 32 years (1876–1908) | 33 | "She went to sleep at 14 and woke at 46" |
+| 6 | Ramanujan's letter that almost went in Hardy's bin (1913) | 30 | |
+| 7 | San José galleon, $17B | 29 | |
+| 8 | Brendon Grimshaw's island | 28 | |
+| 9 | Rani Abbakka vs the Portuguese | 27 | |
+| 10 | Kuthiramalika's 122 carved horses | 26 | |
+| 11 | Loktak: the floating national park | 25 | |
+Skip: politics, religion, communal, crime, private missing persons.
+
+### @kathayum.sathyangalum
+| # | Topic | Score | Truth |
+|---|---|---|---|
+| 1 | "Fake stories we believed as kids" (swallow a seed and a tree grows...) | 38 | Kids trust adult testimony; parents' "instrumental lies" (Heyman et al. 2013) |
+| 2 | Pineapple-truck crash: locals helped instead of taking (9.7K upvotes) | 37 | Norms are contagious (Cialdini, Reno & Kallgren 1990) |
+| 3 | What you only appreciate about Kerala after leaving | 36 | Hedonic adaptation (Brickman et al. 1978) |
+| 4 | Can money buy happiness? | 35 | Killingsworth & Kahneman (2023) |
+| 5 | Why aren't kids confident? | 32 | Praise effort, not intelligence (Mueller & Dweck 1998) |
+| 6 | Abroad-job agency scams | 28 | Hope and sunk cost; check registration (eMigrate). Space it from other scam reels. |
+| 7 | Reverse culture shock (hating Kerala after Bangalore) | 27 | |
