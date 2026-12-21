@@ -1,0 +1,113 @@
+{
+  "priority": 0,
+  "post_on": "2099-01-01",
+  "category": "PSYCHOLOGY",
+  "english_sub": "MERE EXPOSURE EFFECT",
+  "series": "സത്യം #34",
+  "topic": {
+    "title": "ആദ്യം ഇഷ്ടമില്ലാത്ത പാട്ട്, പിന്നെ ഫേവറിറ്റ്",
+    "category": "PSYCHOLOGY",
+    "angle": "Story: a new song plays in every bus and shop; at first Arun finds it annoying, by week three he is humming it. Truth: the mere exposure effect (Zajonc, 1968): people rated unfamiliar words, faces and symbols more positively the more often they had seen them — familiarity breeds liking.",
+    "key_facts": [
+      "Zajonc (1968): in experiments with nonsense words, Chinese-like characters and photos of faces, items shown more often were rated more positively.",
+      "Later research found the effect even when people did not consciously remember seeing the items."
+    ],
+    "sources": []
+  },
+  "headline": [
+    "ആദ്യം ഇഷ്ടമില്ല",
+    "പിന്നെ ഫേവറിറ്റ്"
+  ],
+  "accent_words": [
+    "ഫേവറിറ്റ്"
+  ],
+  "thumbnail_ml": "ആദ്യം വെറുത്ത പാട്ട് പിന്നെ ഫേവറിറ്റ് ആകുന്നത് എന്തുകൊണ്ട്?",
+  "thumbnail_accent": [
+    "ഫേവറിറ്റ്"
+  ],
+  "cover_visual": "",
+  "hook_voiceover": "ആദ്യം കേട്ടപ്പോൾ അരുണിന് ആ പാട്ട് ഇഷ്ടമായില്ല. മൂന്നാഴ്ച കഴിഞ്ഞ് അവൻ അത് മൂളിക്കൊണ്ട് നടക്കുന്നു.",
+  "scenes": [
+    {
+      "voiceover": "പുതിയ ഒരു സിനിമാപ്പാട്ട്. ബസ്സിൽ, കടയിൽ, റീൽസിൽ. എവിടെ പോയാലും അത് തന്നെ.",
+      "caption": "എവിടെ പോയാലും അത് തന്നെ",
+      "highlight": "എവിടെ",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "ആദ്യ ആഴ്ച: ശല്യം. രണ്ടാമത്തെ ആഴ്ച: കുഴപ്പമില്ല. മൂന്നാമത്തെ ആഴ്ച: പ്ലേലിസ്റ്റിൽ ഒന്നാമത്.",
+      "caption": "ശല്യം → ഫേവറിറ്റ്",
+      "highlight": "ഫേവറിറ്റ്",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "സത്യം: 1968-ൽ സൈക്കോളജിസ്റ്റ് റോബർട്ട് സയോൺസ് ആളുകൾക്ക് അർത്ഥമില്ലാത്ത വാക്കുകളും ചിഹ്നങ്ങളും മുഖങ്ങളും കാണിച്ചു. കൂടുതൽ തവണ കണ്ടവ അവർക്ക് കൂടുതൽ ഇഷ്ടമായി.",
+      "caption": "കൂടുതൽ കണ്ടാൽ കൂടുതൽ ഇഷ്ടം",
+      "highlight": "ഇഷ്ടം",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "ഇതിന്റെ പേര് മിയർ എക്സ്പോഷർ ഇഫക്ട്. പരിചയം തലച്ചോറിന് സുരക്ഷിതം എന്ന് തോന്നിക്കുന്നു. അതുകൊണ്ടാണ് പരസ്യങ്ങൾ ഒരേ കാര്യം വീണ്ടും വീണ്ടും കാണിക്കുന്നത്.",
+      "caption": "പരിചയം = സുരക്ഷിതം",
+      "highlight": "പരിചയം",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "ആദ്യം ഇഷ്ടമില്ലാതെ പിന്നെ ഫേവറിറ്റ് ആയ ഒരു പാട്ട് ഏതാണ്? കമന്റിൽ പറയൂ.",
+      "caption": "നിങ്ങളുടെ പാട്ട്?",
+      "highlight": "പാട്ട്",
+      "kicker": "",
+      "labels": []
+    }
+  ],
+  "search_ml": [
+    "മിയർ എക്സ്പോഷർ",
+    "പാട്ട് ഇഷ്ടം സൈക്കോളജി",
+    "പരിചയം ഇഷ്ടം"
+  ],
+  "hashtags": [
+    "KathayumSathyangalum",
+    "MereExposure",
+    "Psychology",
+    "MusicMind",
+    "MalayalamReels"
+  ],
+  "fact_check": [
+    "Zajonc 1968 (JPSP monograph): mere exposure effect.",
+    "No real song, film or brand named; fictional character."
+  ],
+  "sound_plan": {
+    "drone": "A",
+    "layers": [
+      {
+        "type": "gong",
+        "clip": 3,
+        "at": 0.3,
+        "f": 147
+      }
+    ]
+  },
+  "reach": {
+    "relatable": "every viral film song",
+    "emotion": "recognition",
+    "useful": "why ads repeat",
+    "identity": "the friend humming that song",
+    "question": "ഏത് പാട്ട്?",
+    "curiosity": "why he likes it now",
+    "score": 8
+  },
+  "instagram_caption": "ആദ്യം വെറുത്ത പാട്ട് പിന്നെ ഫേവറിറ്റ് 🎵\n\nപുതിയ ഒരു സിനിമാപ്പാട്ട് ബസ്സിലും കടയിലും റീൽസിലും. ആദ്യ ആഴ്ച അരുണിന് ശല്യം; മൂന്നാം ആഴ്ച അത് അവന്റെ പ്ലേലിസ്റ്റിൽ ഒന്നാമത്.\n\nസത്യം: മിയർ എക്സ്പോഷർ ഇഫക്ട് (Zajonc, 1968). അർത്ഥമില്ലാത്ത വാക്കുകളും ചിഹ്നങ്ങളും മുഖങ്ങളും കാണിച്ചപ്പോൾ, കൂടുതൽ തവണ കണ്ടവ ആളുകൾക്ക് കൂടുതൽ ഇഷ്ടമായി. പരിചയം തലച്ചോറിന് സുരക്ഷിതം എന്ന് തോന്നിക്കുന്നു; അതുകൊണ്ടാണ് പരസ്യങ്ങൾ ഒരേ കാര്യം വീണ്ടും വീണ്ടും കാണിക്കുന്നത്.\n\nആദ്യം ഇഷ്ടമില്ലാതെ പിന്നെ ഫേവറിറ്റ് ആയ പാട്ട് ഏത്? 👇\nആ പാട്ട് എപ്പോഴും മൂളുന്ന സുഹൃത്തിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: Zajonc (1968), Journal of Personality and Social Psychology · Illustrations: animated\n\n#KathayumSathyangalum #MereExposure #Psychology #MusicMind #MalayalamReels",
+  "caption_final": "ആദ്യം വെറുത്ത പാട്ട് പിന്നെ ഫേവറിറ്റ് 🎵\n\nപുതിയ ഒരു സിനിമാപ്പാട്ട് ബസ്സിലും കടയിലും റീൽസിലും. ആദ്യ ആഴ്ച അരുണിന് ശല്യം; മൂന്നാം ആഴ്ച അത് അവന്റെ പ്ലേലിസ്റ്റിൽ ഒന്നാമത്.\n\nസത്യം: മിയർ എക്സ്പോഷർ ഇഫക്ട് (Zajonc, 1968). അർത്ഥമില്ലാത്ത വാക്കുകളും ചിഹ്നങ്ങളും മുഖങ്ങളും കാണിച്ചപ്പോൾ, കൂടുതൽ തവണ കണ്ടവ ആളുകൾക്ക് കൂടുതൽ ഇഷ്ടമായി. പരിചയം തലച്ചോറിന് സുരക്ഷിതം എന്ന് തോന്നിക്കുന്നു; അതുകൊണ്ടാണ് പരസ്യങ്ങൾ ഒരേ കാര്യം വീണ്ടും വീണ്ടും കാണിക്കുന്നത്.\n\nആദ്യം ഇഷ്ടമില്ലാതെ പിന്നെ ഫേവറിറ്റ് ആയ പാട്ട് ഏത്? 👇\nആ പാട്ട് എപ്പോഴും മൂളുന്ന സുഹൃത്തിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: Zajonc (1968), Journal of Personality and Social Psychology · Illustrations: animated\n\n#KathayumSathyangalum #MereExposure #Psychology #MusicMind #MalayalamReels",
+  "style": "naadu",
+  "twist_scene": 3,
+  "account": "2",
+  "theme": "inkwash",
+  "template": "explainer",
+  "opening": {
+    "type": "hero"
+  }
+}

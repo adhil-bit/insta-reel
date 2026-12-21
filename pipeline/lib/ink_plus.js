@@ -494,6 +494,21 @@ const NBX = (() => {
       if (i % 3 === 0) { const sx = vx - sd * 20; b.line(vx, vy, sx, vy + 12, { w: 2.4, prof: 'flat' }); for (let k = 0; k < 6; k++) b.disc(sx + (k % 2 ? 4 : -4), vy + 14 + k * 9, 5.5, { col: k < 2 ? '#4f7a45' : null, L: 2 }); } }
     const A = { top: b.pt(0, -h) }; b.pop(); return A; }
 
+  function stepTower(b, x, y, s = 1, o = {}) { // stepped stone tower (generic shore-temple outline, purely architectural). (x, y) = base centre; dash: true = a lost one
+    b.push(x, y, s); const n = o.tiers ?? 5, d = o.dash, col = o.col ?? null, st2 = { w: d ? 4 : 6, col, dash: d ? [10, 12] : null }; let w = 150, yy = 0; const out = [[-w, 0]];
+    for (let i = 0; i < n; i++) { const h = 74 - i * 6, nw = w - 24; out.push([-w, yy - 10], [-nw - 6, yy - 10], [-nw, yy - h]); yy -= h; w = nw; } out.push([-w * .55, yy - 34], [0, yy - 78], [w * .55, yy - 34]);
+    const R2 = out.slice(1, -3).reverse().map(([px, py]) => [-px, py]); const full = [...out, ...R2, [150, 0]];
+    if (!d) b.fill(full, { col: o.stone ?? '#cfc5b0', L: 80 }); b.poly([...full, full[0]], st2);
+    if (!d) { let w2 = 150, y2 = 0; for (let i = 0; i < n; i++) { const h = 74 - i * 6; b.line(-w2 + 8, y2 - 10, w2 - 8, y2 - 10, { w: 3, prof: 'flat' }); for (let k = -1; k <= 1; k++) b.rect(k * (w2 - 50) * .6 - 9, y2 - h + 18, 18, 26, { w: 2.6 }); y2 -= h; w2 -= 24; } b.fill([[-26, 0], [-26, -44], [0, -62], [26, -44], [26, 0]], { L: 20 }); b.line(0, yy - 78, 0, yy - 104, { w: 5, prof: 'tip' }); }
+    const A = { top: b.pt(0, yy - 104), centre: b.pt(0, yy / 2) }; b.pop(); return A; }
+  function stoneLion(b, x, y, s = 1, o = {}) { // weathered seated stone lion, facing left. (x, y) = base centre
+    b.push(x, y, s, 0, o.flip ? -1 : 1); const c2 = o.stone ?? '#a9a394';
+    b.fill([[-70, 0], [-78, -90], [-56, -160], [0, -180], [70, -130], [104, -50], [104, 0]], { col: c2, smooth: true, L: 60 }); b.loop([[-70, 0], [-78, -90], [-56, -160], [0, -180], [70, -130], [104, -50], [104, 0]], { w: 6 });
+    b.fill(ell(-58, -200, 70, 70, 0, TAU, 14).slice(0, -1), { col: '#8d887b', L: 30 }); b.circle(-58, -200, 70, { w: 6 }); for (let i = 0; i < 9; i++) { const a = i / 9 * TAU; b.line(-58 + Math.cos(a) * 50, -200 + Math.sin(a) * 50, -58 + Math.cos(a) * 66, -200 + Math.sin(a) * 66, { w: 3, prof: 'flat' }); }
+    b.fill(ell(-66, -200, 44, 42, 0, TAU, 12).slice(0, -1), { col: c2, L: 20 }); b.circle(-66, -200, 44, { w: 5 }); b.line(-92, -210, -78, -206, { w: 5 }); b.line(-58, -206, -44, -210, { w: 5 }); b.fill([[-78, -196], [-58, -196], [-68, -182]], { L: 4 }); b.curve([[-82, -172], [-68, -178], [-54, -172]], { w: 4 });
+    b.line(-50, -90, -54, 0, { w: 6 }); b.line(-14, -90, -12, 0, { w: 6 }); b.curve([[104, -30], [150, -60], [140, -120], [160, -140]], { w: 9, prof: 'tip' });
+    const A = { head: b.pt(-66, -200) }; b.pop(); return A; }
+
   // ------------------------------------------------------------------ live pieces (drawn every frame; cheap)
   function flame(g, x, y, s = 1, t = 0, o = {}) { const f = 1 + .14 * Math.sin(t * 11) + .07 * Math.sin(t * 17.3), a = o.a ?? 1; if (a <= 0) return; g.save(); g.globalAlpha *= a;
     if (o.glow !== 0) { const r = (o.glow ?? 150) * s * (.94 + .06 * f), gl = g.createRadialGradient(x, y - 14 * s, 3, x, y - 14 * s, r); gl.addColorStop(0, 'rgba(240,170,60,0.5)'); gl.addColorStop(.45, 'rgba(240,170,60,0.16)'); gl.addColorStop(1, 'rgba(240,170,60,0)'); g.fillStyle = gl; g.fillRect(x - r, y - r - 14 * s, 2 * r, 2 * r); }
@@ -597,6 +612,26 @@ const NBX = (() => {
         g.beginPath(); g.moveTo(x + Math.cos(a) * r0, y + Math.sin(a) * r0 + drop); g.lineTo(x + Math.cos(a) * r1, y + Math.sin(a) * r1 + drop); g.stroke(); g.fillStyle = g.strokeStyle; g.beginPath(); g.arc(x + Math.cos(a) * r1 * 1.08, y + Math.sin(a) * r1 * 1.08 + drop, 4.5, 0, TAU); g.fill(); } }
     g.restore(); }
 
+  function seaEdge(g, edge, y0, y1, t, o = {}) {               // sea filling everything right of x = edge (wavy shoreline); move edge to make the tide go out or come back
+    const col = o.col ?? 'rgba(61,107,140,0.55)'; g.save(); g.fillStyle = col; g.beginPath(); g.moveTo(1500, y0); for (let y = y0; y <= y1; y += 20) g.lineTo(edge + (y - y0) * (o.slant ?? -.25) + Math.sin(y * .04 + t * 2) * 12, y); g.lineTo(1500, y1); g.closePath(); g.fill();
+    g.strokeStyle = 'rgba(255,255,255,0.7)'; g.lineWidth = 5; g.lineCap = 'round'; g.beginPath(); for (let y = y0; y <= y1; y += 20) { const x = edge + (y - y0) * (o.slant ?? -.25) + Math.sin(y * .04 + t * 2) * 12; y === y0 ? g.moveTo(x, y) : g.lineTo(x, y); } g.stroke();
+    g.strokeStyle = 'rgba(255,255,255,0.4)'; g.lineWidth = 3; for (let i = 0; i < 7; i++) { const yy = y0 + 20 + i * (y1 - y0 - 30) / 7, x = Math.max(edge + 60, edge + 90 + ((i * 173 + t * 30) % 500)); g.beginPath(); g.moveTo(x, yy); g.quadraticCurveTo(x + 40, yy - 8, x + 80, yy); g.stroke(); } g.restore(); }
+
+  function note(g, x, y, s = 1, o = {}) {                      // a music note (o.two = beamed pair)
+    const a = o.a ?? 1; if (a <= 0) return; g.save(); g.globalAlpha *= a; g.translate(x, y); g.rotate(o.rot ?? 0); g.scale(s, s); g.fillStyle = g.strokeStyle = colOf(o.col ?? null); g.lineWidth = 6; g.lineCap = 'round';
+    const head = hx => { g.beginPath(); g.ellipse(hx, 0, 17, 12, -.4, 0, TAU); g.fill(); g.beginPath(); g.moveTo(hx + 15, -4); g.lineTo(hx + 15, -70); g.stroke(); };
+    head(0); if (o.two) { head(48); g.lineWidth = 12; g.beginPath(); g.moveTo(15, -68); g.lineTo(63, -68); g.stroke(); } else { g.beginPath(); g.moveTo(15, -70); g.quadraticCurveTo(44, -58, 36, -30); g.stroke(); } g.restore(); }
+  function musicNotes(g, x, y, t, o = {}) {                    // notes drifting up and out of a point, looping
+    const n = o.n ?? 5, a = o.a ?? 1; if (a <= 0) return; for (let i = 0; i < n; i++) { const ph = ((t * (o.speed ?? .35) + i / n) % 1), dir = (o.dir ?? 1), xx = x + dir * ph * (o.reach ?? 220) + Math.sin(ph * 7 + i * 2) * 26, yy = y - ph * (o.rise ?? 200) + Math.cos(i * 3) * 20;
+      note(g, xx, yy, (o.s ?? .7) * (.7 + .5 * ph), { a: a * Math.sin(PI * ph), rot: Math.sin(t * 2 + i) * .25, two: i % 2 === 0, col: o.col }); } }
+  function soundWaves(g, x, y, t, o = {}) { const a = o.a ?? 1; if (a <= 0) return; g.save(); g.strokeStyle = colOf(o.col ?? 'accent'); g.lineCap = 'round'; const ang = o.ang ?? 0; for (let i = 0; i < 3; i++) { const ph = ((t * 1.2 + i / 3) % 1), r = (o.r ?? 120) * (.3 + ph * .7); g.globalAlpha = a * (1 - ph); g.lineWidth = 7 * (1 - ph * .5); g.beginPath(); g.arc(x, y, r, ang - .7, ang + .7); g.stroke(); } g.restore(); }
+  function face(g, x, y, r, mood = 0, t = 0, o = {}) {         // simple face; mood -1 (annoyed) .. 0 .. +1 (delighted)
+    const a = o.a ?? 1; if (a <= 0) return; const m = cl(mood, -1, 1); g.save(); g.globalAlpha *= a; g.translate(x, y); g.fillStyle = o.col ?? mixCol([226, 150, 130], [242, 205, 120], (m + 1) / 2); g.strokeStyle = st().ink; g.lineWidth = r * .07; g.lineCap = 'round';
+    g.beginPath(); g.arc(0, 0, r, 0, TAU); g.fill(); g.stroke(); const bl = Math.pow(Math.max(0, Math.sin(t * 1.9 + x)), 40);
+    for (const sx of [-1, 1]) { g.fillStyle = st().ink; g.beginPath(); g.ellipse(sx * r * .36, -r * .14, r * .09, r * .12 * (1 - bl) * (m > .5 ? .5 : 1) + 1, 0, 0, TAU); g.fill(); g.beginPath(); g.moveTo(sx * r * .56, -r * .42 - r * .12 * Math.min(0, m) * -1 * -1 + (m < 0 ? r * .1 * m : 0)); g.lineTo(sx * r * .2, -r * .42 + (m < 0 ? -r * .16 * m : 0) - (m > 0 ? r * .06 * m : 0)); g.stroke(); }
+    g.beginPath(); g.moveTo(-r * .4, r * .42 - m * r * .08); g.quadraticCurveTo(0, r * .42 + m * r * .42, r * .4, r * .42 - m * r * .08); g.stroke(); g.restore(); }
+  function shield(b, x, y, s = 1, o = {}) { b.push(x, y, s); const p = [[0, -110], [86, -78], [80, 10], [50, 70], [0, 110], [-50, 70], [-80, 10], [-86, -78]]; b.fill(p, { col: o.col ?? '#5a8f5a', L: 50 }); b.poly([...p, p[0]], { w: 8 }); b.poly([[-36, -4], [-8, 30], [42, -40]], { w: 13, col: 'paper' }); const A = { centre: b.pt(0, 0) }; b.pop(); return A; }
+
   // ------------------------------------------------------------------ overlay marks: emphasis, numbers, labels (screen space)
   function roll(g, text, x, y, p, o = {}) {         // odometer: digits spin and settle left to right. p 0 -> 1
     if (p <= 0) return; const size = o.size ?? 120; g.save(); g.font = `${o.weight ?? 800} ${size}px ${o.font ?? 'Baloo, Inter'}`; g.textBaseline = 'alphabetic'; g.textAlign = 'left'; g.fillStyle = colOf(o.col ?? null);
@@ -626,7 +661,7 @@ const NBX = (() => {
     if (a <= 0) return; const yy = o.free ? y : cl(y, SAFE.y0 + 10, SAFE.y1 - 40), xx = o.free ? x : cl(x, SAFE.x0 + 120, SAFE.x1 - 120);   // free: true = local coordinates (inside a moved or rotated group), no clamping
     if (o.to) { g.save(); g.globalAlpha = a; g.strokeStyle = colOf(o.lineCol ?? null); g.lineWidth = 3.5; g.setLineDash([3, 11]); g.lineCap = 'round'; g.beginPath(); g.moveTo(xx, yy); g.lineTo(mix(xx, o.to[0], a), mix(yy, o.to[1], a)); g.stroke(); g.setLineDash([]); g.fillStyle = colOf(o.lineCol ?? null); g.beginPath(); g.arc(o.to[0], o.to[1], 7 * a, 0, TAU); g.fill(); g.restore(); }
     NB.label(g, text, xx, yy - (1 - a) * 14, a, { size: o.size ?? 46, rot: o.rot ?? -.025, bg: o.bg, col: o.col, font: o.font, weight: o.weight }); }
-  function kicker(g, text, x, y, a, o = {}) { if (a <= 0) return; g.save(); g.globalAlpha = a; g.font = `800 ${o.size ?? 28}px Inter`; g.textAlign = 'center'; g.fillStyle = colOf(o.col ?? 'accent'); g.fillText(text.toUpperCase().split('').join('\u200a'), x, cl(y, SAFE.y0 - 70, SAFE.y1)); g.restore(); }
+  function kicker(g, text, x, y, a, o = {}) { if (a <= 0) return; g.save(); g.globalAlpha = a; g.font = `800 ${o.size ?? 28}px Inter, Baloo, Noto`; g.textAlign = 'center'; g.fillStyle = colOf(o.col ?? 'accent'); g.fillText(/^[\x00-\x7f]*$/.test(text) ? text.toUpperCase().split('').join('\u200a') : text, x, cl(y, SAFE.y0 - 70, SAFE.y1)); g.restore(); }   // letter-spacing only for Latin text (it would break Malayalam shaping)
   function stamp(g, text, x, y, t, t0, o = {}) {    // red stamp that slams down at t0 (with a small ink burst)
     const p = cl((t - t0) / .22); if (p <= 0) return; splat(g, x, y, (o.size ?? 64) * 1.9, cl((t - t0) / .3), { col: 'accent', a: .16, seed: o.seed ?? 3, n: 14 }); NB.stamp(g, text, x, cl(y, SAFE.y0 - 40, SAFE.y1 - 30), p, o); burst(g, x, y, (o.size ?? 64) * 2.6, cl((t - t0 - .05) / .4), { n: 12 }); }
   function ticks(g, i, n, t, o = {}) {              // small chapter ticks: "you are here" across the reel (continuity device)
@@ -634,7 +669,7 @@ const NBX = (() => {
   function guides(g) { g.save(); g.strokeStyle = 'rgba(0,120,255,0.6)'; g.lineWidth = 3; g.setLineDash([12, 10]); g.strokeRect(SAFE.x0, SAFE.y0, SAFE.x1 - SAFE.x0, SAFE.y1 - SAFE.y0); g.fillStyle = 'rgba(255,0,0,0.08)'; g.fillRect(0, 0, W, 384); g.fillRect(0, 1440, W, 480); g.restore(); }
 
   return { SAFE, cl, mix, eio, eout, back, rng, builder, now, paintAll, scene, wipe,
-    heart, ecg, desk, calendar, firework, ship, church, tomb, crater, chest, sack, pepperHeap, pepperVine, sign, seal, mudCity, key, padlock, slab, car, magnet, peaks, signboard, mixCol, pool, meteor, microbes, fieldLines,
+    heart, ecg, desk, calendar, firework, note, musicNotes, soundWaves, face, shield, stepTower, stoneLion, seaEdge, ship, church, tomb, crater, chest, sack, pepperHeap, pepperVine, sign, seal, mudCity, key, padlock, slab, car, magnet, peaks, signboard, mixCol, pool, meteor, microbes, fieldLines,
     ground, house, palm, boat, fort, bungalow, teaShop, teaGlass, lantern, oilLamp, tunnel, doorFrame, scroll, ola, person, crowd, brain, ticket, phone, coins, notes, thought, qmark, moon,
     flame, steam, birds, water, ripples, footprints, doorLeaf, magnifier, coin, pulse, eyes, burst, splat, beam, bubbles, rain,
     roll, hilite, underline, ring, cross, arrow, write, tag, kicker, stamp, ticks, guides };
