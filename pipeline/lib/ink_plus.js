@@ -511,6 +511,23 @@ const NBX = (() => {
     b.line(-50, -90, -54, 0, { w: 6 }); b.line(-14, -90, -12, 0, { w: 6 }); b.curve([[104, -30], [150, -60], [140, -120], [160, -140]], { w: 9, prof: 'tip' });
     const A = { head: b.pt(-66, -200) }; b.pop(); return A; }
 
+  function tree(b, x, y, s = 1, o = {}) {      // round forest tree with a coloured canopy. (x, y) = base
+    b.push(x, y, s); const c1 = o.col ?? '#3f7a45', h = o.h ?? 260; b.curve([[0, 0], [4, -h * .5], [-2, -h]], { w: 22, prof: 'root', col: o.trunk ?? '#6a4c2e', amp: 1 }); b.curve([[2, -h * .55], [40, -h * .8]], { w: 9, prof: 'tip', col: o.trunk ?? '#6a4c2e' });
+    for (const [cx, cy, r] of [[-60, -h - 10, 78], [50, -h - 30, 88], [0, -h - 90, 80], [-20, -h + 20, 70], [90, -h + 30, 56]]) b.fill(ell(cx, cy, r, r * .78, 0, TAU, 14).slice(0, -1), { col: c1, a: .92, L: 20 });
+    b.arc(-10, -h - 40, 120, PI * 1.1, PI * 1.9, { w: 4, col: '#2f5a34' }, 92); const A = { top: b.pt(0, -h - 150) }; b.pop(); return A; }
+  function loco(b, x, y, s = 1, o = {}) {      // little steam tram engine, facing right. (x, y) = rail under its middle. Anchor .stack for NBX.steam
+    b.push(x, y, s, 0, o.flip ? -1 : 1); const c1 = o.col ?? '#2f6a5a';
+    b.box(-130, -150, 110, 110, { col: c1, L: 30 }); b.rect(-130, -150, 110, 110, { w: 6 }); b.box(-112, -134, 50, 40, { col: '#cfe6f2', L: 8 }); b.rect(-112, -134, 50, 40, { w: 4 }); b.box(-142, -164, 134, 16, { L: 10 });
+    b.fill([[-20, -40], [-20, -118], [120, -118], [140, -96], [140, -40]], { col: c1, L: 30 }); b.poly([[-20, -40], [-20, -118], [120, -118], [140, -96], [140, -40], [-20, -40]], { w: 6 }); b.box(84, -170, 26, 54, { L: 10 }); b.box(76, -182, 42, 14, { L: 6 }); b.disc(30, -124, 16, { col: '#d9a23a', L: 6 });
+    b.box(-140, -44, 290, 14, { col: '#c2412d', L: 10 }); b.fill([[150, -44], [176, -14], [150, -14]], { col: '#c2412d', L: 6 }); for (const wx of [-94, -10, 80]) { b.disc(wx, -26, 26, { L: 10 }); b.disc(wx, -26, 9, { col: 'paper', L: 3 }); } b.line(-94, -26, 80, -26, { w: 5, col: '#8d8d8d', prof: 'flat' });
+    const A = { stack: b.pt(97, -186), back: b.pt(-140, -30) }; b.pop(); return A; }
+  function logWagon(b, x, y, s = 1, o = {}) {  // flat wagon stacked with logs. (x, y) = rail under its middle
+    b.push(x, y, s); b.box(-110, -50, 220, 16, { col: '#6a4c2e', L: 10 }); b.rect(-110, -50, 220, 16, { w: 5 }); for (const wx of [-70, 70]) { b.disc(wx, -24, 24, { L: 10 }); b.disc(wx, -24, 8, { col: 'paper', L: 3 }); } b.line(-140, -40, -110, -40, { w: 5 });
+    const cols = o.cols ?? ['#b5803a', '#8a4a3a', '#b5803a']; for (const [lx, ly, i] of [[-56, -74, 0], [0, -74, 1], [56, -74, 2], [-28, -118, 1], [28, -118, 0]]) { b.box(lx - 30, ly - 22, 60, 44, { col: cols[i % cols.length], L: 6 }); b.fill(ell(lx + 30, ly, 12, 22, 0, TAU, 10).slice(0, -1), { col: '#e9c98a', L: 4 }); b.rect(lx - 30, ly - 22, 60, 44, { w: 4 }); b.arc(lx + 30, ly, 6, 0, TAU, { w: 2, prof: 'flat' }, 11); }
+    b.line(-106, -50, -106, -140, { w: 5 }); b.line(106, -50, 106, -140, { w: 5 }); b.pop(); return b; }
+  function railTrack(b, x0, x1, y, o = {}) {   // straight track with sleepers
+    for (let x = x0; x <= x1; x += 44) b.box(x - 7, y, 14, 20, { col: '#6a4c2e', L: 2 }); b.line(x0, y, x1, y, { w: 7, col: o.col ?? null }); b.line(x0, y + 22, x1, y + 22, { w: 4, col: 'gray' }); return b; }
+
   // ------------------------------------------------------------------ live pieces (drawn every frame; cheap)
   function flame(g, x, y, s = 1, t = 0, o = {}) { const f = 1 + .14 * Math.sin(t * 11) + .07 * Math.sin(t * 17.3), a = o.a ?? 1; if (a <= 0) return; g.save(); g.globalAlpha *= a;
     if (o.glow !== 0) { const r = (o.glow ?? 150) * s * (.94 + .06 * f), gl = g.createRadialGradient(x, y - 14 * s, 3, x, y - 14 * s, r); gl.addColorStop(0, 'rgba(240,170,60,0.5)'); gl.addColorStop(.45, 'rgba(240,170,60,0.16)'); gl.addColorStop(1, 'rgba(240,170,60,0)'); g.fillStyle = gl; g.fillRect(x - r, y - r - 14 * s, 2 * r, 2 * r); }
@@ -702,7 +719,7 @@ const NBX = (() => {
   function guides(g) { g.save(); g.strokeStyle = 'rgba(0,120,255,0.6)'; g.lineWidth = 3; g.setLineDash([12, 10]); g.strokeRect(SAFE.x0, SAFE.y0, SAFE.x1 - SAFE.x0, SAFE.y1 - SAFE.y0); g.fillStyle = 'rgba(255,0,0,0.08)'; g.fillRect(0, 0, W, 384); g.fillRect(0, 1440, W, 480); g.restore(); }
 
   return { SAFE, cl, mix, eio, eout, back, rng, builder, now, paintAll, scene, wipe,
-    backdrop, pal, miniPhone, envelope, heart, ecg, desk, calendar, firework, note, musicNotes, soundWaves, face, shield, stepTower, stoneLion, seaEdge, ship, church, tomb, crater, chest, sack, pepperHeap, pepperVine, sign, seal, mudCity, key, padlock, slab, car, magnet, peaks, signboard, mixCol, pool, meteor, microbes, fieldLines,
+    backdrop, pal, miniPhone, envelope, tree, loco, logWagon, railTrack, heart, ecg, desk, calendar, firework, note, musicNotes, soundWaves, face, shield, stepTower, stoneLion, seaEdge, ship, church, tomb, crater, chest, sack, pepperHeap, pepperVine, sign, seal, mudCity, key, padlock, slab, car, magnet, peaks, signboard, mixCol, pool, meteor, microbes, fieldLines,
     ground, house, palm, boat, fort, bungalow, teaShop, teaGlass, lantern, oilLamp, tunnel, doorFrame, scroll, ola, person, crowd, brain, ticket, phone, coins, notes, thought, qmark, moon,
     flame, steam, birds, water, ripples, footprints, doorLeaf, magnifier, coin, pulse, eyes, burst, splat, beam, bubbles, rain,
     roll, hilite, underline, ring, cross, arrow, write, tag, kicker, stamp, ticks, guides };
