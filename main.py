@@ -63,7 +63,18 @@ def build_reel(topic: dict, script: dict, folder: Path, codes: list[str] | None 
     provider = voice.get("provider", config.VOICE_PROVIDER)
     if config.ACCOUNT == "2" and not script.get("voice_provider"):
         script["voice_provider"] = "auto"   # page 2: past-reel Gemini voice first, free Microsoft voice if the quota is out
-    if script.get("narration_file"):                    # ready-made narration: cut it at the pauses, no TTS call
+    reuse = script.get("reuse_audio")                   # redraw of a finished reel: its audio track is copied bit for bit
+    if reuse:
+        import urllib.request
+        old = work / "old_reel.mp4"
+        urllib.request.urlretrieve(f"https://github.com/{reuse.get('repo', 'adhil-bit/insta-reel')}/releases/download/{reuse['release']}/reel.mp4", old)
+        fr = reuse["starts"] + [reuse["endcard"]]       # first frame of each scene, then of the end card
+        for i in range(len(scenes)):                    # silent stand-ins that give every scene its old length
+            run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=mono", "-t", f"{(fr[i + 1] - fr[i]) / 30 - config.SCENE_PADDING:.5f}",
+                 "-c:a", "pcm_s16le", "-f", "wav", str(work / f"voice_{i}.mp3")])
+        provider = "reused"
+        print(f"  voice and music copied unchanged from {reuse['release']}")
+    elif script.get("narration_file"):                    # ready-made narration: cut it at the pauses, no TTS call
         media.split_narration(Path(script["narration_file"]), [work / f"voice_{i}.mp3" for i in range(len(scenes))], script.get("narration_cuts"))
         provider = "file"
         print("  using the recorded narration file (cut at the pauses between lines)")
@@ -125,7 +136,7 @@ def build_reel(topic: dict, script: dict, folder: Path, codes: list[str] | None 
     # Keep reels short: if the narration runs long, speed it up a little (pitch stays natural)
     total = sum(durations) + config.END_CARD_SECONDS
     factor = min(config.MAX_SPEEDUP, total / config.TARGET_SECONDS)
-    if factor > 1.02:
+    if factor > 1.02 and not reuse:
         for i in range(len(scenes)):
             f = work / f"voice_{i}.mp3"
             if provider == "edge":           # re-record at a faster speaking rate: sounds natural
@@ -217,7 +228,11 @@ def build_reel(topic: dict, script: dict, folder: Path, codes: list[str] | None 
         bed = sound.make_bed(durations, script["category"], work / "bed.wav")
         if template == "explainer":                      # livelier score: plucked arpeggio, soft pulse, hats
             bed = sound.add_pulse(bed, sum(durations), work / "bed_pulse.wav")
-    final = video.add_music(joined, folder / "reel.mp4", bed=bed)
+    if reuse:
+        final = folder / "reel.mp4"
+        run(["ffmpeg", "-y", "-v", "error", "-i", str(joined), "-i", str(work / "old_reel.mp4"), "-map", "0:v:0", "-map", "1:a:0", "-c", "copy", "-movflags", "+faststart", str(final)])
+    else:
+        final = video.add_music(joined, folder / "reel.mp4", bed=bed)
     try:
         from pipeline import thumbnail
         bg = _frame_at(visuals[0], work, 0.8)

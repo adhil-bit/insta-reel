@@ -146,7 +146,7 @@ JS = """
 NB_INK, NB_RED = "#2b2420", "#c2412d"
 # genre themes: (ink, accent). Light papers get dark text; retro puts text on cream paper labels; manim keeps the dark overlay.
 THEMES = {"notebook": ("#2b2420", "#c2412d"), "inkwash": ("#1b1b1b", "#b5281f"), "whiteboard": ("#1f2a44", "#2a6fdb"),
-          "retro": ("#141414", "#8f1d12"), "manim": ("#ececec", "#58c4dd")}
+          "retro": ("#141414", "#8f1d12"), "manim": ("#ececec", "#58c4dd"), "studio": ("#ffffff", "#ffd23f")}
 LIGHT = {"notebook", "inkwash", "whiteboard", "retro"}
 
 
@@ -158,6 +158,8 @@ def _theme(script: dict):
 def _nb_css(theme: str = "notebook") -> str:
     """Text overlay for the genre themes (the animation draws the paper)."""
     ink, acc = THEMES[theme]
+    if theme == "studio":
+        return ""                              # full-colour scenes: see _design_css
     if theme == "manim":
         return f"""
 .head {{ font:800 76px/1.12 Baloo, Noto, Inter; text-transform:none; letter-spacing:0; text-shadow:0 0 24px {acc}66; }}
@@ -264,13 +266,13 @@ def page(kind: str, script: dict, scene: dict, duration: float, speech: float) -
         body += f'<div class="disc">{html.escape(script["disclaimer"])}</div>'
     body += "".join(f'<div class="pill" id="pill{i}" style="left:{p["x"] * 100}%;top:{p["y"] * 100}%"><i></i>{html.escape(p["text"])}</div>'
                     for i, p in enumerate(pills))
-    state = json.dumps({"chunks": chunks, "pills": pills, "beat": round(duration, 3) if kind != "cover" and duration > 4.5 else 0},
+    state = json.dumps({"chunks": chunks, "pills": pills, "beat": round(duration, 3) if kind != "cover" and duration > 4.5 and th != "studio" else 0},
                        ensure_ascii=False)
     globe_html = (GLOBE.replace("%(OPEN)s", json.dumps(dict(gopen, accent=accent), ensure_ascii=False))
                   .replace("%(D)s", f"{duration:.3f}")) if globe_on else ""
     globe_mark, globe_js = (globe_html.split("<script>", 1)[0], "<script>" + globe_html.split("<script>", 1)[1]) if globe_on else ("", "")
     return (f'<style>{_css(accent)}{_nb_css(th) if th else ""}{_naadu_css() if script.get("style") == "naadu" else ""}{_design_css(script)}</style><div class="ov{' kcover' if kind == 'cover' else ''}">{globe_mark}<div class="vig"></div>{body}'
-            f'<div class="src">Sources: {html.escape(src)} · Animated illustration</div></div>' + JS.replace("%(STATE)s", state) + globe_js)
+            f'<div class="src">{("Sources: " + html.escape(src) + " · ") if src else ""}Animated illustration</div></div>' + JS.replace("%(STATE)s", state) + globe_js)
 
 
 def clean_frame(code: str, accent: str, duration: float, out: Path, at: float = 0.8) -> Path:
@@ -344,6 +346,20 @@ document.fonts.ready.then(function fitKick() {{ const k = document.getElementByI
 
 def _design_css(script: dict) -> str:
     """Per-reel design template overrides (see pipeline/lib/designs.js and docs/design-methods.md)."""
+    if _theme(script) == "studio":           # white text with a thick dark outline: readable on any colour
+        o = "#2a1838"
+        edge = ", ".join(f"{x}px {y}px 0 {o}" for x, y in [(5,0),(-5,0),(0,5),(0,-5),(4,4),(-4,4),(4,-4),(-4,-4)])
+        return f"""
+.vig, .shade {{ display:none !important; }}
+.claim, .head, .cover .kick {{ color:#fff !important; text-shadow:{edge}, 0 10px 22px rgba(30,10,45,.45) !important; font-family:Baloo, Noto !important; text-transform:none; letter-spacing:0; }}
+.claim, .head {{ top:290px !important; }}
+.claim b, .head b, .cover .kick b {{ color:#ffd23f !important; font-weight:800 !important; }}
+.claim .eng, .kicker, .cover .big, .cover .big b {{ color:#fff !important; font:800 28px Inter !important; letter-spacing:5px !important; text-transform:uppercase; text-shadow:0 0 6px {o}, 0 0 6px {o}, 0 2px 10px {o} !important; }}
+.brand {{ top:232px !important; left:0 !important; right:0; text-align:center; color:#fff !important; text-shadow:0 0 8px {o}, 0 2px 8px {o}; }} .brand em {{ color:{o} !important; background:#ffd23f; border-color:#ffd23f !important; text-shadow:none; }}
+.sub {{ left:50% !important; right:auto !important; bottom:420px !important; margin-left:-440px; width:880px; box-sizing:border-box; background:none !important; color:#fff !important; font:800 58px/1.3 Baloo, Noto !important; padding:0 !important; text-shadow:{edge}, 0 6px 16px rgba(30,10,45,.55) !important; }}
+.sub span.on {{ color:#ffd23f !important; }}
+.src {{ color:rgba(255,255,255,.72) !important; text-shadow:0 0 5px {o}, 0 1px 4px {o}; bottom:350px !important; }}
+"""
     d = script.get("design")
     C = {
         "newsprint": ("#1b1a17", "#C8302B", "none", "#F4EEDD", "#1b1a17", "border-left:12px solid #C8302B; border-radius:0; box-shadow:0 8px 22px rgba(60,40,10,.35);", "Baloo", "rgba(236,228,207,.0)"),
