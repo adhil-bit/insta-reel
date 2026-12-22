@@ -1,0 +1,127 @@
+{
+  "priority": 0,
+  "post_on": "2099-01-01",
+  "category": "PSYCHOLOGY",
+  "english_sub": "EXAM STRESS CURVE",
+  "series": "സത്യം #35",
+  "topic": {
+    "title": "പരീക്ഷപ്പേടി: അൽപ്പം നല്ലത്, കൂടിയാൽ കെണി",
+    "category": "PSYCHOLOGY",
+    "angle": "Story: Meera studies all night and blanks in the exam hall; her slightly nervous friend does well. Truth: performance rises with arousal up to a point, then falls (Yerkes–Dodson, 1908); and students told that nervous arousal helps them did better on a maths test (Jamieson et al., 2010).",
+    "key_facts": [
+      "Yerkes & Dodson (1908): performance improves with arousal up to an optimal level, then declines (the inverted U).",
+      "Jamieson, Mendes, Blackstock & Schmader (2010): students told that arousal can improve performance scored higher on GRE math practice questions."
+    ],
+    "sources": []
+  },
+  "headline": [
+    "പരീക്ഷപ്പേടി",
+    "അൽപ്പം നല്ലത്"
+  ],
+  "accent_words": [
+    "അൽപ്പം"
+  ],
+  "thumbnail_ml": "പരീക്ഷ ഹാളിൽ എല്ലാം മറന്നുപോകുന്നത് എന്തുകൊണ്ട്?",
+  "thumbnail_accent": [
+    "മറന്നുപോകുന്നത്"
+  ],
+  "cover_visual": "",
+  "hook_voiceover": "രാത്രി മുഴുവൻ പഠിച്ചു. പരീക്ഷ ഹാളിൽ ചോദ്യപേപ്പർ കയ്യിൽ കിട്ടി. തല ശൂന്യം. ഒന്നും ഓർമ്മയില്ല.",
+  "scenes": [
+    {
+      "voiceover": "മീര. എല്ലാം പഠിച്ചതാണ്. പക്ഷേ ഹൃദയം വേഗത്തിൽ മിടിക്കുന്നു. കൈ വിറയ്ക്കുന്നു.",
+      "caption": "ഹൃദയം വേഗത്തിൽ",
+      "highlight": "ഹൃദയം",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "തൊട്ടടുത്ത് അവളുടെ കൂട്ടുകാരി. അവൾക്കും ചെറിയ പേടിയുണ്ട്. പക്ഷേ അവൾ നന്നായി എഴുതി.",
+      "caption": "ചെറിയ പേടി, നല്ല എഴുത്ത്",
+      "highlight": "ചെറിയ",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "സത്യം: 1908-ലെ യെർക്സ്-ഡോഡ്സൺ നിയമം. ഒരു പരിധി വരെ ടെൻഷൻ പ്രകടനം കൂട്ടും. അത് കഴിഞ്ഞാൽ പ്രകടനം താഴേക്ക്. ഒരു മലയുടെ ആകൃതി.",
+      "caption": "ഒരു പരിധി വരെ മാത്രം",
+      "highlight": "പരിധി",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "2010-ലെ ഒരു പഠനം: ഹൃദയമിടിപ്പ് നിങ്ങളെ സഹായിക്കും എന്ന് പറഞ്ഞുകൊടുത്ത വിദ്യാർത്ഥികൾ കണക്ക് പരീക്ഷയിൽ കൂടുതൽ മാർക്ക് നേടി. പേടിയെ ശത്രുവായി കാണേണ്ട.",
+      "caption": "പേടി ഒരു ഇന്ധനം",
+      "highlight": "ഇന്ധനം",
+      "kicker": "",
+      "labels": []
+    },
+    {
+      "voiceover": "നിങ്ങൾ പരീക്ഷയിൽ എല്ലാം മറന്നുപോയ ഒരു അനുഭവം ഉണ്ടോ? കമന്റിൽ പറയൂ.",
+      "caption": "നിങ്ങൾക്കുണ്ടോ?",
+      "highlight": "നിങ്ങൾക്കുണ്ടോ",
+      "kicker": "",
+      "labels": []
+    }
+  ],
+  "search_ml": [
+    "പരീക്ഷപ്പേടി",
+    "യെർക്സ് ഡോഡ്സൺ",
+    "പരീക്ഷ ടെൻഷൻ"
+  ],
+  "hashtags": [
+    "KathayumSathyangalum",
+    "ExamStress",
+    "Psychology",
+    "Students",
+    "MalayalamReels"
+  ],
+  "fact_check": [
+    "Yerkes–Dodson 1908 inverted U.",
+    "Jamieson et al. 2010 JESP: arousal reappraisal improved GRE math scores.",
+    "Fictional characters."
+  ],
+  "sound_plan": {
+    "drone": "A",
+    "layers": [
+      {
+        "type": "gong",
+        "clip": 3,
+        "at": 0.3,
+        "f": 147
+      }
+    ]
+  },
+  "reach": {
+    "relatable": "every student and parent",
+    "emotion": "recognition",
+    "useful": "make nerves work for you",
+    "identity": "students before exams",
+    "question": "നിങ്ങൾക്കുണ്ടോ?",
+    "curiosity": "why she blanked",
+    "score": 8
+  },
+  "instagram_caption": "പരീക്ഷ ഹാളിൽ എല്ലാം മറന്നുപോകുന്നത് എന്തുകൊണ്ട്? 📝\n\nരാത്രി മുഴുവൻ പഠിച്ച മീര പരീക്ഷ ഹാളിൽ എല്ലാം മറന്നു. ചെറിയ പേടിയുണ്ടായിരുന്ന കൂട്ടുകാരി നന്നായി എഴുതി.\n\nസത്യം: യെർക്സ്-ഡോഡ്സൺ നിയമം (1908): ഒരു പരിധി വരെ ടെൻഷൻ പ്രകടനം കൂട്ടും; അത് കഴിഞ്ഞാൽ താഴേക്ക്. 2010-ലെ ഒരു പഠനത്തിൽ (Jamieson et al.) ഹൃദയമിടിപ്പ് സഹായിക്കും എന്ന് പറഞ്ഞുകൊടുത്ത വിദ്യാർത്ഥികൾ കണക്ക് ചോദ്യങ്ങളിൽ കൂടുതൽ മാർക്ക് നേടി. പേടിയെ ശത്രുവായല്ല, ഇന്ധനമായി കാണൂ.\n\nപരീക്ഷയിൽ എല്ലാം മറന്നുപോയ അനുഭവം ഉണ്ടോ? 👇\nപരീക്ഷയ്ക്ക് പഠിക്കുന്ന ആ സുഹൃത്തിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: Yerkes & Dodson (1908) · Jamieson et al. (2010) · Illustrations: animated\n\n#KathayumSathyangalum #ExamStress #Psychology #Students #MalayalamReels",
+  "caption_final": "പരീക്ഷ ഹാളിൽ എല്ലാം മറന്നുപോകുന്നത് എന്തുകൊണ്ട്? 📝\n\nരാത്രി മുഴുവൻ പഠിച്ച മീര പരീക്ഷ ഹാളിൽ എല്ലാം മറന്നു. ചെറിയ പേടിയുണ്ടായിരുന്ന കൂട്ടുകാരി നന്നായി എഴുതി.\n\nസത്യം: യെർക്സ്-ഡോഡ്സൺ നിയമം (1908): ഒരു പരിധി വരെ ടെൻഷൻ പ്രകടനം കൂട്ടും; അത് കഴിഞ്ഞാൽ താഴേക്ക്. 2010-ലെ ഒരു പഠനത്തിൽ (Jamieson et al.) ഹൃദയമിടിപ്പ് സഹായിക്കും എന്ന് പറഞ്ഞുകൊടുത്ത വിദ്യാർത്ഥികൾ കണക്ക് ചോദ്യങ്ങളിൽ കൂടുതൽ മാർക്ക് നേടി. പേടിയെ ശത്രുവായല്ല, ഇന്ധനമായി കാണൂ.\n\nപരീക്ഷയിൽ എല്ലാം മറന്നുപോയ അനുഭവം ഉണ്ടോ? 👇\nപരീക്ഷയ്ക്ക് പഠിക്കുന്ന ആ സുഹൃത്തിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: Yerkes & Dodson (1908) · Jamieson et al. (2010) · Illustrations: animated\n\n#KathayumSathyangalum #ExamStress #Psychology #Students #MalayalamReels",
+  "style": "naadu",
+  "twist_scene": 3,
+  "account": "2",
+  "theme": "studio",
+  "template": "explainer",
+  "opening": {
+    "type": "hero"
+  },
+  "cine": false,
+  "reuse_audio": {
+    "release": "k2-exam-stress-curve",
+    "starts": [
+      0,
+      205,
+      370,
+      534,
+      796,
+      1108
+    ],
+    "endcard": 1227
+  }
+}
