@@ -2,25 +2,44 @@
   "account": {
     "username": "kathayum.sathyangalum",
     "followers_count": 36,
-    "follows_count": 43,
-    "media_count": 47,
+    "follows_count": 44,
+    "media_count": 48,
     "id": "28928446133444446"
   },
   "reels": [
     {
+      "id": "18086549519361776",
+      "timestamp": "2026-12-22T01:32:24+0000",
+      "like_count": 0,
+      "comments_count": 0,
+      "permalink": "https://www.instagram.com/reel/DhO4SRzBZTq/",
+      "title": "വ്യാജ വാർത്ത · ഫോർവേഡ് മെസ്സേജ് · ഫാമിലി ഗ്രൂപ്പ്",
+      "views": 197,
+      "reach": 169,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 7392,
+      "ig_reels_video_view_total_time": 1168088,
+      "extra_errors": {
+        "follows": "The Media Insights API does not support the follows metric for this media product type.",
+        "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
+      }
+    },
+    {
       "id": "18665812396045958",
       "timestamp": "2026-12-21T01:32:50+0000",
-      "like_count": 10,
+      "like_count": 25,
       "comments_count": 0,
       "permalink": "https://www.instagram.com/reel/DhMTiuBszfW/",
       "title": "90s kids കേരളം · നൊസ്റ്റാൾജിയ സൈക്കോളജി · റോസി റിട്രോസ്പെക്ഷൻ",
-      "views": 678,
-      "reach": 618,
-      "saved": 2,
+      "views": 1190,
+      "reach": 1083,
+      "saved": 4,
       "shares": 0,
-      "total_interactions": 12,
-      "ig_reels_avg_watch_time": 10061,
-      "ig_reels_video_view_total_time": 6177854,
+      "total_interactions": 29,
+      "ig_reels_avg_watch_time": 9593,
+      "ig_reels_video_view_total_time": 10638835,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -299,13 +318,13 @@
       "comments_count": 1,
       "permalink": "https://www.instagram.com/reel/Dggh-2MgtRI/",
       "title": "കണ്ണൂർ പ്രേതകഥ · വെള്ളിക്കീൽ · വളപട്ടണം പാലം",
-      "views": 1936,
+      "views": 1937,
       "reach": 1739,
       "saved": 10,
       "shares": 150,
       "total_interactions": 178,
-      "ig_reels_avg_watch_time": 8700,
-      "ig_reels_video_view_total_time": 15322380,
+      "ig_reels_avg_watch_time": 8696,
+      "ig_reels_video_view_total_time": 15322924,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -553,25 +572,6 @@
       "total_interactions": 27,
       "ig_reels_avg_watch_time": 14401,
       "ig_reels_video_view_total_time": 17238160,
-      "extra_errors": {
-        "follows": "The Media Insights API does not support the follows metric for this media product type.",
-        "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
-      }
-    },
-    {
-      "id": "17899544055418350",
-      "timestamp": "2026-11-25T02:35:42+0000",
-      "like_count": 3,
-      "comments_count": 0,
-      "permalink": "https://www.instagram.com/reel/DgJeEy-yedl/",
-      "title": "അയ്യങ്കാളി · വില്ലുവണ്ടി യാത്ര · സാധുജന പരിപാലന സംഘം",
-      "views": 141,
-      "reach": 131,
-      "saved": 1,
-      "shares": 0,
-      "total_interactions": 4,
-      "ig_reels_avg_watch_time": 6418,
-      "ig_reels_video_view_total_time": 847215,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
