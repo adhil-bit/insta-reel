@@ -1,6 +1,6 @@
 # Posting queue
 
-_Updated Mon 21 Dec, 04:12 PM IST. Times are approximate: each reel posts within about an hour of its slot._
+_Updated Tue 22 Dec, 07:02 AM IST. Times are approximate: each reel posts within about an hour of its slot._
 
 | # | Expected slot (IST) | Reel | Voice |
 |---|---|---|---|
@@ -202,6 +202,7 @@ _Updated Mon 21 Dec, 04:12 PM IST. Times are approximate: each reel posts within
 
 | Reel | Posted (UTC) |
 |---|---|
+| വ്യാജ വാർത്ത വേഗം ഓടുന്നത് എന്തുകൊണ്ട്? | 2026-12-22T01:32 |
 | അന്നത്തെ കാലം ആയിരുന്നു നല്ലത്? | 2026-12-21T01:32 |
 | ഒരു അക്കം മാറി: നിയർ-മിസ് ഇഫക്ട് | 2026-12-19T01:32 |
 | ലോൺ ആപ്പ് ഭീഷണി: നാണക്കേടിന്റെ കെണി | 2026-12-20T01:33 |
@@ -211,4 +212,3 @@ _Updated Mon 21 Dec, 04:12 PM IST. Times are approximate: each reel posts within
 | പഠിച്ചവരും വിടാത്ത അന്ധവിശ്വാസങ്ങൾ | 2026-12-15T01:33 |
 | ദേജാ വു: ആദ്യമായി വന്ന സ്ഥലം, പക്ഷേ മുൻപ് കണ്ടതുപോലെ | 2026-12-11T01:34 |
 | ടാസ്ക് തട്ടിപ്പ്: ആദ്യം 1,077, പിന്നെ രണ്ടര ലക്ഷം | 2026-12-09T01:33 |
-| വാങ്ങാൻ തീരുമാനിച്ചു. ഇപ്പോൾ എല്ലായിടത്തും അത്. | 2026-12-12T01:32 |
