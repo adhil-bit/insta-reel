@@ -353,6 +353,7 @@ def _design_css(script: dict) -> str:
 .vig, .shade {{ display:none !important; }}
 .claim, .head, .cover .kick {{ color:#fff !important; text-shadow:{edge}, 0 10px 22px rgba(30,10,45,.45) !important; font-family:Baloo, Noto !important; text-transform:none; letter-spacing:0; }}
 .claim, .head {{ top:290px !important; }}
+.claim {{ font-size:{78 if len(script.get('thumbnail_ml') or '') > 36 else 94}px !important; line-height:1.12 !important; }}
 .claim b, .head b, .cover .kick b {{ color:#ffd23f !important; font-weight:800 !important; }}
 .claim .eng, .kicker, .cover .big, .cover .big b {{ color:#fff !important; font:800 28px Inter !important; letter-spacing:5px !important; text-transform:uppercase; text-shadow:0 0 6px {o}, 0 0 6px {o}, 0 2px 10px {o} !important; }}
 .brand {{ top:232px !important; left:0 !important; right:0; text-align:center; color:#fff !important; text-shadow:0 0 8px {o}, 0 2px 8px {o}; }} .brand em {{ color:{o} !important; background:#ffd23f; border-color:#ffd23f !important; text-shadow:none; }}

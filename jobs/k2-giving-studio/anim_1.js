@@ -1,0 +1,20 @@
+const c = makeCanvas(), g = c.getContext("2d"), D = DURATION, S = ST, { seg, io, out, back, lerp: L } = ST, INK = S.INK;
+const BADGE = 'സത്യം #31';
+const heart = (x, y, s, col = '#ff4d6d') => S.at(g, x, y, s, 0, () => S.shape(g, () => { g.moveTo(0, 34); g.bezierCurveTo(-64, -6, -44, -56, 0, -24); g.bezierCurveTo(44, -56, 64, -6, 0, 34); }, col, 7));
+const pot = (x, y, s, r = 0) => S.at(g, x, y, s, r, () => { S.shape(g, () => { g.moveTo(-50, -190); g.bezierCurveTo(-190, -170, -170, 10, -70, 14); g.lineTo(70, 14); g.bezierCurveTo(170, 10, 190, -170, 50, -190); g.closePath(); }, '#c4623c', 9); S.ell(g, 0, -192, 56, 20, '#a34c2c', 8); S.rect(g, -34, -198, 68, 11, 5, INK, 0); g.globalAlpha = .3; S.ell(g, -74, -120, 22, 44, '#fff', 0, INK, .3); g.globalAlpha = 1; for (let i = 0; i < 6; i++) S.ell(g, -100 + i * 40, -70, 8, 8, '#ffd98a', 0); });
+const lantern = (x, y, r, t) => { S.line(g, [[x, y - 500], [x, y - r]], INK, 5); S.glow(g, x, y, r * 3, 'rgba(255,210,110,.9)', .75 + .25 * Math.sin(t * 3 + x)); S.star5(g, x, y, r, '#ff5d5d', 8, Math.sin(t * 1.2 + x) * .06); S.star5(g, x, y, r * .55, '#ffe08a', 0, Math.sin(t * 1.2 + x) * .06); };
+const night = (cam, t) => { S.layer(g, cam, .2, () => { S.sky(g, ['#14164a', '#2c2f7c', '#5a4a9c']); S.stars(g, t, 44, 5, -100, 200, 1300, 1000); }); };
+const shawl = h => { S.shape(h, () => { h.moveTo(-60, 6); h.bezierCurveTo(-150, 20, -170, 90, -160, 250); h.lineTo(-40, 330); h.quadraticCurveTo(-24, 160, 0, 90); h.quadraticCurveTo(24, 160, 40, 330); h.lineTo(160, 250); h.bezierCurveTo(170, 90, 150, 20, 60, 6); h.quadraticCurveTo(0, 70, -60, 6); }, '#e5383b', 8); for (let i = 0; i < 4; i++) for (const d of [-1, 1]) S.ell(h, d * (104 - i * 8), 90 + i * 52, 9, 9, '#ffd23f', 0); for (let i = 0; i < 5; i++) for (const d of [-1, 1]) S.line(h, [[d * (50 + i * 24), 322 - i * 14], [d * (50 + i * 24), 348 - i * 14]], '#ffd23f', 6); };
+const ball = (x, y, r, a) => S.at(g, x, y, 1, a, () => { S.ell(g, 0, 0, r, r, '#fff', 9); const p = q => [0, 1, 2, 3, 4].map(i => { const b = -1.57 + i * 1.2566; return [q[0] + Math.cos(b) * q[2], q[1] + Math.sin(b) * q[2]]; }); S.poly(g, p([0, 0, r * .36]), INK, 0); g.save(); g.beginPath(); g.arc(0, 0, r - 3, 0, 7); g.clip(); for (let i = 0; i < 5; i++) { const b = -1.57 + i * 1.2566; S.line(g, [[Math.cos(b) * r * .36, Math.sin(b) * r * .36], [Math.cos(b) * r * .74, Math.sin(b) * r * .74]], INK, 6); S.poly(g, p([Math.cos(b) * r, Math.sin(b) * r, r * .3]), INK, 0); } g.restore(); });
+window.renderFrame = t => {
+  const b = 2.0, cam = { x: 540, y: 1000, z: 1.02 + io(seg(t, 0, D)) * .06 };
+  S.layer(g, cam, .3, () => { S.sky(g, ['#ff9b52', '#ffc06b', '#ffe6a8']); S.rays(g, 540, 1000, 16, t); });
+  S.layer(g, cam, .7, () => { const n = ['ആഗസ്റ്റ്', 'സെപ്റ്റംബർ', 'ഒക്ടോബർ', 'നവംബർ', 'ഡിസംബർ'], i = Math.min(4, Math.floor(seg(t, 0, 1.9) * 5)); S.rect(g, 90, 740, 330, 300, 24, '#fff', 9); S.rect(g, 90, 740, 330, 88, 24, '#e5383b', 9); S.text(g, n[i], 255, 788, { size: 48, stroke: 0, max: 300 }); for (let r = 0; r < 3; r++) for (let q = 0; q < 6; q++) S.ell(g, 130 + q * 50, 875 + r * 56, 13, 13, r * 6 + q < (t * 40) % 19 ? '#5fae5b' : '#e4dcea', 0); });
+  S.layer(g, cam, 1, () => {
+    S.person(g, 660, 1230, 1.22, 'kid', { t, seed: 3, exp: t < b ? 'happy' : S.mix('happy', 'laugh', .5 + .5 * Math.sin(t * 6)), look: t < b ? [-.8, .7] : [-.2, -1], L: [-210, 60 + Math.max(0, Math.sin(t * 6.5)) * -50], R: [130, 250], frontArms: 1 });
+    S.rect(g, -300, 1520, 1700, 1100, 0, '#3f8f8a', 10); S.rect(g, -300, 1490, 1700, 64, 14, '#62b5a8', 10); pot(330, 1500, 1.12);
+    for (let i = 0; i < 7; i++) { const u = (t * 2.07 + i / 7 * 0 - i) ; if (u > 0 && u < 1 && t < 3.6) S.coin(g, L(410, 330, Math.min(1, u * 1.3)), L(1240, 1286, u) - Math.sin(u * Math.PI) * 60, 26, u * 6); }
+    const k = seg(t, b, b + .35); if (k > 0) { S.ell(g, 640, 985, 16 * k, 16 * k, '#fff', 6); S.ell(g, 690, 945, 24 * k, 24 * k, '#fff', 6); S.cloud(g, 740, 800, .92 * back(k), '#fff', 9, t); ball(750, 795 - Math.abs(Math.sin(t * 5)) * 26, 82 * back(k), t * 2.4); }
+  });
+  S.finish(g, t, { badge: BADGE, vig: .22 });
+};
