@@ -1,3 +1,4 @@
+import time
 import os
 """Reddit topic scout for @unexplored.truths via Monid (free Reddit search).
 
@@ -91,6 +92,7 @@ QUERIES_BORDER = ["Kerala Tamil Nadu border history", "Kanyakumari Travancore hi
     "Goa liberation history", "Pondicherry French history", "Lakshadweep strategic history", "Sri Lanka India history mystery", "Partition untold story"]
 
 def main():
+    global calls
     if not KEY:
         sys.exit("MONID_API_KEY is not set (add it as a GitHub Actions secret)")
     if "--inspect" in sys.argv:
@@ -107,6 +109,12 @@ def main():
         if calls >= MAX_CALLS:
             break
         st, js = post("/run", {"provider": "sft", "endpoint": "/free/reddit/search", "input": {"body": {"query": q, "limit": 10, "postedWithin": window}}})
+        for _ in range(4):        # rate limited: wait the seconds the service asks for, then try the same search again
+            m = re.search(r"Retry after (\d+)s", str(js)) if st == 429 else None
+            if not m or int(m.group(1)) > 90:
+                break
+            time.sleep(int(m.group(1)) + 1); calls -= 1
+            st, js = post("/run", {"provider": "sft", "endpoint": "/free/reddit/search", "input": {"body": {"query": q, "limit": 10, "postedWithin": window}}})
         if st == 404:
             print(f"  {q!r}: no match"); continue
         if st != 200:
