@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       mode: {description: "scout | inspect", default: "scout"}
-      page: {description: "1 (unexplored.truths) | 2 (kathayum.sathyangalum) | mystery | mystery2 | world (mystery-only searches)", default: "1"}
+      page: {description: "1 (unexplored.truths) | 2 (kathayum.sathyangalum) | mystery | mystery2 | world | border (mystery-only searches)", default: "1"}
       skip: {description: "skip the first N queries (resume)", default: "0"}
       calls: {description: "max Monid calls this run (daily budget 200)", default: "30"}
       tag: {description: "suffix for the output file (keeps parallel runs apart)", default: ""}
