@@ -1,0 +1,26 @@
+const c = makeCanvas(), g = c.getContext("2d"), D = DURATION, S = ST, { seg, io, out, back, lerp: L } = ST, INK = S.INK;
+const BADGE = 'സത്യം #32', RAH = { wear: { top: '#ff8f2e', top2: '#d86d14' } };
+const heart = (x, y, s, col = '#ff4d6d') => S.at(g, x, y, s, 0, () => S.shape(g, () => { g.moveTo(0, 34); g.bezierCurveTo(-64, -6, -44, -56, 0, -24); g.bezierCurveTo(44, -56, 64, -6, 0, 34); }, col, 7));
+const bell = (x, y, s, t, on = 1) => S.at(g, x, y, s, Math.sin(t * 26) * .28 * on, () => { S.ell(g, 0, 62, 20, 18, '#e09a1a', 7); S.shape(g, () => { g.moveTo(-74, 50); g.quadraticCurveTo(-50, 20, -50, -20); g.bezierCurveTo(-46, -92, 46, -92, 50, -20); g.quadraticCurveTo(50, 20, 74, 50); g.closePath(); }, '#ffd23f', 9); S.ell(g, 0, -82, 13, 13, '#ffd23f', 7); });
+const reel = (h, i, y) => { const cs = [['#ff6f59', '#ffc233'], ['#3f7be0', '#9be4f5'], ['#7a4fd0', '#ff9db0'], ['#2fa7a0', '#ffe59a']][((i % 4) + 4) % 4]; h.fillStyle = cs[0]; h.fillRect(-134, y, 268, 544); h.fillStyle = cs[1]; h.beginPath(); h.arc(0, y + 470, 210, 0, 7); h.fill(); const w = ['kid', 'uncle', 'maya', 'ammamma'][((i % 4) + 4) % 4]; S.person(h, 0, y + 340, .74, w, { t: performance ? i + y * .004 : 0, seed: i + 3, exp: 'laugh', L: [-190, -110], R: [190, -110] }); S.poly(h, [[-108, y + 500], [-108, y + 528], [-84, y + 514]], '#fff', 0); S.rect(h, -70, y + 506, 170, 14, 7, 'rgba(255,255,255,.85)', 0); };
+const room = (cam, a, b, d) => S.layer(g, cam, .35, () => { S.sky(g, [a, b, d]); for (let i = 0; i < 9; i++) S.rect(g, -60 + i * 140, -200, 64, 2400, 0, 'rgba(255,255,255,.05)', 0); });
+const sofa = (x, y, w, col, d2) => { S.rect(g, x, y, w, 640, 90, col, 10); S.rect(g, x + 50, y + 50, w / 2 - 60, 300, 50, d2, 0); S.rect(g, x + w / 2 + 10, y + 50, w / 2 - 60, 300, 50, d2, 0); };
+const PATH = [[150, 1290], [150, 1080], [370, 1080], [370, 1290], [590, 1290], [590, 1080], [810, 1080], [810, 1290], [940, 1290]];
+const len = PATH.slice(1).map((p, i) => Math.hypot(p[0] - PATH[i][0], p[1] - PATH[i][1])), tot = len.reduce((a, b) => a + b);
+const pos = k => { let d = k * tot; for (let i = 0; i < len.length; i++) { if (d <= len[i] || i === len.length - 1) { const u = Math.min(1, d / len[i]); return [L(PATH[i][0], PATH[i + 1][0], u), L(PATH[i][1], PATH[i + 1][1], u), Math.atan2(PATH[i + 1][1] - PATH[i][1], PATH[i + 1][0] - PATH[i][0])]; } d -= len[i]; } };
+const rat = (x, y, a, t, sl) => S.at(g, x, y, [Math.cos(a) < -.1 ? -1 : 1, 1], Math.abs(Math.sin(a)) > .5 ? a : 0, () => { S.curve(g, [-56, 6, -110, 20 + Math.sin(t * 14) * 16, -130, -22], INK, 15); S.curve(g, [-56, 6, -110, 20 + Math.sin(t * 14) * 16, -130, -22], '#ff9db0', 7); for (const d of [-26, 20]) S.ell(g, d + Math.sin(t * 24 + d) * 9, 34, 13, 9, '#ff9db0', 5); S.ell(g, 0, 0, 66, 40, '#d8d3ea', 8); S.ell(g, 34, -34, 22, 22, '#ff9db0', 7); S.ell(g, 58, -2, 32, 27, '#d8d3ea', 8); g.fillStyle = '#d8d3ea'; g.fillRect(26, -18, 26, 34); if (sl) S.curve(g, [56, -8, 63, -2, 70, -8], INK, 6); else S.ell(g, 64, -8, 6, 8, INK, 0); S.ell(g, 90, 2, 8, 7, '#ff5d73', 5); });
+window.renderFrame = t => {
+  const st = 2.5, wake = 4.3, mid = 6.7, k = t < st ? io(seg(t, .4, st)) * .999 : t < 6.4 ? io(seg(t, st + .5, 6.3)) : .5, cam = { x: 540, y: 1000, z: 1.02 + io(seg(t, 0, D)) * .04 };
+  const act = Math.max(Math.exp(-Math.pow((k - .03) / .07, 2)), Math.exp(-Math.pow((k - .97) / .07, 2))), habit = t > st, a = habit ? act : .8, sleep = habit && a < .3;
+  S.layer(g, cam, .3, () => { S.sky(g, ['#12485f', '#1f7f8c', '#6fc9b0']); S.rays(g, 540, 850, 16, t); });
+  S.layer(g, cam, 1, () => { g.translate(0, -55);
+    S.rect(g, 40, 970, 1000, 430, 30, '#f7e6c0', 11); S.line(g, PATH, '#c9a56c', 124); S.line(g, PATH, '#fff8e6', 104); for (const p of [[260, 980, 1190], [480, 1185, 1395], [700, 980, 1190]]) S.line(g, [[p[0], p[1] + 14], [p[0], p[2]]], '#e5743c', 18);
+    S.poly(g, [[900, 1330], [992, 1330], [992, 1250]], '#ffd23f', 8); S.ell(g, 966, 1310, 7, 7, '#e0a020', 0); const q = pos(k); rat(q[0], q[1], q[2], t, sleep);
+    // brain above, lit only at the ends
+    const col = S.mixCol('#7c86a8', '#ff7d9a', a); S.glow(g, 330, 800, 300, 'rgba(255,190,90,.95)', habit ? a : .5); S.at(g, 330, 795, 1, 0, () => S.brain(g, 0, 0, .98, t * (1 + a * 3), col)); if (sleep) [0, 1, 2].forEach(i => S.at(g, 450 + i * 34, 740 - i * 40 + Math.sin(t * 3 + i) * 6, 1, 0, () => S.text(g, 'z', 0, 0, { size: 52 + i * 16 })));
+    // live trace
+    S.rect(g, 560, 690, 440, 220, 22, '#1c1438', 9); if (habit) { g.save(); g.beginPath(); g.rect(572, 700, 416, 200); g.clip(); g.beginPath(); for (let i = 0; i <= 100 * k; i++) { const u = i / 100, h = Math.max(Math.exp(-Math.pow((u - .05) / .05, 2)), Math.exp(-Math.pow((u - .95) / .05, 2))); g.lineTo(584 + u * 392, 872 - h * 140 - Math.sin(i * 1.7) * 4); } g.strokeStyle = '#ffd23f'; g.lineWidth = 10; g.lineJoin = 'round'; g.stroke(); g.restore(); } else { g.beginPath(); for (let i = 0; i <= 100 * k; i++) g.lineTo(584 + i * 3.92, 800 + Math.sin(i * 1.3) * 46 * Math.sin(i * .37)); g.strokeStyle = '#ff7d9a'; g.lineWidth = 9; g.lineJoin = 'round'; g.stroke(); }
+  });
+  S.tag(g, 'തുടക്കം', 190, 1290, seg(t, wake, wake + .3), { size: 50 }); S.tag(g, 'അവസാനം', 880, 1130, seg(t, wake + .8, wake + 1.1), { size: 50 }); S.tag(g, 'നടുവിൽ ഉറക്കം', 540, 905, seg(t, mid, mid + .3), { size: 56, bg: '#fff' });
+  S.finish(g, t, { badge: BADGE, vig: .26 });
+};
