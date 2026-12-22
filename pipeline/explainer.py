@@ -358,7 +358,7 @@ def _design_css(script: dict) -> str:
 .brand {{ top:232px !important; left:0 !important; right:0; text-align:center; color:#fff !important; text-shadow:0 0 8px {o}, 0 2px 8px {o}; }} .brand em {{ color:{o} !important; background:#ffd23f; border-color:#ffd23f !important; text-shadow:none; }}
 .sub {{ left:50% !important; right:auto !important; bottom:420px !important; margin-left:-440px; width:880px; box-sizing:border-box; background:none !important; color:#fff !important; font:800 58px/1.3 Baloo, Noto !important; padding:0 !important; text-shadow:{edge}, 0 6px 16px rgba(30,10,45,.55) !important; }}
 .sub span.on {{ color:#ffd23f !important; }}
-.src {{ color:rgba(255,255,255,.72) !important; text-shadow:0 0 5px {o}, 0 1px 4px {o}; bottom:350px !important; }}
+.src {{ white-space:nowrap; overflow:hidden; text-overflow:ellipsis; left:150px !important; right:150px !important; color:rgba(255,255,255,.72) !important; text-shadow:0 0 5px {o}, 0 1px 4px {o}; bottom:350px !important; }}
 """
     d = script.get("design")
     C = {

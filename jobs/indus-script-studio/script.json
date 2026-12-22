@@ -1,0 +1,130 @@
+{
+  "priority": 0,
+  "post_on": "2099-01-01",
+  "category": "HISTORY",
+  "english_sub": "INDUS SCRIPT",
+  "series": "",
+  "topic": {
+    "title": "The Indus script: still unread",
+    "category": "HISTORY",
+    "angle": "The Indus civilisation wrote on thousands of seals, yet no one can read the script; inscriptions are very short and no bilingual text has been found. In 2025 the Tamil Nadu government announced a $1 million prize for deciphering it.",
+    "key_facts": [
+      "Over 4,000 inscribed objects, mostly small seals, have been found at Harappan sites (c. 2600–1900 BCE).",
+      "Around 400 distinct signs are known; most inscriptions are only about five signs long.",
+      "No bilingual inscription (like the Rosetta Stone) has been found.",
+      "In January 2025 the Tamil Nadu government announced a $1 million prize for deciphering the script."
+    ],
+    "sources": [
+      "Archaeological Survey of India",
+      "Studies of the Indus script (e.g. Mahadevan's concordance)",
+      "Tamil Nadu government announcement, Jan 2025"
+    ]
+  },
+  "headline": [
+    "A SCRIPT",
+    "NO ONE CAN READ"
+  ],
+  "accent_words": [
+    "NO ONE"
+  ],
+  "thumbnail_ml": "ആർക്കും വായിക്കാൻ കഴിയാത്ത ലിപി",
+  "thumbnail_accent": [
+    "ആർക്കും"
+  ],
+  "cover_visual": "",
+  "hook_voiceover": "അയ്യായിരം വർഷം പഴക്കമുള്ള എഴുത്ത്. ഇന്നും ലോകത്ത് ആർക്കും അത് വായിക്കാൻ കഴിയില്ല. അറിയാമോ ഏതാണെന്ന്?",
+  "scenes": [
+    {
+      "voiceover": "സിന്ധു നദീതട സംസ്കാരം. ഹാരപ്പ. മോഹൻജൊദാരോ. വലിയ നഗരങ്ങൾ. ഓടകൾ. കുളങ്ങൾ.",
+      "caption": "THE INDUS CITIES",
+      "highlight": "INDUS",
+      "kicker": "c. 2600 BCE",
+      "labels": []
+    },
+    {
+      "voiceover": "അവർ ചെറിയ മുദ്രകളിൽ എഴുതി. ആയിരക്കണക്കിന് മുദ്രകൾ കിട്ടി. ഏകദേശം നാനൂറ് ചിഹ്നങ്ങൾ.",
+      "caption": "THOUSANDS OF SEALS",
+      "highlight": "SEALS",
+      "kicker": "~400 SIGNS",
+      "labels": []
+    },
+    {
+      "voiceover": "ഇത് അറിയാമോ? മിക്ക എഴുത്തുകളിലും അഞ്ചോളം ചിഹ്നങ്ങൾ മാത്രം. രണ്ട് ഭാഷയിലുള്ള ഒരു കല്ലും കിട്ടിയിട്ടില്ല. അതുകൊണ്ട് താക്കോൽ ഇല്ല.",
+      "caption": "NO KEY FOUND",
+      "highlight": "NO",
+      "kicker": "NO ROSETTA STONE",
+      "labels": []
+    },
+    {
+      "voiceover": "2025-ൽ തമിഴ്നാട് സർക്കാർ പ്രഖ്യാപിച്ചു: ഈ ലിപി വായിക്കുന്നവർക്ക് പത്ത് ലക്ഷം ഡോളർ സമ്മാനം. ഇതുവരെ ആരും നേടിയിട്ടില്ല.",
+      "caption": "$1 MILLION PRIZE",
+      "highlight": "$1",
+      "kicker": "STILL UNCLAIMED",
+      "labels": []
+    },
+    {
+      "voiceover": "ഈ മുദ്രകളിൽ എന്തായിരിക്കും എഴുതിയിരിക്കുന്നത്? നിങ്ങളുടെ ഊഹം കമന്റിൽ പറയൂ.",
+      "caption": "YOUR GUESS?",
+      "highlight": "GUESS",
+      "kicker": "COMMENT 👇",
+      "labels": []
+    }
+  ],
+  "search_ml": [
+    "സിന്ധു ലിപി",
+    "ഹാരപ്പൻ മുദ്ര",
+    "സിന്ധു നദീതട സംസ്കാരം"
+  ],
+  "hashtags": [
+    "IndusScript",
+    "Harappa",
+    "AncientIndia",
+    "Mystery",
+    "UnexploredTruths"
+  ],
+  "fact_check": [
+    "~4,000 inscribed objects, ~400 signs, average ~5 signs: standard Indus-script literature.",
+    "Tamil Nadu $1 million prize: announced Jan 2025 (news)."
+  ],
+  "sound_plan": {
+    "drone": "A",
+    "layers": [
+      {
+        "type": "gong",
+        "clip": 3,
+        "at": 0.3,
+        "f": 147
+      }
+    ]
+  },
+  "reach": {
+    "relatable": "everyone studied Harappa in school",
+    "emotion": "awe",
+    "useful": "a mystery still open",
+    "identity": "history nerds",
+    "question": "നിങ്ങളുടെ ഊഹം?",
+    "curiosity": "which script",
+    "score": 8
+  },
+  "instagram_caption": "ആർക്കും വായിക്കാൻ കഴിയാത്ത ലിപി 🔍\nThe Indus script: 5,000 years old, still unread\n\nസിന്ധു നദീതട സംസ്കാരത്തിന്റെ ആയിരക്കണക്കിന് മുദ്രകളിൽ ഏകദേശം 400 ചിഹ്നങ്ങൾ. പക്ഷേ മിക്ക എഴുത്തുകളിലും അഞ്ചോളം ചിഹ്നങ്ങൾ മാത്രം; രണ്ട് ഭാഷയിലുള്ള ഒരു എഴുത്തും കിട്ടിയിട്ടില്ല. 2025-ൽ തമിഴ്നാട് സർക്കാർ ഈ ലിപി വായിക്കുന്നവർക്ക് $1 മില്യൺ സമ്മാനം പ്രഖ്യാപിച്ചു.\nThousands of seals, about 400 signs, very short texts and no bilingual key. A $1 million prize (Tamil Nadu, 2025) is still unclaimed.\n\nഈ മുദ്രകളിൽ എന്തായിരിക്കും? നിങ്ങളുടെ ഊഹം? 👇\nചരിത്രം ഇഷ്ടമുള്ള ആ സുഹൃത്തിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: Archaeological Survey of India · Indus-script studies · Tamil Nadu government (2025) · Illustrations: animated\n\n#IndusScript #Harappa #AncientIndia #Mystery #UnexploredTruths",
+  "caption_final": "ആർക്കും വായിക്കാൻ കഴിയാത്ത ലിപി 🔍\nThe Indus script: 5,000 years old, still unread\n\nസിന്ധു നദീതട സംസ്കാരത്തിന്റെ ആയിരക്കണക്കിന് മുദ്രകളിൽ ഏകദേശം 400 ചിഹ്നങ്ങൾ. പക്ഷേ മിക്ക എഴുത്തുകളിലും അഞ്ചോളം ചിഹ്നങ്ങൾ മാത്രം; രണ്ട് ഭാഷയിലുള്ള ഒരു എഴുത്തും കിട്ടിയിട്ടില്ല. 2025-ൽ തമിഴ്നാട് സർക്കാർ ഈ ലിപി വായിക്കുന്നവർക്ക് $1 മില്യൺ സമ്മാനം പ്രഖ്യാപിച്ചു.\nThousands of seals, about 400 signs, very short texts and no bilingual key. A $1 million prize (Tamil Nadu, 2025) is still unclaimed.\n\nഈ മുദ്രകളിൽ എന്തായിരിക്കും? നിങ്ങളുടെ ഊഹം? 👇\nചരിത്രം ഇഷ്ടമുള്ള ആ സുഹൃത്തിന് അയച്ചു കൊടുക്കൂ 📩\n\nSources: Archaeological Survey of India · Indus-script studies · Tamil Nadu government (2025) · Illustrations: animated\n\n#IndusScript #Harappa #AncientIndia #Mystery #UnexploredTruths",
+  "theme": "studio",
+  "template": "explainer",
+  "opening": {
+    "type": "hero"
+  },
+  "account": "1",
+  "cine": false,
+  "reuse_audio": {
+    "release": "indus-script-unread",
+    "starts": [
+      0,
+      184,
+      409,
+      604,
+      856,
+      1108
+    ],
+    "endcard": 1240
+  }
+}
