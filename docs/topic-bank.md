@@ -225,3 +225,21 @@ Skip: politics, religion, communal, crime, private missing persons.
 | 5 | Why aren't kids confident? | 32 | Praise effort, not intelligence (Mueller & Dweck 1998) |
 | 6 | Abroad-job agency scams | 28 | Hope and sunk cost; check registration (eMigrate). Space it from other scam reels. |
 | 7 | Reverse culture shock (hating Kerala after Bangalore) | 27 | |
+
+## 22 Dec wide scout (mystery 20 searches, page 2 50 searches, this year), IG score /40
+### @unexplored.truths
+| Topic | Score | Hook |
+|---|---|---|
+| Barabar Caves (Bihar, 3rd c. BCE): mirror-polished granite walls and a strange echo, made over 2,200 years ago | 33 | "Polished like glass, 2,200 years ago" |
+| Why the Indus cities emptied: the 4,200-year-old drought (follow-up to the Indus reel on 23 Dec) | 32 | "The script we can't read. The cities that emptied." |
+| Chembra Peak's heart-shaped lake that people say never dries (Wayanad) | 30 | |
+| Kayamkulam palace ruins and the 1746 conquest | 27 | |
+| Phantom Hills, Munnar | 24 | |
+Skip: telescope-carving claims (pseudo-history), serial killers, politics, Kerala Story threads.
+### @kathayum.sathyangalum
+| Topic | Score | Truth |
+|---|---|---|
+| Why chayakada tea tastes better than tea at home | 38 | Setting changes taste (Spence, "gastrophysics") plus the frothy "pulled" tea |
+| Why Malayalis love chitty: a commitment device for saving | 34 | Ashraf, Karlan & Yin (2006), locked savings. No product advice. |
+| The Indian SIM and OTP trap for NRIs | 28 | Practical; space it from the scam reels |
+Skip: horoscope matching, black magic and devil-worship threads, matrimony.
