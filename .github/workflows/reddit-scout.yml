@@ -6,6 +6,7 @@ on:
       page: {description: "1 (unexplored.truths) | 2 (kathayum.sathyangalum) | mystery | mystery2 (mystery-only searches)", default: "1"}
       skip: {description: "skip the first N queries (resume)", default: "0"}
       calls: {description: "max Monid calls this run (daily budget 200)", default: "30"}
+      tag: {description: "suffix for the output file (keeps parallel runs apart)", default: ""}
       window: {description: "postedWithin: blank = alternate daily | this-month | this-year", default: ""}
   schedule:
     - cron: "30 1 * * *"   # 07:00 IST daily
@@ -20,7 +21,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Run
-        env: {MONID_API_KEY: "${{ secrets.MONID_API_KEY }}", MAX_CALLS: "${{ inputs.calls || '30' }}", PAGE: "${{ matrix.page }}", SKIP: "${{ inputs.skip || '0' }}", WINDOW: "${{ inputs.window || '' }}"}
+        env: {MONID_API_KEY: "${{ secrets.MONID_API_KEY }}", MAX_CALLS: "${{ inputs.calls || '30' }}", PAGE: "${{ matrix.page }}", SKIP: "${{ inputs.skip || '0' }}", WINDOW: "${{ inputs.window || '' }}", TAG: "${{ inputs.tag || '' }}"}
         run: |
           if [ "${{ inputs.mode }}" = "inspect" ]; then python3 tools/reddit_scout.py --inspect; else python3 tools/reddit_scout.py; fi
       - name: Commit

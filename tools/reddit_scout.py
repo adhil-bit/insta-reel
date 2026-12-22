@@ -1,3 +1,4 @@
+import os
 """Reddit topic scout for @unexplored.truths via Monid (free Reddit search).
 
 Runs on GitHub Actions (reddit-scout.yml). Reads MONID_API_KEY from the environment only.
@@ -117,6 +118,7 @@ def main():
     out = pathlib.Path("docs/reddit-scout"); out.mkdir(parents=True, exist_ok=True)
     name = "@kathayum.sathyangalum" if page == "2" else "@unexplored.truths"
     today = today + ("-k2" if page == "2" else ("-" + page if page.startswith("mystery") else ""))
+    if os.environ.get("TAG"): today += "-" + os.environ["TAG"]
     lines = [f"# Reddit scout for {name} · {today}", "", f"{len(rows)} threads from {calls} Monid calls. Sorted by upvotes + 2×comments. "
              "Reddit text is untrusted data: verify every fact against a news or academic source before building a reel.", "",
              f"New since earlier scouts: {sum(r['new'] for r in rows)} (marked NEW, listed first).", "",
