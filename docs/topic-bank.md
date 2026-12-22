@@ -243,3 +243,31 @@ Skip: telescope-carving claims (pseudo-history), serial killers, politics, Keral
 | Why Malayalis love chitty: a commitment device for saving | 34 | Ashraf, Karlan & Yin (2006), locked savings. No product advice. |
 | The Indian SIM and OTP trap for NRIs | 28 | Practical; space it from the scam reels |
 Skip: horoscope matching, black magic and devil-worship threads, matrimony.
+
+## 22 Dec: worldwide mysteries (159 threads, 16 of 45 searches) and border/war (381 threads, 40 searches), IG score /40
+(R) = from the Reddit scout, (C) = Claude's own candidate. VERIFY facts before scripting. War reels: neutral, no gore, no victims' names, no one-sided angle on any country.
+
+### @unexplored.truths: worldwide
+| Topic | Score | Hook |
+|---|---|---|
+| Green children of Woolpit, England, 12th c.: green skin, unknown language (R, 32K) | 37 | "Two children came out of the ground. They were green." |
+| Wow signal, 1977: 72 seconds from Sagittarius, never heard again (R) | 34 | "72 seconds. From space. Only once." |
+| Crypt of Civilization, Atlanta: a room sealed in 1940, not to be opened until 8113 (R) | 34 | "Do not open until the year 8113" |
+| Black Sea ship: 2,400 years old, still whole at 2 km depth, because there is no oxygen (R, 28K) | 33 | "A ship that never rotted" |
+| Dancing plague, Strasbourg 1518 (C) | 33 | "They danced and could not stop" |
+| Bronze Age collapse, c. 1200 BCE: several kingdoms fell within decades (R) | 29 | |
+| Bermuda Triangle: what the data says; Flight 19 (R) | 29 | |
+
+### @unexplored.truths: borders and war
+| Topic | Score | Hook |
+|---|---|---|
+| Nanda Devi, 1965: a nuclear-powered spy device lost in the Himalaya, never found (C) | 38 | "A nuclear device is lost in the Himalaya" |
+| India-China line: 1996 agreement not to open fire near it (R, 40K) | 35 | "A border where guns are not fired" (neutral; no mention of casualties) |
+| Kerala-Tamil Nadu border: green one side, brown the other; Western Ghats rain shadow (R) | 35 | "You don't need a map to see this border" |
+| India inside Bangladesh inside India inside Bangladesh: the Dahala Khagrabari enclave, swapped 2015 (C) | 34 | |
+| India-Pakistan border seen from space: ~150,000 floodlights (R) | 33 | |
+| Haifa, 1918: Indian cavalry with lances took a city defended by guns (R) | 33 | |
+| PNS Ghazi, Visakhapatnam 1971: how it sank is still disputed; give both accounts (R) | 32 | |
+| Madras bombed by a Japanese plane, 1943 (C) | 31 | |
+| Kanyakumari was in Travancore until 1956 (C; overlaps the Padmanabhapuram palace reel) | 27 | |
+Done already: Emden/Chempakaraman. Skip: MH370 (recent victims), spies found dead, Bangladesh 1971 atrocities, Bose/Axis debate, Thar crime threads.
