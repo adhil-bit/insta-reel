@@ -271,3 +271,10 @@ Skip: horoscope matching, black magic and devil-worship threads, matrimony.
 | Madras bombed by a Japanese plane, 1943 (C) | 31 | |
 | Kanyakumari was in Travancore until 1956 (C; overlaps the Padmanabhapuram palace reel) | 27 | |
 Done already: Emden/Chempakaraman. Skip: MH370 (recent victims), spies found dead, Bangladesh 1971 atrocities, Bose/Axis debate, Thar crime threads.
+
+## Built 22 Dec (studio look)
+- Nanda Devi 1965 device: `nanda-devi-device`, Wed 30 Dec 07:04
+- Green children of Woolpit: `woolpit-green-children`, Thu 31 Dec 07:04
+- Kerala-Tamil Nadu rain border: `ghats-rain-border`, Fri 1 Jan 07:04
+- All 14 scheduled reels for 23-29 Dec redrawn as `*-studio` with the original audio copied unchanged.
+- Page 2 has nothing after Tue 29 Dec.
