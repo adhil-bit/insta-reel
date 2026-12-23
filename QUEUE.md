@@ -1,6 +1,6 @@
 # Posting queue
 
-_Updated Wed 23 Dec, 12:07 PM IST. Times are approximate: each reel posts within about an hour of its slot._
+_Updated Wed 23 Dec, 12:16 PM IST. Times are approximate: each reel posts within about an hour of its slot._
 
 | # | Expected slot (IST) | Reel | Voice |
 |---|---|---|---|
@@ -25,6 +25,7 @@ _Updated Wed 23 Dec, 12:07 PM IST. Times are approximate: each reel posts within
 - k2-barnum-effect-v3
 - k2-bhangarh-fort
 - k2-cheraman-perumal
+- k2-cinema-cliche-troll
 - k2-colachel-1741
 - k2-comment-lion
 - k2-contagious-yawn
@@ -125,7 +126,6 @@ _Updated Wed 23 Dec, 12:07 PM IST. Times are approximate: each reel posts within
 - k2-velu-thampi-kundara
 - k2-velu-thampi-kundara-v2
 - k2-velu-thampi-kundara-v3
-- neeliyar-kottam
 - test-sat-map
 
 ## Recently posted
