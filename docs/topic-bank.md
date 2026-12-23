@@ -285,3 +285,7 @@ Page 1 views: Ezhimala 71,503 · Madayipara 4,671 · Marco Polo/Ezhimala 2,140 �
 - DROPPED by the user 23 Dec: trolls on page 2 (`k2-cinema-cliche-troll` rejected, never post). Page 2 stays story first, then a psychology truth.
 - Next ideas, need a fact check: Pazhassi Raja's last days (1805, The Hindu 2013), Kanhirapoil rock-cut footprints (Kasaragod), Kolamkulam megalithic chambers found under a fallen tree (Karinthalam), Karivellur wheel stone (Kannur)
 - Posting times: ask the user before changing any slot.
+
+## Built 23 Dec for page 2 (Gemini voice)
+- `k2-chayakada-tea` (#37) Wed 30 Dec 07:00 · `k2-childhood-lies` (#38) Thu 31 Dec 07:00 · `k2-pineapple-truck` (#39) Fri 1 Jan 07:00
+- Page 1 evening slot approved by the user: `neeliyar-kottam` Thu 24 Dec 20:00, `chain-tree-wayanad` Fri 25 Dec 20:00
