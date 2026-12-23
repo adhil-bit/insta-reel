@@ -1,9 +1,8 @@
-Publishing portuguese-words-color...
-  github: link serves application/octet-stream
-  thumbnail link ready
+Publishing k2-overthinking-studio...
+  thumbnail upload failed (Could not upload the video to a temporary host: github: HTTPSConnectionPool(host='github.com', port=443): Read timed out. (read timeout=60) | uguu: HTTPSConnectionPool(host='uguu.se', port=443): Max retries exceeded with url: /upload (Caused by NameResolutionError("HTTPSConnection(host='uguu.se',  | catbox: 412 Client Error: Precondition Failed for url: https://catbox.moe/user/api.php | litterbox: 412 Client Error: Precondition Failed for url: https://litterbox.catbox.moe/resources/internals/api.php | tmpfiles: link serves text/html; charset=utf-8, not video); using the first frame
   github: link serves application/octet-stream
   video link ready (release-assets.githubusercontent.com)
-  container: 18147083506694745, waiting for Instagram to process...
-  live: https://www.instagram.com/reel/DhO4vYhoKJW/
+  container: 18066642230602043, waiting for Instagram to process...
+  live: https://www.instagram.com/reel/DhRdXkUS_2e/
 Posted.
 YouTube not configured (YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN): skipping.
