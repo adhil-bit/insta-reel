@@ -282,6 +282,6 @@ Done already: Emden/Chempakaraman. Skip: MH370 (recent victims), spies found dea
 ## 23 Dec: local mysteries first
 Page 1 views: Ezhimala 71,503 · Madayipara 4,671 · Marco Polo/Ezhimala 2,140 · Chathamangalam 1,996. All Kannur-area places. Theyyam threads also lead the local Reddit scout.
 - Built, not scheduled: `chain-tree-wayanad`, `neeliyar-kottam` (Gemini voice)
-- Drawn, not rendered: `k2-cinema-cliche-troll` (page 2, original cartoon, no film clips)
+- DROPPED by the user 23 Dec: trolls on page 2 (`k2-cinema-cliche-troll` rejected, never post). Page 2 stays story first, then a psychology truth.
 - Next ideas, need a fact check: Pazhassi Raja's last days (1805, The Hindu 2013), Kanhirapoil rock-cut footprints (Kasaragod), Kolamkulam megalithic chambers found under a fallen tree (Karinthalam), Karivellur wheel stone (Kannur)
 - Posting times: ask the user before changing any slot.
