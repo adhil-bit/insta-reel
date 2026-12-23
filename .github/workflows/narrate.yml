@@ -28,18 +28,28 @@ jobs:
       - run: pip install -q -r requirements.txt
       - run: |
           python - << 'PY'
-          import os, sys
+          import os, subprocess, sys, time
           from pathlib import Path
           sys.path.insert(0, ".")
+          import config
           from pipeline import media
-          t = "\n\n".join(l.strip() + " ..." for l in os.environ["TEXT"].split("|") if l.strip())
-          import time, config
-          for i in range(4):
-              try:
-                  media._gemini_voice(t, Path("take.mp3"), os.environ["VOICE"], model=config.GEMINI_TTS_MODELS[i % 2]); break
-              except KeyError:
-                  print("empty reply, trying again"); time.sleep(8)
-          print("saved", Path("take.mp3").stat().st_size)
+          lines = [l.strip() for l in os.environ["TEXT"].split("|") if l.strip()]
+          words = sum(len(l.split()) for l in lines)
+          dur = lambda f: float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f]))
+          def say(text, out, need):
+              for i in range(4):
+                  try:
+                      media._gemini_voice(text, Path(out), os.environ["VOICE"], model=config.GEMINI_TTS_MODELS[i % 2]); d = dur(out)
+                      print(out, round(d, 2))
+                      if d >= need: return True
+                  except KeyError:
+                      print("empty reply, trying again")
+                  time.sleep(8)
+              return False
+          Path("take").mkdir()
+          if not say("\n\n".join(lines), "take/take.mp3", words / 4.0):
+              for n, l in enumerate(lines, 1):
+                  if not say(l, f"take/line-{n}.mp3", len(l.split()) / 5.0): sys.exit("line failed")
           PY
       - uses: actions/upload-artifact@v4
-        with: { name: take, path: take.mp3, retention-days: 7 }
+        with: { name: take, path: take/, retention-days: 7 }

@@ -17,4 +17,4 @@ jobs:
       - uses: actions/download-artifact@v4
         with: { name: take, run-id: "${{ github.event.inputs.run }}", github-token: "${{ github.token }}" }
       - env: { GH_TOKEN: "${{ github.token }}" }
-        run: gh release create tmp-voice-take-1 take.mp3 -R "$GITHUB_REPOSITORY" --prerelease --title "tmp-voice-take-1" --notes "Temporary voice take"
+        run: gh release create tmp-voice-take-2 *.mp3 -R "$GITHUB_REPOSITORY" --prerelease --title "tmp-voice-take-2" --notes "Temporary voice take"
