@@ -33,7 +33,12 @@ jobs:
           sys.path.insert(0, ".")
           from pipeline import media
           t = "\n\n".join(l.strip() + " ..." for l in os.environ["TEXT"].split("|") if l.strip())
-          media._gemini_voice(t, Path("take.mp3"), os.environ["VOICE"])
+          import time, config
+          for i in range(4):
+              try:
+                  media._gemini_voice(t, Path("take.mp3"), os.environ["VOICE"], model=config.GEMINI_TTS_MODELS[i % 2]); break
+              except KeyError:
+                  print("empty reply, trying again"); time.sleep(8)
           print("saved", Path("take.mp3").stat().st_size)
           PY
       - uses: actions/upload-artifact@v4
