@@ -1,26 +1,45 @@
 {
   "account": {
     "username": "kathayum.sathyangalum",
-    "followers_count": 36,
+    "followers_count": 37,
     "follows_count": 44,
-    "media_count": 48,
+    "media_count": 49,
     "id": "28928446133444446"
   },
   "reels": [
     {
-      "id": "18086549519361776",
-      "timestamp": "2026-12-22T01:32:24+0000",
+      "id": "17998469643064218",
+      "timestamp": "2026-12-23T01:34:55+0000",
       "like_count": 0,
       "comments_count": 0,
-      "permalink": "https://www.instagram.com/reel/DhO4SRzBZTq/",
-      "title": "വ്യാജ വാർത്ത · ഫോർവേഡ് മെസ്സേജ് · ഫാമിലി ഗ്രൂപ്പ്",
-      "views": 197,
-      "reach": 169,
+      "permalink": "https://www.instagram.com/reel/DhRdXkUS_2e/",
+      "title": "ഓവർതിങ്കിങ് · ഓക്കെ മെസ്സേജ് · മനസ്സ് അലയൽ",
+      "views": 143,
+      "reach": 129,
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 7392,
-      "ig_reels_video_view_total_time": 1168088,
+      "ig_reels_avg_watch_time": 8833,
+      "ig_reels_video_view_total_time": 1148395,
+      "extra_errors": {
+        "follows": "The Media Insights API does not support the follows metric for this media product type.",
+        "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
+      }
+    },
+    {
+      "id": "18086549519361776",
+      "timestamp": "2026-12-22T01:32:24+0000",
+      "like_count": 2,
+      "comments_count": 0,
+      "permalink": "https://www.instagram.com/reel/DhO4SRzBZTq/",
+      "title": "വ്യാജ വാർത്ത · ഫോർവേഡ് മെസ്സേജ് · ഫാമിലി ഗ്രൂപ്പ്",
+      "views": 265,
+      "reach": 236,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 6871,
+      "ig_reels_video_view_total_time": 1649203,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -33,13 +52,13 @@
       "comments_count": 0,
       "permalink": "https://www.instagram.com/reel/DhMTiuBszfW/",
       "title": "90s kids കേരളം · നൊസ്റ്റാൾജിയ സൈക്കോളജി · റോസി റിട്രോസ്പെക്ഷൻ",
-      "views": 1190,
+      "views": 1192,
       "reach": 1083,
       "saved": 4,
       "shares": 0,
       "total_interactions": 29,
-      "ig_reels_avg_watch_time": 9593,
-      "ig_reels_video_view_total_time": 10638835,
+      "ig_reels_avg_watch_time": 9577,
+      "ig_reels_video_view_total_time": 10640822,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -52,13 +71,13 @@
       "comments_count": 0,
       "permalink": "https://www.instagram.com/reel/DhJuyOhMjI8/",
       "title": "ലോൺ ആപ്പ് ഭീഷണി · സൈബർ ക്രൈം 1930 · ലോൺ ആപ്പ് തട്ടിപ്പ്",
-      "views": 1483,
-      "reach": 1339,
+      "views": 1484,
+      "reach": 1341,
       "saved": 7,
       "shares": 7,
       "total_interactions": 32,
-      "ig_reels_avg_watch_time": 7890,
-      "ig_reels_video_view_total_time": 10785820,
+      "ig_reels_avg_watch_time": 7884,
+      "ig_reels_video_view_total_time": 10786226,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -318,13 +337,13 @@
       "comments_count": 1,
       "permalink": "https://www.instagram.com/reel/Dggh-2MgtRI/",
       "title": "കണ്ണൂർ പ്രേതകഥ · വെള്ളിക്കീൽ · വളപട്ടണം പാലം",
-      "views": 1937,
-      "reach": 1739,
+      "views": 1939,
+      "reach": 1742,
       "saved": 10,
       "shares": 150,
       "total_interactions": 178,
-      "ig_reels_avg_watch_time": 8696,
-      "ig_reels_video_view_total_time": 15322924,
+      "ig_reels_avg_watch_time": 8700,
+      "ig_reels_video_view_total_time": 15347894,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -553,25 +572,6 @@
       "total_interactions": 29,
       "ig_reels_avg_watch_time": 6774,
       "ig_reels_video_view_total_time": 3441300,
-      "extra_errors": {
-        "follows": "The Media Insights API does not support the follows metric for this media product type.",
-        "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
-      }
-    },
-    {
-      "id": "18032262833927296",
-      "timestamp": "2026-11-25T14:28:49+0000",
-      "like_count": 22,
-      "comments_count": 0,
-      "permalink": "https://www.instagram.com/reel/DgKvo8iOX8I/",
-      "title": "ദൃശ്യം · ഓർമ്മ · സൈക്കോളജി · ജോർജുകുട്ടി · മിസ്ഇൻഫർമേഷൻ ഇഫക്ട്",
-      "views": 1379,
-      "reach": 1168,
-      "saved": 3,
-      "shares": 1,
-      "total_interactions": 27,
-      "ig_reels_avg_watch_time": 14401,
-      "ig_reels_video_view_total_time": 17238160,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
