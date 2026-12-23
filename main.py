@@ -61,6 +61,8 @@ def build_reel(topic: dict, script: dict, folder: Path, codes: list[str] | None 
     print(f"3/6 Recording the voiceover (voice: {voice['name']})...")
     durations = []
     provider = voice.get("provider", config.VOICE_PROVIDER)
+    if script.get("voice_direction"):               # per-reel acting note for Gemini (e.g. comedy timing)
+        config.GEMINI_STYLE = script["voice_direction"]
     if config.ACCOUNT == "2" and not script.get("voice_provider"):
         script["voice_provider"] = "auto"   # page 2: past-reel Gemini voice first, free Microsoft voice if the quota is out
     reuse = script.get("reuse_audio")                   # redraw of a finished reel: its audio track is copied bit for bit
