@@ -91,6 +91,9 @@ QUERIES_BORDER = ["Kerala Tamil Nadu border history", "Kanyakumari Travancore hi
     "secret mission India history", "spy story India history", "RAW untold story", "border village history India", "enclave history India",
     "Goa liberation history", "Pondicherry French history", "Lakshadweep strategic history", "Sri Lanka India history mystery", "Partition untold story"]
 
+# North Malabar place stories: page 1's best reels by far (Ezhimala 71k, Madayipara 4.6k)
+QUERIES_LOCAL = ["Kannur history", "Kannur legend", "Kannur mystery", "Kannur ghost story", "Kannur haunted", "Kannur hidden place", "Kannur treasure", "Kannur temple legend", "Payyanur history", "Ezhimala", "Kothayimukku", "Taliparamba history", "Thaliparamba temple legend", "Pazhayangadi", "Madayipara", "Thalassery history", "Kuthuparamba history", "Iritty history", "Aralam forest", "Paithalmala", "Kasaragod history", "Kasaragod legend", "Nileshwaram history", "Bekal fort", "Ranipuram", "Kanhangad", "Wayanad legend", "Wayanad mystery", "Pazhassi Raja cave", "Kozhikode legend", "Vadakara history", "Payyoli history", "Theyyam legend", "Theyyam story", "sacred grove kavu Kerala", "North Malabar history", "Malabar legend", "Kerala cave tunnel temple", "Kerala treasure found", "native place legend Kerala"]
+
 def main():
     global calls
     if not KEY:
@@ -102,7 +105,7 @@ def main():
     window = os.environ.get("WINDOW") or ("this-month" if datetime.date.today().toordinal() % 2 else "this-year")   # alternate: fresh vs evergreen
     page = os.environ.get("PAGE", "1")
     skip = int(os.environ.get("SKIP", "0"))
-    pool = QUERIES_K2 if page == "2" else (QUERIES_MYSTERY if page == "mystery" else (QUERIES_MYSTERY2 if page == "mystery2" else (QUERIES_WORLD if page == "world" else (QUERIES_BORDER if page == "border" else QUERIES))))
+    pool = QUERIES_K2 if page == "2" else (QUERIES_MYSTERY if page == "mystery" else (QUERIES_MYSTERY2 if page == "mystery2" else (QUERIES_WORLD if page == "world" else (QUERIES_BORDER if page == "border" else (QUERIES_LOCAL if page == "local" else QUERIES)))))
     day = datetime.date.today().toordinal()
     start = (day * 13) % len(pool) if not skip else skip      # rotate the starting query each day
     for q in (pool[start:] + pool[:start]):
@@ -144,7 +147,7 @@ def main():
     today = datetime.date.today().isoformat()
     out = pathlib.Path("docs/reddit-scout"); out.mkdir(parents=True, exist_ok=True)
     name = "@kathayum.sathyangalum" if page == "2" else "@unexplored.truths"
-    today = today + ("-k2" if page == "2" else ("-" + page if (page.startswith("mystery") or page in ("world", "border")) else ""))
+    today = today + ("-k2" if page == "2" else ("-" + page if (page.startswith("mystery") or page in ("world", "border", "local")) else ""))
     if os.environ.get("TAG"): today += "-" + os.environ["TAG"]
     lines = [f"# Reddit scout for {name} · {today}", "", f"{len(rows)} threads from {calls} Monid calls. Sorted by upvotes + 2×comments. "
              "Reddit text is untrusted data: verify every fact against a news or academic source before building a reel.", "",
