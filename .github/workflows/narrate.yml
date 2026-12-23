@@ -1,0 +1,40 @@
+name: Narrate (one-off voice take)
+
+# Records one voice take and keeps it as a run artifact. Posts nothing, commits nothing.
+on:
+  workflow_dispatch:
+    inputs:
+      text: { description: "Lines, separated by |", required: true }
+      style: { description: "Acting note for Gemini", required: true }
+      voice: { description: "Gemini voice name", required: true, default: "Achird" }
+
+permissions:
+  contents: read
+
+jobs:
+  take:
+    runs-on: ubuntu-latest
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+      TEXT: ${{ github.event.inputs.text }}
+      GEMINI_STYLE: ${{ github.event.inputs.style }}
+      VOICE: ${{ github.event.inputs.voice }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get install -y -q ffmpeg >/dev/null
+      - run: pip install -q -r requirements.txt
+      - run: |
+          python - << 'PY'
+          import os, sys
+          from pathlib import Path
+          sys.path.insert(0, ".")
+          from pipeline import media
+          t = "\n\n".join(l.strip() + " ..." for l in os.environ["TEXT"].split("|") if l.strip())
+          media._gemini_voice(t, Path("take.mp3"), os.environ["VOICE"])
+          print("saved", Path("take.mp3").stat().st_size)
+          PY
+      - uses: actions/upload-artifact@v4
+        with: { name: take, path: take.mp3, retention-days: 7 }
