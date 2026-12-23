@@ -86,7 +86,6 @@ _Updated Wed 23 Dec, 02:02 PM IST. Times are approximate: each reel posts within
 - itty-cora-5-europe
 - janmi-kudiyan
 - jatinga-birds
-- k2-childhood-lies
 - k2-kalluvathukkal-facebook-v3
 - kalabhra-missing-300-years
 - kalari-fire
