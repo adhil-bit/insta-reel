@@ -1,26 +1,45 @@
 {
   "account": {
     "username": "kathayum.sathyangalum",
-    "followers_count": 37,
-    "follows_count": 44,
-    "media_count": 49,
+    "followers_count": 36,
+    "follows_count": 45,
+    "media_count": 50,
     "id": "28928446133444446"
   },
   "reels": [
     {
+      "id": "18364255309168762",
+      "timestamp": "2026-12-24T01:32:48+0000",
+      "like_count": 1,
+      "comments_count": 0,
+      "permalink": "https://www.instagram.com/reel/DhUB7IbhR7S/",
+      "title": "ക്രിസ്മസ് സമ്മാനം · സന്തോഷത്തിന്റെ സൈക്കോളജി · കൊടുക്കുന്നതിന്റെ സന്തോ",
+      "views": 232,
+      "reach": 202,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 10790,
+      "ig_reels_video_view_total_time": 2168867,
+      "extra_errors": {
+        "follows": "The Media Insights API does not support the follows metric for this media product type.",
+        "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
+      }
+    },
+    {
       "id": "17998469643064218",
       "timestamp": "2026-12-23T01:34:55+0000",
-      "like_count": 0,
+      "like_count": 3,
       "comments_count": 0,
       "permalink": "https://www.instagram.com/reel/DhRdXkUS_2e/",
       "title": "ഓവർതിങ്കിങ് · ഓക്കെ മെസ്സേജ് · മനസ്സ് അലയൽ",
-      "views": 143,
-      "reach": 129,
+      "views": 188,
+      "reach": 175,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 0,
-      "ig_reels_avg_watch_time": 8833,
-      "ig_reels_video_view_total_time": 1148395,
+      "total_interactions": 3,
+      "ig_reels_avg_watch_time": 9342,
+      "ig_reels_video_view_total_time": 1644226,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -33,13 +52,13 @@
       "comments_count": 0,
       "permalink": "https://www.instagram.com/reel/DhO4SRzBZTq/",
       "title": "വ്യാജ വാർത്ത · ഫോർവേഡ് മെസ്സേജ് · ഫാമിലി ഗ്രൂപ്പ്",
-      "views": 265,
-      "reach": 236,
+      "views": 268,
+      "reach": 237,
       "saved": 0,
       "shares": 0,
       "total_interactions": 2,
-      "ig_reels_avg_watch_time": 6871,
-      "ig_reels_video_view_total_time": 1649203,
+      "ig_reels_avg_watch_time": 6851,
+      "ig_reels_video_view_total_time": 1651329,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -110,7 +129,7 @@
       "permalink": "https://www.instagram.com/reel/DhElKU_uJ5N/",
       "title": "മലയാളി ശീലങ്ങൾ · ചായ ശീലം · മലയാളി",
       "views": 1548,
-      "reach": 1550,
+      "reach": 1552,
       "saved": 1,
       "shares": 1,
       "total_interactions": 30,
@@ -152,8 +171,8 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 1,
-      "ig_reels_avg_watch_time": 5410,
-      "ig_reels_video_view_total_time": 649272,
+      "ig_reels_avg_watch_time": 5377,
+      "ig_reels_video_view_total_time": 650669,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -205,7 +224,7 @@
       "permalink": "https://www.instagram.com/reel/DgyjvFjRlZY/",
       "title": "ദേജാ വു · മുൻപ് കണ്ടതുപോലെ · വാഗമൺ",
       "views": 132,
-      "reach": 125,
+      "reach": 126,
       "saved": 1,
       "shares": 0,
       "total_interactions": 6,
@@ -224,7 +243,7 @@
       "permalink": "https://www.instagram.com/reel/Dgv-x6Oz727/",
       "title": "ഗഫൂർ കാ ദോസ്ത് 😄 1987ലെ ഒരു ഡയലോഗ്, ഇന്നും ചിരി.",
       "views": 145,
-      "reach": 131,
+      "reach": 132,
       "saved": 0,
       "shares": 1,
       "total_interactions": 4,
@@ -553,25 +572,6 @@
       "total_interactions": 3,
       "ig_reels_avg_watch_time": 8400,
       "ig_reels_video_view_total_time": 1050012,
-      "extra_errors": {
-        "follows": "The Media Insights API does not support the follows metric for this media product type.",
-        "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
-      }
-    },
-    {
-      "id": "18116531137872819",
-      "timestamp": "2026-11-26T01:32:18+0000",
-      "like_count": 11,
-      "comments_count": 0,
-      "permalink": "https://www.instagram.com/reel/DgL7nXUpjhN/",
-      "title": "പരീക്ഷ: പത്തു തവണ വായിച്ചിട്ടും മറക്കുന്നത് എന്തുകൊണ്ട്?",
-      "views": 574,
-      "reach": 500,
-      "saved": 9,
-      "shares": 9,
-      "total_interactions": 29,
-      "ig_reels_avg_watch_time": 6774,
-      "ig_reels_video_view_total_time": 3441300,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
