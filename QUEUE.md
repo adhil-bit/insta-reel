@@ -1,6 +1,6 @@
 # Posting queue
 
-_Updated Fri 25 Dec, 12:02 PM IST. Times are approximate: each reel posts within about an hour of its slot._
+_Updated Fri 25 Dec, 08:02 PM IST. Times are approximate: each reel posts within about an hour of its slot._
 
 | # | Expected slot (IST) | Reel | Voice |
 |---|---|---|---|
