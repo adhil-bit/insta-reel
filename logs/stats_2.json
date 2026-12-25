@@ -1,26 +1,45 @@
 {
   "account": {
     "username": "kathayum.sathyangalum",
-    "followers_count": 36,
-    "follows_count": 45,
-    "media_count": 50,
+    "followers_count": 37,
+    "follows_count": 46,
+    "media_count": 51,
     "id": "28928446133444446"
   },
   "reels": [
     {
+      "id": "18086542967723449",
+      "timestamp": "2026-12-25T01:32:42+0000",
+      "like_count": 9,
+      "comments_count": 0,
+      "permalink": "https://www.instagram.com/reel/DhWmtZFSpdB/",
+      "title": "ഫോൺ ശീലം · ഹാബിറ്റ് ലൂപ്പ് · ശീലം മാറ്റാൻ",
+      "views": 973,
+      "reach": 839,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 9,
+      "ig_reels_avg_watch_time": 6606,
+      "ig_reels_video_view_total_time": 5489739,
+      "extra_errors": {
+        "follows": "The Media Insights API does not support the follows metric for this media product type.",
+        "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
+      }
+    },
+    {
       "id": "18364255309168762",
       "timestamp": "2026-12-24T01:32:48+0000",
-      "like_count": 1,
+      "like_count": 4,
       "comments_count": 0,
       "permalink": "https://www.instagram.com/reel/DhUB7IbhR7S/",
       "title": "ക്രിസ്മസ് സമ്മാനം · സന്തോഷത്തിന്റെ സൈക്കോളജി · കൊടുക്കുന്നതിന്റെ സന്തോ",
-      "views": 232,
-      "reach": 202,
+      "views": 441,
+      "reach": 404,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 1,
-      "ig_reels_avg_watch_time": 10790,
-      "ig_reels_video_view_total_time": 2168867,
+      "total_interactions": 4,
+      "ig_reels_avg_watch_time": 10960,
+      "ig_reels_video_view_total_time": 4427841,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -190,8 +209,8 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 1,
-      "ig_reels_avg_watch_time": 7096,
-      "ig_reels_video_view_total_time": 780666,
+      "ig_reels_avg_watch_time": 7042,
+      "ig_reels_video_view_total_time": 781770,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -209,8 +228,8 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 1,
-      "ig_reels_avg_watch_time": 8644,
-      "ig_reels_video_view_total_time": 1434999,
+      "ig_reels_avg_watch_time": 8603,
+      "ig_reels_video_view_total_time": 1436811,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -553,25 +572,6 @@
       "total_interactions": 3,
       "ig_reels_avg_watch_time": 5596,
       "ig_reels_video_view_total_time": 800355,
-      "extra_errors": {
-        "follows": "The Media Insights API does not support the follows metric for this media product type.",
-        "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
-      }
-    },
-    {
-      "id": "18123693253964973",
-      "timestamp": "2026-11-26T11:54:39+0000",
-      "like_count": 2,
-      "comments_count": 0,
-      "permalink": "https://www.instagram.com/reel/DgNC1ZphejU/",
-      "title": "എന്തിനാ ഈ മുറിയിലേക്ക് വന്നത്?",
-      "views": 135,
-      "reach": 118,
-      "saved": 0,
-      "shares": 1,
-      "total_interactions": 3,
-      "ig_reels_avg_watch_time": 8400,
-      "ig_reels_video_view_total_time": 1050012,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
