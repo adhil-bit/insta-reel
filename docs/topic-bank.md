@@ -289,3 +289,11 @@ Page 1 views: Ezhimala 71,503 · Madayipara 4,671 · Marco Polo/Ezhimala 2,140 �
 ## Built 23 Dec for page 2 (Gemini voice)
 - `k2-chayakada-tea` (#37) Wed 30 Dec 07:00 · `k2-childhood-lies` (#38) Thu 31 Dec 07:00 · `k2-pineapple-truck` (#39) Fri 1 Jan 07:00
 - Page 1 evening slot approved by the user: `neeliyar-kottam` Thu 24 Dec 20:00, `chain-tree-wayanad` Fri 25 Dec 20:00
+
+
+## Built 25 Dec 2026 (page 1, Fable scenes, voiced, NOT scheduled: ask for times)
+- kanhirapoil-footprints (36 s)
+- karinthalam-chambers (45 s)
+- pazhassi-enemy-letter (46 s)
+- Missed because the page-1 token expired 23 Dec: vasco-grave-studio, neeliyar-kottam, lonar-lake-studio. Repost after renewal; ask for times.
+- New reels: scenes drawn with Fable (user request 25 Dec).
