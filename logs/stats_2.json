@@ -3,24 +3,43 @@
     "username": "kathayum.sathyangalum",
     "followers_count": 37,
     "follows_count": 46,
-    "media_count": 51,
+    "media_count": 52,
     "id": "28928446133444446"
   },
   "reels": [
     {
+      "id": "17871332427680533",
+      "timestamp": "2026-12-26T01:32:51+0000",
+      "like_count": 4,
+      "comments_count": 0,
+      "permalink": "https://www.instagram.com/reel/DhZLhUhBbMX/",
+      "title": "ലോട്ടറി തട്ടിപ്പ് · വാട്സ്ആപ്പ് ലോട്ടറി മെസ്സേജ് · സൈബർ ക്രൈം 1930",
+      "views": 1198,
+      "reach": 1117,
+      "saved": 1,
+      "shares": 0,
+      "total_interactions": 5,
+      "ig_reels_avg_watch_time": 5281,
+      "ig_reels_video_view_total_time": 5857705,
+      "extra_errors": {
+        "follows": "The Media Insights API does not support the follows metric for this media product type.",
+        "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
+      }
+    },
+    {
       "id": "18086542967723449",
       "timestamp": "2026-12-25T01:32:42+0000",
-      "like_count": 9,
+      "like_count": 16,
       "comments_count": 0,
       "permalink": "https://www.instagram.com/reel/DhWmtZFSpdB/",
       "title": "ഫോൺ ശീലം · ഹാബിറ്റ് ലൂപ്പ് · ശീലം മാറ്റാൻ",
-      "views": 973,
-      "reach": 839,
-      "saved": 0,
+      "views": 1410,
+      "reach": 1307,
+      "saved": 3,
       "shares": 0,
-      "total_interactions": 9,
-      "ig_reels_avg_watch_time": 6606,
-      "ig_reels_video_view_total_time": 5489739,
+      "total_interactions": 19,
+      "ig_reels_avg_watch_time": 6522,
+      "ig_reels_video_view_total_time": 8498798,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -29,17 +48,17 @@
     {
       "id": "18364255309168762",
       "timestamp": "2026-12-24T01:32:48+0000",
-      "like_count": 4,
+      "like_count": 5,
       "comments_count": 0,
       "permalink": "https://www.instagram.com/reel/DhUB7IbhR7S/",
       "title": "ക്രിസ്മസ് സമ്മാനം · സന്തോഷത്തിന്റെ സൈക്കോളജി · കൊടുക്കുന്നതിന്റെ സന്തോ",
-      "views": 441,
-      "reach": 404,
+      "views": 447,
+      "reach": 408,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 4,
-      "ig_reels_avg_watch_time": 10960,
-      "ig_reels_video_view_total_time": 4427841,
+      "total_interactions": 5,
+      "ig_reels_avg_watch_time": 10909,
+      "ig_reels_video_view_total_time": 4440024,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -53,7 +72,7 @@
       "permalink": "https://www.instagram.com/reel/DhRdXkUS_2e/",
       "title": "ഓവർതിങ്കിങ് · ഓക്കെ മെസ്സേജ് · മനസ്സ് അലയൽ",
       "views": 188,
-      "reach": 175,
+      "reach": 176,
       "saved": 0,
       "shares": 0,
       "total_interactions": 3,
@@ -553,25 +572,6 @@
       "total_interactions": 2,
       "ig_reels_avg_watch_time": 5081,
       "ig_reels_video_view_total_time": 645357,
-      "extra_errors": {
-        "follows": "The Media Insights API does not support the follows metric for this media product type.",
-        "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
-      }
-    },
-    {
-      "id": "18109519418359199",
-      "timestamp": "2026-11-27T01:32:28+0000",
-      "like_count": 3,
-      "comments_count": 0,
-      "permalink": "https://www.instagram.com/reel/DgOgY7Ty1fx/",
-      "title": "ദശമൂലം ദാമു: ഇത്ര വർഷം കഴിഞ്ഞിട്ടും ചിരിക്കുന്നത് എന്തുകൊണ്ട്?",
-      "views": 151,
-      "reach": 143,
-      "saved": 0,
-      "shares": 0,
-      "total_interactions": 3,
-      "ig_reels_avg_watch_time": 5596,
-      "ig_reels_video_view_total_time": 800355,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
