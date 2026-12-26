@@ -1,9 +1,21 @@
-Publishing k2-fake-lottery-studio...
+Publishing magnetic-hill-studio...
   github: link serves application/octet-stream
   thumbnail link ready
   github: link serves application/octet-stream
   video link ready (release-assets.githubusercontent.com)
-  container: 18067325489602043, waiting for Instagram to process...
-  live: https://www.instagram.com/reel/DhZLhUhBbMX/
-Posted.
-YouTube not configured (YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN): skipping.
+Traceback (most recent call last):
+  File "/home/runner/work/insta-reel/insta-reel/main.py", line 806, in <module>
+    post(folder) if args.command == "post" else skip(folder)
+    ^^^^^^^^^^^^
+  File "/home/runner/work/insta-reel/insta-reel/main.py", line 515, in post
+    media_id = instagram.publish_reel(reel, text, location_id=location_id,
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/insta-reel/insta-reel/pipeline/instagram.py", line 164, in publish_reel
+    container = create({"video_url": url})
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/insta-reel/insta-reel/pipeline/instagram.py", line 151, in create
+    c = _check(requests.post(f"{GRAPH}/{config.IG_USER_ID}/media", data=d, timeout=120))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/insta-reel/insta-reel/pipeline/instagram.py", line 20, in _check
+    raise RuntimeError(f"Instagram API error: {data}")
+RuntimeError: Instagram API error: {'error': {'message': 'Error validating access token: Session has expired on Wednesday, 23-Dec-26 08:37:27 PST. The current time is Friday, 25-Dec-26 17:35:09 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'AVOxo5h6K45IOwfsuXRHZxG'}}
