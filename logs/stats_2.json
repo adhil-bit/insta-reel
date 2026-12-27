@@ -3,10 +3,29 @@
     "username": "kathayum.sathyangalum",
     "followers_count": 37,
     "follows_count": 46,
-    "media_count": 52,
+    "media_count": 53,
     "id": "28928446133444446"
   },
   "reels": [
+    {
+      "id": "17960601834317420",
+      "timestamp": "2026-12-27T01:32:48+0000",
+      "like_count": 37,
+      "comments_count": 0,
+      "permalink": "https://www.instagram.com/reel/DhbwT4XpeLE/",
+      "title": "മിയർ എക്സ്പോഷർ · പാട്ട് ഇഷ്ടം സൈക്കോളജി · പരിചയം ഇഷ്ടം",
+      "views": 1371,
+      "reach": 1209,
+      "saved": 2,
+      "shares": 0,
+      "total_interactions": 39,
+      "ig_reels_avg_watch_time": 11444,
+      "ig_reels_video_view_total_time": 13939738,
+      "extra_errors": {
+        "follows": "The Media Insights API does not support the follows metric for this media product type.",
+        "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
+      }
+    },
     {
       "id": "17871332427680533",
       "timestamp": "2026-12-26T01:32:51+0000",
@@ -14,13 +33,13 @@
       "comments_count": 0,
       "permalink": "https://www.instagram.com/reel/DhZLhUhBbMX/",
       "title": "ലോട്ടറി തട്ടിപ്പ് · വാട്സ്ആപ്പ് ലോട്ടറി മെസ്സേജ് · സൈബർ ക്രൈം 1930",
-      "views": 1198,
-      "reach": 1117,
+      "views": 1219,
+      "reach": 1143,
       "saved": 1,
       "shares": 0,
       "total_interactions": 5,
-      "ig_reels_avg_watch_time": 5281,
-      "ig_reels_video_view_total_time": 5857705,
+      "ig_reels_avg_watch_time": 5276,
+      "ig_reels_video_view_total_time": 5984077,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -33,13 +52,13 @@
       "comments_count": 0,
       "permalink": "https://www.instagram.com/reel/DhWmtZFSpdB/",
       "title": "ഫോൺ ശീലം · ഹാബിറ്റ് ലൂപ്പ് · ശീലം മാറ്റാൻ",
-      "views": 1410,
-      "reach": 1307,
+      "views": 1411,
+      "reach": 1309,
       "saved": 3,
       "shares": 0,
       "total_interactions": 19,
-      "ig_reels_avg_watch_time": 6522,
-      "ig_reels_video_view_total_time": 8498798,
+      "ig_reels_avg_watch_time": 6521,
+      "ig_reels_video_view_total_time": 8503606,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -109,13 +128,13 @@
       "comments_count": 0,
       "permalink": "https://www.instagram.com/reel/DhMTiuBszfW/",
       "title": "90s kids കേരളം · നൊസ്റ്റാൾജിയ സൈക്കോളജി · റോസി റിട്രോസ്പെക്ഷൻ",
-      "views": 1192,
+      "views": 1193,
       "reach": 1083,
       "saved": 4,
       "shares": 0,
       "total_interactions": 29,
-      "ig_reels_avg_watch_time": 9577,
-      "ig_reels_video_view_total_time": 10640822,
+      "ig_reels_avg_watch_time": 9569,
+      "ig_reels_video_view_total_time": 10641602,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -553,25 +572,6 @@
       "total_interactions": 1,
       "ig_reels_avg_watch_time": 4594,
       "ig_reels_video_view_total_time": 725977,
-      "extra_errors": {
-        "follows": "The Media Insights API does not support the follows metric for this media product type.",
-        "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
-      }
-    },
-    {
-      "id": "18435653617199747",
-      "timestamp": "2026-11-27T11:32:22+0000",
-      "like_count": 2,
-      "comments_count": 0,
-      "permalink": "https://www.instagram.com/reel/DgPlCpFAF0u/",
-      "title": "ഡിജിറ്റൽ അറസ്റ്റ്: പഠിച്ചവരും വീഴുന്നത് എന്തുകൊണ്ട്?",
-      "views": 141,
-      "reach": 124,
-      "saved": 0,
-      "shares": 0,
-      "total_interactions": 2,
-      "ig_reels_avg_watch_time": 5081,
-      "ig_reels_video_view_total_time": 645357,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
