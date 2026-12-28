@@ -1,11 +1,11 @@
 {
   "account": {
     "error": {
-      "message": "Error validating access token: Session has expired on Wednesday, 23-Dec-26 08:37:27 PST. The current time is Saturday, 26-Dec-26 19:31:34 PST.",
+      "message": "Error validating access token: Session has expired on Wednesday, 23-Dec-26 08:37:27 PST. The current time is Sunday, 27-Dec-26 19:31:07 PST.",
       "type": "OAuthException",
       "code": 190,
       "error_subcode": 0,
-      "fbtrace_id": "AcFd9PfMKnk6Syg7nWJg2ur"
+      "fbtrace_id": "Aurtb7WynC-h-l_X91VVbbq"
     }
   },
   "reels": []
