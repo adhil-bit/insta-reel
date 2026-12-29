@@ -44,7 +44,7 @@ Names only, never paste values into files or chats you don't control.
 
 | Secret | Purpose | Status |
 |---|---|---|
-| `IG_ACCESS_TOKEN` | Instagram posting token | ✅ set · **expires ~22 Dec 2026** (see §8) |
+| `IG_ACCESS_TOKEN` | Instagram posting token | ✅ set · **expires ~27 Feb 2027, renewed 29 Dec** (see §8) |
 | `IG_USER_ID` | Instagram account id | ✅ set |
 | `GEMINI_API_KEY` | Gemini voices | ✅ set |
 | `TELEGRAM_BOT_TOKEN` | Telegram alerts | ✅ set |
@@ -200,7 +200,7 @@ Samples appear in `logs/voices/`.
 
 | When | Task | How |
 |---|---|---|
-| **Before ~22 Dec 2026** (every ~60 days) | **Renew the Instagram token** | developers.facebook.com → app "Reel tester" → Instagram → API setup with Instagram login → Generate token for @unexplored.truths → copy → GitHub secret `IG_ACCESS_TOKEN`. Then run **Check Instagram** workflow. (A long-lived token can also be refreshed via `GET https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=<token>`; ask Claude to automate this monthly.) |
+| **Before ~20 Feb 2027** (every ~60 days) | **Renew the Instagram token** | developers.facebook.com → app "Reel tester" → Instagram → API setup with Instagram login → Generate token for @unexplored.truths → copy → GitHub secret `IG_ACCESS_TOKEN`. Then run **Check Instagram** workflow. (A long-lived token can also be refreshed via `GET https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=<token>`; ask Claude to automate this monthly.) |
 | Weekly | Look at Insights; tell Claude which reels won/lost | Keeps topic choice sharp |
 | Every 2–3 days | Make sure ≥ 6 reels are planned ahead | Otherwise the queue runs dry (Telegram goes quiet) |
 | Monthly | GitHub Actions minutes | Settings → Billing. Expected ~800 of 2,000 free minutes |

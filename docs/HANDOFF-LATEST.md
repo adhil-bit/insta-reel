@@ -24,7 +24,7 @@ Then attach any audio, photos or files the task needs. This session cannot brows
 - **Repo:** `github.com/adhil-bit/insta-reel`. A new chat needs it attached (Claude asks to add it; approve).
 - **All keys live in GitHub Actions secrets** (never in files or chat): `IG_ACCESS_TOKEN`, `IG_USER_ID` (page 1), `IG_ACCESS_TOKEN_2`, `IG_USER_ID_2` (page 2), `GEMINI_API_KEY`, `GEMINI_API_KEY_2`, `CRONJOB_API_KEY`, `CRON_TRIGGER_TOKEN`, `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`, YouTube `YT_*` (page 1 only). Optional: `ELEVENLABS_API_KEY`, `ELEVENLABS_VOICE_ID`.
 - **Action for you:** an ElevenLabs API key was pasted in chat on 25 Nov. Revoke it in ElevenLabs and, if you want ElevenLabs in the pipeline, add a new one as the `ELEVENLABS_API_KEY` secret yourself.
-- **Instagram token expiry:** page 1 renew before ~22 Dec 2026; page 2 token expires ~2 Jan 2027. Update the secrets when you renew.
+- **Instagram token expiry:** page 1 renewed 29 Dec 2026, expires ~27 Feb 2027, renew by 20 Feb; page 2 token expires ~2 Jan 2027. Update the secrets when you renew.
 
 ---
 
