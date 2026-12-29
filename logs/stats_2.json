@@ -3,24 +3,43 @@
     "username": "kathayum.sathyangalum",
     "followers_count": 37,
     "follows_count": 46,
-    "media_count": 54,
+    "media_count": 55,
     "id": "28928446133444446"
   },
   "reels": [
     {
+      "id": "18138007573704605",
+      "timestamp": "2026-12-29T01:33:09+0000",
+      "like_count": 27,
+      "comments_count": 0,
+      "permalink": "https://www.instagram.com/reel/Dhg55kQu8n-/",
+      "title": "ന്യൂ ഇയർ റെസല്യൂഷൻ · ഫ്രഷ് സ്റ്റാർട്ട് ഇഫക്ട് · പുതുവർഷ തീരുമാനം",
+      "views": 1500,
+      "reach": 1374,
+      "saved": 1,
+      "shares": 0,
+      "total_interactions": 29,
+      "ig_reels_avg_watch_time": 12056,
+      "ig_reels_video_view_total_time": 16420985,
+      "extra_errors": {
+        "follows": "The Media Insights API does not support the follows metric for this media product type.",
+        "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
+      }
+    },
+    {
       "id": "18119413367616700",
       "timestamp": "2026-12-28T01:33:35+0000",
-      "like_count": 14,
+      "like_count": 16,
       "comments_count": 0,
       "permalink": "https://www.instagram.com/reel/DheVMX1huCT/",
       "title": "പരീക്ഷപ്പേടി · യെർക്സ് ഡോഡ്സൺ · പരീക്ഷ ടെൻഷൻ",
-      "views": 1424,
-      "reach": 1126,
-      "saved": 7,
-      "shares": 1,
-      "total_interactions": 22,
-      "ig_reels_avg_watch_time": 14451,
-      "ig_reels_video_view_total_time": 16359098,
+      "views": 1616,
+      "reach": 1440,
+      "saved": 11,
+      "shares": 13,
+      "total_interactions": 40,
+      "ig_reels_avg_watch_time": 14441,
+      "ig_reels_video_view_total_time": 21257830,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -29,7 +48,7 @@
     {
       "id": "17960601834317420",
       "timestamp": "2026-12-27T01:32:48+0000",
-      "like_count": 46,
+      "like_count": 45,
       "comments_count": 0,
       "permalink": "https://www.instagram.com/reel/DhbwT4XpeLE/",
       "title": "മിയർ എക്സ്പോഷർ · പാട്ട് ഇഷ്ടം സൈക്കോളജി · പരിചയം ഇഷ്ടം",
@@ -37,7 +56,7 @@
       "reach": 1499,
       "saved": 2,
       "shares": 4,
-      "total_interactions": 52,
+      "total_interactions": 51,
       "ig_reels_avg_watch_time": 11509,
       "ig_reels_video_view_total_time": 17402760,
       "extra_errors": {
@@ -432,13 +451,13 @@
       "comments_count": 1,
       "permalink": "https://www.instagram.com/reel/Dggh-2MgtRI/",
       "title": "കണ്ണൂർ പ്രേതകഥ · വെള്ളിക്കീൽ · വളപട്ടണം പാലം",
-      "views": 1939,
-      "reach": 1742,
+      "views": 1940,
+      "reach": 1744,
       "saved": 10,
       "shares": 150,
       "total_interactions": 178,
-      "ig_reels_avg_watch_time": 8700,
-      "ig_reels_video_view_total_time": 15347894,
+      "ig_reels_avg_watch_time": 8698,
+      "ig_reels_video_view_total_time": 15352846,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -553,25 +572,6 @@
       "total_interactions": 3,
       "ig_reels_avg_watch_time": 9098,
       "ig_reels_video_view_total_time": 2865898,
-      "extra_errors": {
-        "follows": "The Media Insights API does not support the follows metric for this media product type.",
-        "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
-      }
-    },
-    {
-      "id": "18387320455235231",
-      "timestamp": "2026-11-28T11:32:03+0000",
-      "like_count": 2,
-      "comments_count": 0,
-      "permalink": "https://www.instagram.com/reel/DgSJ141hGiS/",
-      "title": "കോട്ടുവായ് പകരുന്നത് എന്തുകൊണ്ട്?",
-      "views": 130,
-      "reach": 108,
-      "saved": 0,
-      "shares": 0,
-      "total_interactions": 2,
-      "ig_reels_avg_watch_time": 6329,
-      "ig_reels_video_view_total_time": 708943,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
