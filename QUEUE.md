@@ -87,7 +87,6 @@ _Updated Tue 29 Dec, 12:17 PM IST. Times are approximate: each reel posts within
 - janmi-kudiyan
 - jatinga-birds
 - k2-kalluvathukkal-facebook-v3
-- k2-missing-home
 - kalabhra-missing-300-years
 - kalari-fire
 - kalari-fire-v2
