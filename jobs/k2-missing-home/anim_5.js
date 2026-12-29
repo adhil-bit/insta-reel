@@ -1,0 +1,50 @@
+const c = makeCanvas(), g = c.getContext("2d"), D = DURATION, S = ST, { seg, io, out, back, lerp: L, cl } = ST, INK = S.INK, TAU = Math.PI * 2;
+const B = [0, .76].map(f => f * (D - .2));
+const bake = (w, h, ox, oy, fn) => { const cv = S.mk(w, h), x = cv.getContext('2d'); x.translate(ox, oy); fn(x); return cv; };
+S.WHO.amma = { skin: '#c98d61', dark: '#a56c46', hair: '#2e1f2a', hs: 'bun', top: '#e8457a', top2: '#c22f62', fem: 1, legs: '#e8457a' };
+const plane = (G, x, y, s, r) => S.at(G, x, y, s, r, () => { S.poly(G, [[-150, -10], [-236, -96], [-196, -100], [-96, -22]], '#22a59a', 7); S.poly(G, [[-30, 10], [-120, 110], [-70, 112], [60, 16]], '#d9dde6', 7); S.shape(G, () => { G.moveTo(-220, -8); G.quadraticCurveTo(-40, -52, 150, -34); G.quadraticCurveTo(236, -22, 236, 6); G.quadraticCurveTo(190, 34, 60, 34); G.lineTo(-200, 22); G.closePath(); }, '#fff', 7); for (let i = 0; i < 8; i++) S.rect(G, -130 + i * 36, -18, 18, 14, 5, '#3a4a8a', 0); S.shape(G, () => { G.moveTo(170, -30); G.quadraticCurveTo(222, -20, 232, 2); G.lineTo(180, 2); G.closePath(); }, '#3a4a8a', 5); S.line(G, [[-210, 10], [200, 22]], '#22a59a', 7); S.ell(G, -10, 60, 34, 16, '#8a8fa8', 6); });
+const suitcase = (G, x, y, s) => S.at(G, x, y, s, 0, () => { S.line(G, [[-40, -250], [-40, -420], [40, -420], [40, -250]], INK, 20); S.line(G, [[-40, -250], [-40, -420], [40, -420], [40, -250]], '#d9dde6', 9); S.rect(G, -92, -270, 184, 250, 26, '#e5383b', 8); for (const q of [-46, 0, 46]) S.line(G, [[q, -246], [q, -44]], '#b9272b', 9); S.rect(G, -30, -288, 60, 26, 10, '#3d2338', 6); for (const d of [-60, 60]) S.ell(G, d, -8, 20, 20, '#33263f', 7); });
+const HZ = 1170, FL = 1262;
+const SET = bake(1480, 2120, 200, 100, G => {
+  G.fillStyle = S.grad(G, 500, HZ, ['#35297a', '#8a3f96', '#f0607a', '#ffa45e', '#ffd98a']); G.fillRect(-200, -100, 1480, 1400);
+  S.glow(G, 720, HZ - 20, 520, 'rgba(255,240,170,.95)', .9); S.ell(G, 720, HZ - 10, 110, 110, '#fff0a0', 0);
+  for (const [x, y, s, c2] of [[140, 760, .8, '#c2569a'], [960, 700, .9, '#a8438a'], [520, 900, .6, '#ff8a7a']]) S.cloud(G, x, y, s, c2, 0);
+  S.shape(G, () => { G.moveTo(-200, HZ); G.lineTo(-200, HZ - 60); G.quadraticCurveTo(300, HZ - 130, 700, HZ - 40); G.quadraticCurveTo(1000, HZ - 110, 1280, HZ - 50); G.lineTo(1280, HZ); }, '#6a3f8a', 0);
+  G.fillStyle = '#4a3672'; G.fillRect(-200, HZ, 1480, 120); S.line(G, [[-200, HZ], [1280, HZ]], INK, 6); for (let x = -180; x < 1280; x += 90) { S.rect(G, x, HZ + 44, 50, 10, 4, '#ffe9a8', 0); S.ell(G, x + 40, HZ + 16, 5, 5, '#7ff0e6', 0); }
+  S.rect(G, 118, HZ - 250, 34, 250, 4, '#3a2766', 6); S.poly(G, [[90, HZ - 250], [180, HZ - 250], [196, HZ - 320], [74, HZ - 320]], '#3a2766', 6); S.rect(G, 84, HZ - 306, 102, 28, 4, '#ffd86b', 0); S.line(G, [[135, HZ - 320], [135, HZ - 380]], INK, 6); S.ell(G, 135, HZ - 384, 8, 8, '#ff5a4f', 0);
+  plane(G, 930, HZ + 20, .82, 0); S.rect(G, 800, HZ + 40, 14, 46, 3, '#33263f', 0); S.rect(G, 980, HZ + 44, 14, 42, 3, '#33263f', 0);
+  // window wall
+  G.fillStyle = '#231a52'; G.fillRect(-200, -100, 1480, 660); S.rect(G, -220, 540, 1520, 36, 0, '#f2e6d0', 7); for (let x = -20; x < 1280; x += 270) { S.line(G, [[x, 560], [x, FL]], INK, 26); S.line(G, [[x, 566], [x, FL]], '#f2e6d0', 14); }
+  G.save(); G.globalAlpha = .1; for (let x = 60; x < 1280; x += 270) S.poly(G, [[x, 580], [x + 70, 580], [x - 50, FL], [x - 120, FL]], '#fff', 0); G.restore();
+  // floor
+  S.rect(G, -220, FL - 16, 1520, 30, 0, '#f2e6d0', 7); G.fillStyle = S.grad(G, FL + 14, 2020, ['#7a5ab0', '#4a3080', '#2f1f5c']); G.fillRect(-200, FL + 14, 1480, 800);
+  G.save(); G.globalAlpha = .22; for (let x = 115; x < 1280; x += 270) S.poly(G, [[x - 100, FL + 16], [x + 100, FL + 16], [x + 190, 2020], [x - 190, 2020]], '#ffb46a', 0); G.globalAlpha = .3; S.ell(G, 720, FL + 80, 260, 40, '#fff0a0', 0); G.restore();
+  // seats
+  for (let i = 0; i < 3; i++) { const x = -70 + i * 132; S.rect(G, x, 1150, 120, 150, 22, '#22a59a', 7); S.rect(G, x - 4, 1290, 128, 44, 14, '#1b8580', 7); } S.rect(G, -80, 1330, 400, 16, 6, '#d9dde6', 6); for (const x of [-40, 280]) S.rect(G, x, 1344, 16, 70, 4, '#8a8fa8', 5);
+  S.rect(G, 940, 1300, 110, 120, 14, '#ffb347', 7); S.palm(G, 995, 1304, 250, 14, 0, '#3aa864'); });
+const disc = (col, fn) => bake(260, 260, 130, 130, G => { S.ell(G, 0, 0, 112, 112, col, 9); G.save(); G.beginPath(); G.arc(0, 0, 107, 0, TAU); G.clip(); fn(G); G.globalAlpha = .3; S.ell(G, -46, -62, 40, 20, '#fff', 0, INK, -.6); G.restore(); S.ell(G, 0, 0, 112, 112, null, 9); });
+const MEM = [
+  [540, 716, '#ffd9a0', G => { S.rect(G, -80, 70, 160, 80, 30, '#e8457a', 7); S.at(G, 0, 6, .62, 0, () => { S.head(G, 'amma', 'happy', { t: 0, seed: 2 }); S.ell(G, 0, -60, 8, 8, '#e5383b', 0); }); }],
+  [212, 800, '#8fd6f2', G => { S.cloud(G, 0, -22, .46, '#fff', 7); for (let i = 0; i < 5; i++) S.line(G, [[-56 + i * 28, 36 + (i % 2) * 10], [-64 + i * 28, 66 + (i % 2) * 10]], '#2f8fd0', 9); S.shape(G, () => { G.moveTo(-110, 110); G.quadraticCurveTo(-40, 50, 40, 100); G.quadraticCurveTo(-30, 120, -110, 110); }, '#3f9b57', 6); }],
+  [868, 800, '#ffe08a', G => { S.shape(G, () => { G.moveTo(-104, 20); G.quadraticCurveTo(-20, -40, 104, -6); G.quadraticCurveTo(60, 84, -40, 80); G.quadraticCurveTo(-90, 64, -104, 20); }, '#49b868', 7); S.curve(G, [-100, 22, 0, 4, 100, -4], '#2f8f57', 5); S.shape(G, () => { G.moveTo(-58, 34); G.bezierCurveTo(-52, -34, 26, -34, 32, 34); G.closePath(); }, '#fffdf4', 6); S.ell(G, 56, 20, 22, 14, '#e8891c', 5); S.ell(G, 24, 52, 16, 10, '#b5483a', 5); S.ell(G, -40, 56, 15, 9, '#5fae5b', 5); S.ell(G, 30, -42, 34, 30, '#ffd23f', 6); for (const [a, b] of [[20, -50], [40, -36], [28, -30]]) S.ell(G, a, b, 4, 4, '#e09a1a', 0); }],
+  [166, 1108, '#c9b8ff', G => { S.at(G, -44, 14, .46, -.08, () => S.head(G, 'maya', 'laugh', { t: 0, seed: 4 })); S.at(G, 48, 20, .46, .08, () => S.head(G, 'boy', 'happy', { t: 0, seed: 6 })); }],
+  [914, 1108, '#8fdc6e', G => { S.ell(G, 0, 0, 70, 70, '#fff', 8); G.save(); G.beginPath(); G.arc(0, 0, 66, 0, TAU); G.clip(); const pent = (x, y, r, a) => { const p = []; for (let i = 0; i < 5; i++) p.push([x + Math.cos(a + i * TAU / 5) * r, y + Math.sin(a + i * TAU / 5) * r]); S.poly(G, p, INK, 3); }; pent(0, 0, 24, -Math.PI / 2); for (let i = 0; i < 5; i++) { const a = -Math.PI / 2 + i * TAU / 5; S.line(G, [[Math.cos(a) * 24, Math.sin(a) * 24], [Math.cos(a) * 50, Math.sin(a) * 50]], INK, 5); pent(Math.cos(a) * 68, Math.sin(a) * 68, 22, a + Math.PI); } G.restore(); S.ell(G, 0, 0, 70, 70, null, 8); S.ell(G, 0, 86, 60, 10, 'rgba(20,60,30,.3)', 0); }]
+].map(m => ({ x: m[0], y: m[1], cv: disc(m[2], m[3]) }));
+window.renderFrame = t => { const e = io(seg(t, 0, D)), cam = { x: 540, y: L(990, 1020, e), z: 1.02 + .06 * e }, ask = seg(t, B[1] + .05, B[1] + .4), AX = 540, AY = 1046, s = .62, wave = Math.sin(t * 8) * 30 * ask;
+  S.layer(g, cam, .7, () => { g.drawImage(SET, -200, -100);
+    const pk = seg(t, .3, D * .8); if (pk > 0 && pk < 1) { const px = L(1200, -220, pk), py = L(1090, 640, Math.pow(pk, 1.6)); g.save(); g.globalAlpha = .5; S.line(g, [[px + 120, py + 26], [px + 420, py + 26 + 90 * (1 - pk) + 40]], '#fff', 10); g.restore(); plane(g, px, py, .34, Math.PI + .28 - .2 * (1 - pk)); g.save(); g.translate(px, py); g.restore(); }
+    for (let x = -20; x < 1280; x += 270) { S.line(g, [[x, 566], [x, FL - 20]], INK, 26); S.line(g, [[x, 566], [x, FL - 20]], '#f2e6d0', 14); } });
+  S.layer(g, cam, 1, () => {
+    g.save(); g.globalAlpha = .32; S.ell(g, AX + 60, AY + 386, 300, 30, '#1a0f3c', 0); g.restore();
+    suitcase(g, AX + 176, AY + 384, .74);
+    // memories floating around her
+    MEM.forEach((m, i) => { const k = seg(t, .15 + i * .5, .55 + i * .5); if (k <= 0) return; const kk = back(k), y = m.y + Math.sin(t * 1.8 + i * 1.7) * 12, x = m.x + Math.cos(t * 1.3 + i) * 6, hot = ask * Math.max(0, Math.sin(t * 5 - i * 1.25)), hx = AX, hy = AY - 140;
+      for (let q = 1; q <= 3; q++) { const u = q / 4, r = (5 + q * 4) * kk; S.ell(g, L(hx, x, .3 + u * .5), L(hy, y, .3 + u * .5) + Math.sin(t * 3 + q) * 3, r, r, '#fff', 5); }
+      S.glow(g, x, y, 180, 'rgba(255,240,170,.95)', kk * (.55 + .35 * hot)); S.at(g, x, y, kk * (1 + .1 * hot), Math.sin(t * 2 + i) * .04, () => { g.drawImage(m.cv, -130, -130); g.save(); g.setLineDash([4, 18]); g.lineDashOffset = -t * 24; S.ell(g, 0, 0, 128, 128, null, 7, '#fff27a'); g.restore(); });
+      S.burst(g, m.x, m.y, t, .15 + i * .5, '#fff27a', 10, 150); });
+    S.person(g, AX, AY, s, 'anu', { t, seed: 3, legs: 'stand', exp: S.mix({ bh: 10, bt: .6, lid: .12, mc: .55, mo: 0, mw: 48, wide: .06 }, { ...S.EXP.happy, bt: .3 }, ask), look: [0, L(-.25, 0, seg(t, 2.6, 3.2))], tilt: L(-.06, .05, ask), R: [280, 112], bendR: 1, L: [L(-24, -216, ask), L(176, -60 + wave * .4, ask)], rotL: L(.4, -.9 + wave * .01, ask), frontArms: 1, prop: G => { for (const d of [-1, 1]) S.curve(G, [d * 78, 24, d * 96, 110, d * 84, 200], '#3f8fe0', 16); } });
+    for (let k = 0; k < 3; k++) { const q = (t * .5 + k / 3) % 1; g.save(); g.globalAlpha = (1 - q) * .9 * (1 - ask); S.shape(g, () => { const x = AX - 18 + Math.sin(q * 6 + k) * 14 + (k - 1) * 30, y = AY + 60 - q * 110, z = .7; g.moveTo(x, y + 18 * z); g.bezierCurveTo(x - 40 * z, y - 8 * z, x - 18 * z, y - 34 * z, x, y - 12 * z); g.bezierCurveTo(x + 18 * z, y - 34 * z, x + 40 * z, y - 8 * z, x, y + 18 * z); }, '#ff5d73', 5); g.restore(); } });
+  if (ask > 0) { const by = 1308 + Math.abs(Math.sin(t * 5)) * -10; S.burst(g, 540, 1300, t, B[1] + .05, '#fff', 14, 300); S.tag(g, 'കമന്റിൽ പറയൂ', 590, by, ask, { size: 68, rot: -.02 });
+    S.at(g, 270, by - 4, back(ask), -.1, () => { S.shape(g, () => { g.roundRect(-64, -50, 128, 92, 30); g.moveTo(-30, 40); g.lineTo(-44, 78); g.lineTo(6, 42); }, '#fff', 8); for (let i = 0; i < 3; i++) S.ell(g, -30 + i * 30, -4 + Math.sin(t * 8 - i) * 6, 9, 9, '#ff5d73', 0); });
+    for (const d of [-1, 1]) { const x = 590 + d * 300, y = by + 86 + Math.sin(t * 7) * 10; g.save(); g.globalAlpha = ask; S.line(g, [[x, y - 30], [x, y + 16]], INK, 22); S.poly(g, [[x - 30, y + 6], [x + 30, y + 6], [x, y + 46]], '#ffd23f', 7); S.line(g, [[x, y - 30], [x, y + 10]], '#ffd23f', 9); g.restore(); } }
+  S.finish(g, t, { vig: .24 }); };

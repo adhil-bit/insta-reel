@@ -1,0 +1,47 @@
+const c = makeCanvas(), g = c.getContext("2d"), D = DURATION, S = ST, { seg, io, out, back, lerp: L, cl } = ST, INK = S.INK, TAU = Math.PI * 2;
+const bake = fn => { const cv = S.mk(1480, 2320), x = cv.getContext('2d'); x.translate(200, 200); fn(x); return G => G.drawImage(cv, -200, -200); };
+// generic researchers (invented faces): lab coats over coloured shirts
+S.WHO.ra = { ...S.WHO.maya, top: '#f6fbff', top2: '#cfdcec', legs: '#3b3550' }; S.WHO.rb = { ...S.WHO.man, skin: '#d39a6c', dark: '#ad7449', hair: '#5a3424', top: '#fff7ea', top2: '#e4d2b6', legs: '#3b3550' };
+const coat = col => G => { S.poly(G, [[-44, 12], [0, 58], [44, 12], [0, 168]], col, 5); S.line(G, [[0, 168], [0, 336]], '#aab6c8', 5); S.rect(G, 36, 196, 50, 52, 6, null, 5, '#aab6c8'); };
+const note = (G, x, y, s, rot, col = '#8fdc8a', dk = '#2f8a4c') => S.at(G, x, y, s, rot, () => { S.rect(G, -100, -52, 200, 104, 12, col, 7); S.rect(G, -84, -38, 168, 76, 8, null, 4, dk); S.ell(G, 0, 0, 30, 30, '#f1ffe4', 4, dk); S.text(G, '₹', 0, 4, { size: 44, col: dk, stroke: 0, font: 'Inter, Noto, Baloo' }); for (const d of [-1, 1]) S.ell(G, d * 64, 0, 9, 9, dk, 0); });
+const stack = (G, x, y, n, w = 150, h = 13) => { for (let i = 0; i < n; i++) S.rect(G, x - w / 2, y - (i + 1) * h, w, h + 1, 4, i % 2 ? '#62bd70' : '#8fdc8a', 4); note(G, x, y - n * h - 17, [w / 200, .34], 0); };
+const B = [0, .092, .342, .63].map(f => f * (D - .2));
+// little person: feet at (x,y); m = smile -1..1
+const pawn = (G, x, y, s, col, skin, m, ph) => S.at(G, x, y, s, 0, () => { G.save(); G.globalAlpha = .25; S.ell(G, 0, 2, 34, 8, '#20102a', 0); G.restore(); for (const d of [-1, 1]) S.line(G, [[d * 11, -30], [d * 11 + Math.sin(ph + d) * 9, -3]], INK, 15); S.rect(G, -27, -86, 54, 62, 22, col, 6); const hy = -116 + Math.abs(Math.sin(ph)) * -4; S.ell(G, 0, hy, 33, 33, skin, 6); for (const d of [-1, 1]) S.ell(G, d * 12, hy - 6, 4, 5.5, INK, 0); S.curve(G, [-15, hy + 9 - m * 5, 0, hy + 9 + m * 15, 15, hy + 9 - m * 5], INK, 5); if (m > .45) { G.save(); G.globalAlpha = .5 * m; for (const d of [-1, 1]) S.ell(G, d * 21, hy + 6, 7, 5, '#ff6b5e', 0); G.restore(); } });
+// --- part 1: one table, one sheet
+const ROOM = bake(G => { G.fillStyle = S.grad(G, -200, 1300, ['#e8642c', '#ff9a3c', '#ffcf55', '#ffeaa0']); G.fillRect(-200, -200, 1480, 2320); S.rays(G, 540, 900, 20, 1, 'rgba(255,255,255,.1)'); S.glow(G, 540, 900, 720, 'rgba(255,250,210,.9)', .8);
+  for (const d of [-1, 1]) S.at(G, 540, 0, [d, 1], 0, () => { S.rect(G, -760, 300, 380, 1100, 8, '#8a4a2e', 10); for (let r = 0; r < 6; r++) { const yy = 480 + r * 150; S.rect(G, -744, yy, 348, 18, 4, '#6a3420', 6); const Rn = S.rnd(r * 9 + (d > 0 ? 40 : 3)); let x = -736; while (x < -420) { const w = 22 + Rn() * 22, h = 84 + Rn() * 44; S.rect(G, x, yy - h, w, h, 4, ['#e5484d', '#2fa7a0', '#ffd23f', '#5b8def', '#fff4dd', '#a05bd0'][Math.floor(Rn() * 6)], 5); x += w + 3; } } });
+  S.shape(G, () => { G.moveTo(40, 1236); G.lineTo(1040, 1236); G.lineTo(1150, 1368); G.lineTo(-70, 1368); G.closePath(); }, '#1f9a94', 10); G.fillStyle = S.grad(G, 1368, 2100, ['#157a78', '#0c4a52']); G.fillRect(-70, 1368, 1220, 760); S.rect(G, -70, 1368, 1220, 760, 0, null, 10);
+  S.at(G, 930, 1250, 1, 0, () => { S.rect(G, -30, -70, 60, 76, 10, '#ff6f59', 7); S.ell(G, 36, -34, 15, 19, null, 8); }); for (let i = 0; i < 3; i++) S.rect(G, 70 + i * 5, 1262 - i * 16, 130, 18, 4, ['#5b8def', '#ffd23f', '#e5484d'][i], 6); });
+const HX = x => 1120 - (x - 90) * (330 / 910), PX = x => x < 500 ? 1262 - (x - 90) * (132 / 410) : 1130;
+const WORLD = bake(G => { G.fillStyle = S.grad(G, -200, 1400, ['#0f6fb8', '#2fa9d8', '#8fe0e0', '#eafbd0']); G.fillRect(-200, -200, 1480, 2320); S.glow(G, 930, 700, 520, 'rgba(255,250,200,.95)', .9);
+  for (const [x, y, s] of [[180, 760, .55], [520, 690, .4], [-40, 930, .5]]) S.cloud(G, x, y, s, '#fff', 6);
+  G.save(); G.globalAlpha = .5; S.shape(G, () => { G.moveTo(-200, 1100); G.quadraticCurveTo(100, 900, 420, 1040); G.quadraticCurveTo(700, 880, 1280, 1000); G.lineTo(1280, 1500); G.lineTo(-200, 1500); G.closePath(); }, '#5fc79a', 0); G.restore(); });
+const hill1 = G => { G.save(); G.beginPath(); G.moveTo(-220, HX(-220)); G.lineTo(1300, HX(1300)); G.lineTo(1300, 2200); G.lineTo(-220, 2200); G.closePath(); G.fillStyle = S.grad(G, 700, 1500, ['#ffe066', '#ffb52f', '#f0803a']); G.fill(); G.clip(); G.globalAlpha = .22; for (let i = 0; i < 12; i++) S.line(G, [[-200 + i * 140, HX(-200 + i * 140) + 60], [-120 + i * 140, HX(-120 + i * 140) + 60 - 28]], '#fff', 12); G.restore(); S.line(G, [[-220, HX(-220)], [1300, HX(1300)]], INK, 10); };
+const hill2 = (G, dy) => { G.save(); G.translate(0, dy); G.beginPath(); G.moveTo(-220, PX(-220)); G.lineTo(500, 1130); G.lineTo(1300, 1130); G.lineTo(1300, 2200); G.lineTo(-220, 2200); G.closePath(); G.fillStyle = S.grad(G, 1090, 1700, ['#6f9bf5', '#4468d0', '#2f3f9a']); G.fill(); G.lineWidth = 10; G.strokeStyle = INK; G.lineJoin = 'round'; G.stroke(); G.globalAlpha = .25; S.line(G, [[520, 1148], [1300, 1148]], '#fff', 10); G.restore(); };
+const SK = ['#e0a273', '#b87849', '#cf8f60', '#c08150', '#d79a6a'], CO = ['#ff6f59', '#2fa7a0', '#a05bd0', '#ff8f2e', '#e5484d', '#3f8fe0', '#5fd38d', '#ff5d9a', '#ffd23f'];
+window.renderFrame = t => { const b2 = B[2];
+  if (t < b2 - .1) { const s = .66, y = 1010, bump = seg(t, .12, .36), dn = io(seg(t, B[1] + .05, B[1] + .5)), kn = Math.sin(seg(t, .3, .5) * Math.PI) * 14, e = io(seg(t, 0, b2)), cam = { x: 540, y: L(1000, 1024, e), z: L(1.04, 1.13, e) };
+    const roll = out(seg(t, B[1] - .1, B[1] + .45));
+    S.layer(g, cam, .8, () => ROOM(g));
+    S.layer(g, cam, 1, () => { // the sheet unrolls on the table
+      if (roll > 0) { const w = 330 * roll; S.shape(g, () => { g.moveTo(540 - w, 1250); g.lineTo(540 + w, 1250); g.lineTo(540 + w * 1.16, 1352); g.lineTo(540 - w * 1.16, 1352); g.closePath(); }, '#fffaf0', 8); if (roll > .9) { S.line(g, [[300, 1262], [280, 1336], [800, 1336]], '#8f88a8', 5); S.line(g, [[296, 1328], [520, 1290], [770, 1262]], '#ff9a3c', 8); S.line(g, [[296, 1334], [470, 1312], [780, 1312]], '#4a78e0', 8); } for (const d of [-1, 1]) S.rect(g, 540 + d * w * 1.08 - 12, 1244, 24, 114, 12, '#f0dcb0', 7); }
+      const aR = [L(L(128, 238, out(bump)), 150, dn) + kn, L(L(280, 100, out(bump)), 322 + Math.sin(t * 5) * 5, dn)], bL = [L(L(-128, -238, out(bump)), -150, dn) - kn, L(L(280, 100, out(bump)), 322 + Math.cos(t * 5) * 5, dn)];
+      S.person(g, 376, y, s, 'ra', { t, seed: 3, sleeve: 1, exp: S.mix('happy', 'think', dn * .7), look: [L(.8, .5, dn), L(0, .9, dn)], tilt: L(.08, .14, dn), lean: L(.05, .08, dn), L: [-128, 300], R: aR, frontArms: 1, prop: coat('#ff6f59') });
+      S.person(g, 704, y, s, 'rb', { t, seed: 6, sleeve: 1, exp: S.mix('happy', 'think', dn * .5), look: [L(-.8, -.5, dn), L(0, .9, dn)], tilt: L(-.08, -.14, dn), lean: L(-.05, -.08, dn), L: bL, R: [128, 300], frontArms: 1, prop: coat('#3f8fe0') });
+      S.burst(g, 540, 1076, t, .3, '#fff', 12, 110); });
+    S.tag(g, 'സത്യം', 540, 688, seg(t, .05, .3) * (1 - seg(t, B[1] - .05, B[1] + .1)), { size: 90, bg: '#fff', rot: -.03 }); S.tag(g, '2023', 540, 688, seg(t, B[1] + .1, B[1] + .4), { size: 92, rot: .03 });
+    S.finish(g, t, { vig: .24, fade: seg(t, b2 - .24, b2 - .1) }); return; }
+  const u = t - b2, v = t - B[3], e = io(seg(u, 0, D - b2)), cam = { x: L(500, 580, e), y: L(1030, 1000, e), z: L(1.1, 1.02, e) }, wipe = L(-260, 1400, out(seg(u, .05, 1.1))), up = out(seg(v, 0, .6));
+  S.layer(g, cam, .3, () => { WORLD(g); S.rays(g, 930, 700, 14, t * 2, 'rgba(255,255,255,.07)'); });
+  S.layer(g, cam, 1, () => { g.save(); g.beginPath(); g.rect(-300, 0, wipe + 300, 2400); g.clip(); hill1(g);
+    for (let i = 0; i < 7; i++) { const q = (i / 7 + t * .022) % 1, x = -80 + q * 1260; g.save(); g.globalAlpha = Math.min(1, q * 14, (1 - q) * 14); pawn(g, x, HX(x) + 2, 1.12, CO[i], SK[i % 5], L(.15, 1, cl(q * 1.15)), t * 7 + i * 1.7); g.restore(); if (q > .55) { g.save(); g.globalAlpha = .9 * Math.min(1, (1 - q) * 14); const hb = Math.sin(t * 3 + i) * 5; S.shape(g, () => { const X = x + 46, Y = HX(x) - 236 + hb; g.moveTo(X, Y + 12); g.bezierCurveTo(X - 26, Y - 8, X - 10, Y - 26, X, Y - 10); g.bezierCurveTo(X + 10, Y - 26, X + 26, Y - 8, X, Y + 12); }, '#ff4f6d', 5); g.restore(); } }
+    g.restore();
+    // the least happy group: rises, then flat
+    if (v > 0) { const dy = L(520, 0, up); hill2(g, dy); S.line(g, [[500, 1134 + dy], [500, 1500]], 'rgba(255,255,255,.75)', 7, [18, 16]);
+      for (let i = 0; i < 3; i++) { const st = seg(v, .5 + i * .25, 1.9 + i * .3), x = L(-60 - i * 90, 930 - i * 150, io(st)), mv = st < 1 ? 1 : 0; pawn(g, x, PX(x) + dy + 2, 1.12, ['#8f9bc0', '#7a88b8', '#9aa4c4'][i], SK[(i + 2) % 5], L(.35, -.22, seg(x, 380, 620)), mv ? t * 7 + i * 2 : 0); if (!mv) { const z = seg(v, 2 + i * .3, 2.3 + i * .3); g.save(); g.globalAlpha = z * (.6 + .3 * Math.sin(t * 3 + i)); for (let k = 0; k < 3; k++) S.ell(g, x + 52 + k * 17, PX(x) - 196 - k * 3, 6, 6, '#fff', 0); g.restore(); } } }
+    // income grows along the ground
+    S.rect(g, -400, 1352, 1900, 1200, 0, '#2a1838', 0); S.line(g, [[-400, 1352], [1500, 1352]], '#ffd23f', 8);
+    [1, 2, 4, 6, 9].forEach((n, i) => { const k = back(seg(u, .15 + i * .14, .5 + i * .14)); if (k > 0) stack(g, 130 + i * 205, 1352, Math.max(1, Math.round(n * k)), 150); }); });
+  S.tag(g, 'ഒരു പരിധി', 330, 1250, seg(v, 1.3, 1.6), { size: 54, bg: '#fff', rot: -.03 });
+  S.finish(g, t, { vig: .22, fade: 1 - seg(u, -.1, .14) }); };
