@@ -1,26 +1,20 @@
 {
   "me": {
-    "http_error": 400,
-    "body": {
-      "error": {
-        "message": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-        "type": "OAuthException",
-        "code": 190,
-        "error_subcode": 0,
-        "fbtrace_id": "Ag1ifZtg32aYEDmePqNYAip"
-      }
-    }
+    "user_id": "17841420842347870",
+    "username": "unexplored.truths",
+    "account_type": "MEDIA_CREATOR",
+    "media_count": 58,
+    "id": "28876323268696257"
   },
   "publishing_limit": {
-    "http_error": 400,
-    "body": {
-      "error": {
-        "message": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-        "type": "OAuthException",
-        "code": 190,
-        "error_subcode": 0,
-        "fbtrace_id": "AUB5SGVEr8bZk9B0J1H0qiU"
+    "data": [
+      {
+        "quota_usage": 0,
+        "config": {
+          "quota_total": 50,
+          "quota_duration": 86400
+        }
       }
-    }
+    ]
   }
 }
