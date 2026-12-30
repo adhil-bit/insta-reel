@@ -2,7 +2,7 @@
 NB.use('inkwash'); const c = makeCanvas(), g = c.getContext('2d'), D = DURATION, cl = NBX.cl;
 const SL = '#5f7f95', B1 = D * 0.275, B2 = D * 0.391, B3 = D * 0.667;
 const S = NBX.scene({ seed: 313 });
-S.cam([[0, 540, 1085, 0.95], [B1, 540, 1085, 1.0], [B3, 550, 1100, 1.02], [D, 590, 1135, 1.08]]);
+S.cam([[0, 540, 1085, 0.95], [B1, 540, 1085, 1.0], [B3, 550, 1100, 1.02], [D, 570, 1120, 1.04]]);
 const far = S.layer(0.7), mid = S.layer(1);
 function rainIn(g, t, x0, x1, y0, y1, n, col, a, seed) { const R = NBX.rng(seed); g.save(); g.strokeStyle = col; g.lineCap = 'round';
   for (let i = 0; i < n; i++) { const v = .6 + R() * .8, px = x0 + R() * (x1 - x0), ph = (R() + t * 1.2 * v) % 1, y = y0 + ph * (y1 - y0), x = px - ph * 30, f = Math.min(1, ph * 5, (1 - ph) * 7); g.globalAlpha = a * f * (.45 + .4 * v); g.lineWidth = 2.4 + 1.8 * v; g.beginPath(); g.moveTo(x, y); g.lineTo(x - 5 * v, y + 40 * v); g.stroke(); } g.restore(); }

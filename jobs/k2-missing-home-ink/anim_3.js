@@ -2,7 +2,7 @@
 NB.use('inkwash'); const c = makeCanvas(), g = c.getContext('2d'), D = DURATION, cl = NBX.cl;
 const SL = '#5f7f95', OC = '#c99a4a', TE = '#b5623f', GR = '#7f9468', B1 = D * 0.121, B2 = D * 0.433, B3 = D * 0.723;
 const S = NBX.scene({ seed: 314, wipeIn: true, wipeDur: 0.13 });
-S.cam([[0, 520, 1075, 1.0], [B2, 545, 1085, 1.04], [D, 540, 1100, 1.06]]);
+S.cam([[0, 525, 1070, 0.96], [D, 545, 1078, 0.98]]);
 const far = S.layer(0.6), mid = S.layer(1);
 const dr = t => NBX.eio(cl((t - B1 - 0.3) / (B3 - B1 - 0.6))), pale = t => 1 - 0.62 * cl((t - B2) / 1.2);
 far.wash({ e: [380, 930, 400, 300] }, OC, 0.16, { t0: -0.5, dur: 0.6, blur: 30 });

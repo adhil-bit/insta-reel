@@ -2,7 +2,7 @@
 NB.use('inkwash'); const c = makeCanvas(), g = c.getContext('2d'), D = DURATION, cl = NBX.cl;
 const TE = '#b5623f', B1 = D * 0.76;
 const S = NBX.scene({ seed: 316 });
-S.cam([[0, 560, 1200, 1.12], [D, 540, 1130, 1.0]]);
+S.cam([[0, 550, 1160, 1.08], [D, 540, 1120, 0.98]]);
 const far = S.layer(0.5), mid = S.layer(1);
 far.wash({ e: [540, 1120, 430, 250] }, NB.GOLD, 0.26, { t0: -0.5, dur: 0.6, blur: 30 }); far.wash({ e: [540, 1440, 520, 40] }, '#5f7f95', 0.25, { t0: -0.5, dur: 0.6 });
 mid.ink(-0.8, 0.1, b => { const lid = [[250, 1206], [830, 1206], [800, 960], [280, 960]]; b.fill(lid, { col: '#8c6a40', L: 80 }); b.fill([[282, 1200], [798, 1200], [774, 986], [306, 986]], { col: '#e6d6ad', L: 60 }); b.poly([...lid, lid[0]], { w: 7 }); b.poly([[282, 1200], [306, 986], [774, 986], [798, 1200]], { w: 3.5, prof: 'flat' });
