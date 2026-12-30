@@ -1,6 +1,6 @@
 # Posting queue
 
-_Updated Wed 30 Dec, 01:23 PM IST. Times are approximate: each reel posts within about an hour of its slot._
+_Updated Wed 30 Dec, 08:03 PM IST. Times are approximate: each reel posts within about an hour of its slot._
 
 | # | Expected slot (IST) | Reel | Voice |
 |---|---|---|---|
@@ -145,6 +145,7 @@ _Updated Wed 30 Dec, 01:23 PM IST. Times are approximate: each reel posts within
 
 | Reel | Posted (UTC) |
 |---|---|
+| Neeliyar Kottam, the forest shrine with no roof | 2026-12-30T14:33 |
 | The rock-cut footprints of Kanhirapoil, Kasaragod | 2026-12-29T14:33 |
 | The nuclear-powered device lost on Nanda Devi | 2026-12-30T01:36 |
 | The Indus script: still unread | 2026-12-23T06:26 |
@@ -154,4 +155,3 @@ _Updated Wed 30 Dec, 01:23 PM IST. Times are approximate: each reel posts within
 | Surangam: Kerala's hand-dug water tunnels | 2026-12-20T01:36 |
 | The great migration to Malabar | 2026-12-18T01:36 |
 | Kasaragod: seven languages, one district | 2026-12-17T01:36 |
-| Theyyam: the night a man becomes a god | 2026-12-16T01:35 |
