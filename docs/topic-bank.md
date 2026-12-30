@@ -303,3 +303,8 @@ Page 1 views: Ezhimala 71,503 · Madayipara 4,671 · Marco Polo/Ezhimala 2,140 �
 - Page 1: 20:00 footprints Tue 29, neeliyar Wed 30, karinthalam Thu 31, chain-tree Fri 1 Jan, pazhassi letter Sat 2, vasco Sun 3, kuldhara Mon 4. 07:04 mahabalipuram Sat 2, magnetic hill Sun 3, lonar Mon 4, forest tramway Tue 5.
 - Page 2, 07:00 (Fable, Charon voice): `k2-chitty-commitment` #40 Sat 2, `k2-missing-home` #41 Sun 3, `k2-praise-effort` #42 Mon 4, `k2-money-happiness` #43 Tue 5.
 - Nothing after Tue 5 Jan on either page. Page 2 token expires ~2 Jan.
+
+## 30 Dec 2026: OWNER'S STYLE RULE: ink only
+- "Use this design (rome-pepper-gold, DhMthD3hFvf) only; don't use cartoon anymore, the human cartoon looks cheap." theme `inkwash`, objects tell the story, no cartoon people or faces. Never use theme `studio` for new reels. Design brief: docs/ink-brief.md. Page 2 ink scripts: no `style: naadu`, `series: ""`.
+- Every unposted reel to 5 Jan was replaced by an ink version with identical audio.
+- PLAN 6-12 Jan (proposed, not approved, not built). Page 1 07:04: Edakkal caves; India inside Bangladesh inside India enclave; Crypt of Civilization (sealed until 8113); Chembra heart lake; Barabar mirror caves and echo; Wow signal 1977; Black Sea ship. Page 2 07:00: Zeigarnik unfinished tasks; doorway effect; 99-rupee price; IKEA effect; other queue moves faster; time flies with age; goosebumps from songs.
