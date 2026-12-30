@@ -87,7 +87,6 @@ _Updated Wed 30 Dec, 01:14 PM IST. Times are approximate: each reel posts within
 - itty-cora-5-europe
 - janmi-kudiyan
 - jatinga-birds
-- k2-chitty-commitment-ink
 - k2-kalluvathukkal-facebook-v3
 - k2-missing-home-ink
 - k2-money-happiness-ink
