@@ -8,7 +8,6 @@ _Updated Wed 30 Dec, 01:15 PM IST. Times are approximate: each reel posts within
 ## Being rendered (joins the queue when done)
 
 - elanthoor-case-2022-v3
-- ghats-rain-border-ink
 - k2-1341-kochi
 - k2-1341-kochi-v2
 - k2-1341-kochi-v3
