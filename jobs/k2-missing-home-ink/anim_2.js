@@ -1,0 +1,27 @@
+// Far away: a bare rented room seen as an open box. A suitcase lands, an empty plate with nobody to ask, then the phone plays the rain of home and it puddles on the floor.
+NB.use('inkwash'); const c = makeCanvas(), g = c.getContext('2d'), D = DURATION, cl = NBX.cl;
+const SL = '#5f7f95', B1 = D * 0.275, B2 = D * 0.391, B3 = D * 0.667;
+const S = NBX.scene({ seed: 313 });
+S.cam([[0, 540, 1085, 0.95], [B1, 540, 1085, 1.0], [B3, 550, 1100, 1.02], [D, 590, 1135, 1.08]]);
+const far = S.layer(0.7), mid = S.layer(1);
+function rainIn(g, t, x0, x1, y0, y1, n, col, a, seed) { const R = NBX.rng(seed); g.save(); g.strokeStyle = col; g.lineCap = 'round';
+  for (let i = 0; i < n; i++) { const v = .6 + R() * .8, px = x0 + R() * (x1 - x0), ph = (R() + t * 1.2 * v) % 1, y = y0 + ph * (y1 - y0), x = px - ph * 30, f = Math.min(1, ph * 5, (1 - ph) * 7); g.globalAlpha = a * f * (.45 + .4 * v); g.lineWidth = 2.4 + 1.8 * v; g.beginPath(); g.moveTo(x, y); g.lineTo(x - 5 * v, y + 40 * v); g.stroke(); } g.restore(); }
+mid.wash({ p: [[240, 1210], [840, 1210], [990, 1400], [90, 1400]] }, NB.BROWN, 0.26, { t0: -0.5, dur: 0.6, blur: 10 });
+mid.ink(-1.0, 0.3, b => { b.rect(240, 780, 600, 430, { w: 6 }); b.line(240, 780, 90, 660, { w: 5 }); b.line(840, 780, 990, 660, { w: 5 }); b.line(240, 1210, 90, 1400, { w: 6 }); b.line(840, 1210, 990, 1400, { w: 6 });
+  b.line(90, 660, 90, 1400, { w: 8 }); b.line(990, 660, 990, 1400, { w: 8 }); b.line(60, 1402, 1020, 1402, { w: 9 }); b.hatch(120, 1250, 800, 130, 9, { dx: 30, dy: 0, col: 'pale' });
+  b.box(300, 830, 150, 150, { col: '#cfd6d8', L: 30 }); for (const [x, h] of [[306, 50], [334, 84], [366, 62], [398, 104], [424, 70]]) b.box(x, 980 - h, 22, h, { col: 'rgba(40,36,32,0.42)', L: 8 }); b.rect(300, 830, 150, 150, { w: 6 }); b.line(375, 830, 375, 980, { w: 3.5, prof: 'flat' });
+  b.line(160, 1060, 160, 1180, { w: 3, col: 'pale', prof: 'flat' }); b.line(700, 850, 780, 850, { w: 3, col: 'pale', prof: 'flat' }); });
+mid.ink(0.1, 0.9, b => { const m = [[150, 1372], [392, 1372], [424, 1286], [236, 1286]]; b.fill([[150, 1372], [392, 1372], [392, 1394], [150, 1394]], { col: '#8fa0a8', L: 20 }); b.rect(150, 1372, 242, 22, { w: 5 }); b.fill(m, { col: '#e9e2d0', L: 40 }); b.poly([...m, m[0]], { w: 5 }); for (const u of [.3, .55, .8]) b.line(150 + 242 * u, 1372, 236 + 188 * u, 1286, { w: 2.5, col: '#8fa0a8', prof: 'flat' }); b.fill([[250, 1300], [330, 1300], [322, 1326], [240, 1326]], { col: '#fbf7ee', L: 10 }); b.poly([[250, 1300], [330, 1300], [322, 1326], [240, 1326], [250, 1300]], { w: 3.5 }); }, { pen: false });
+mid.ink(-0.2, 0.2, b => { b.fill([[790, 1170], [930, 1170], [930, 1372], [790, 1372]], { col: '#b58a55', L: 50 }); b.rect(790, 1170, 140, 202, { w: 6 }); b.box(812, 1170, 14, 202, { col: '#6f5231', L: 10 }); b.box(894, 1170, 14, 202, { col: '#6f5231', L: 10 }); b.arc(860, 1170, 30, Math.PI, 6.28, { w: 8 }, 26);
+  for (const [x, y] of [[790, 1170], [916, 1170], [790, 1358], [916, 1358]]) b.box(x, y, 14, 14, { L: 5 }); b.fill([[838, 1240], [884, 1236], [886, 1268], [840, 1272]], { col: '#fbf7ee', L: 8 }); },
+  { pivot: [860, 1372], boil: false, fn: t => { const u = cl((t - 0.15) / 0.5), y = u < 1 ? -(1 - u * u) * 620 : -Math.abs(Math.sin((t - 0.65) * 16)) * 26 * Math.max(0, 1 - (t - 0.65) / 0.5); return { dy: y, rot: u < 1 ? (1 - u) * 0.25 : 0 }; } });
+mid.ink(0.5, 1.3, b => { b.disc(480, 1368, 78, { col: '#e3dfd5', L: 20 }, 17); b.arc(480, 1368, 78, 0, 6.3, { w: 5 }, 17); b.arc(480, 1366, 50, 0, 6.3, { w: 2.5, col: 'gray', prof: 'flat' }, 10); }, { pen: false });
+far.wash({ e: [690, 930, 150, 70] }, '#55636f', 0.55, { t0: B3 + 0.1, dur: 0.9, blur: 22 }); far.wash({ e: [760, 960, 110, 56] }, SL, 0.5, { t0: B3 + 0.3, dur: 0.9, blur: 20 });
+mid.live((g, t) => { const a = cl((t - B3 - 0.3) / 0.7); if (a <= 0) return; rainIn(g, t, 590, 850, 990, 1380, 26, '#3f6585', a, 8); NBX.pool(g, 660, 1392, 30 + 170 * cl((t - B3 - 0.5) / 1.6), 6 + 20 * cl((t - B3 - 0.5) / 1.6), 'rgba(84,124,154,0.6)', a, t, { glints: 3 }); NBX.ripples(g, 620, 1388, 90, t * 1.3, { col: '#3f6585', a }); NBX.ripples(g, 730, 1396, 70, t * 1.3 + 0.4, { col: '#3f6585', a }); });
+let P; mid.ink(-0.3, 0.8, b => { P = NBX.phone(b, 690, 1210, 0.4, { rot: 0.1, screen: '#d9d3c4' }); });
+mid.live((g, t) => { const a = cl((t - B3) / 0.3), [x, y, w, h] = P.screen; if (a > 0) { g.save(); g.translate(690, 1210); g.rotate(0.1); g.globalAlpha = a; g.fillStyle = '#5f7f95'; g.fillRect(-61, -110, 122, 212); g.strokeStyle = '#eef2f2'; g.lineWidth = 3; g.lineCap = 'round'; for (let i = 0; i < 7; i++) { const ph = (t * 1.4 + i * 0.31) % 1; g.globalAlpha = a * Math.min(1, ph * 5, (1 - ph) * 5); g.beginPath(); g.moveTo(-48 + i * 16, -100 + ph * 180); g.lineTo(-51 + i * 16, -82 + ph * 180); g.stroke(); } g.restore(); NBX.soundWaves(g, 668, 1066, t, { a, ang: -Math.PI / 2, r: 90, col: 'accent' }); }
+  const e = cl((t - B2) / 0.4); if (e > 0) { g.save(); g.globalAlpha = e; g.strokeStyle = 'rgba(40,36,32,0.6)'; g.lineWidth = 4; g.setLineDash([12, 11]); g.lineCap = 'round'; g.beginPath(); g.roundRect(330, 1136, 240, 96, 28); g.stroke(); g.beginPath(); g.moveTo(450, 1232); g.lineTo(470, 1276); g.lineTo(500, 1232); g.stroke(); g.restore(); }
+  NBX.tag(g, 'ആരുമില്ല', 320, 1070, cl((t - B2 - 0.25) / 0.3), { size: 52, lineCol: 'accent', to: [440, 1150] });
+  NBX.tag(g, 'ചെറിയ മുറി', 540, 722, cl((t - B1) / 0.3), { size: 50 });
+  NBX.tag(g, 'നാട്ടിലെ മഴ', 660, 836, cl((t - B3 - 0.7) / 0.3), { size: 50, rot: 0.02 }); });
+window.renderFrame = function (t) { S.render(g, t, (g, t) => { NBX.ticks(g, 2, 6, t); }); };
