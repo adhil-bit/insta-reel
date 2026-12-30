@@ -1,6 +1,6 @@
 # Posting queue
 
-_Updated Wed 30 Dec, 01:08 PM IST. Times are approximate: each reel posts within about an hour of its slot._
+_Updated Wed 30 Dec, 01:09 PM IST. Times are approximate: each reel posts within about an hour of its slot._
 
 | # | Expected slot (IST) | Reel | Voice |
 |---|---|---|---|
@@ -133,7 +133,6 @@ _Updated Wed 30 Dec, 01:08 PM IST. Times are approximate: each reel posts within
 - k2-velu-thampi-kundara
 - k2-velu-thampi-kundara-v2
 - k2-velu-thampi-kundara-v3
-- neeliyar-kottam-ink
 - test-sat-map
 
 ## Recently posted
