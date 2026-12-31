@@ -3,24 +3,43 @@
     "username": "kathayum.sathyangalum",
     "followers_count": 37,
     "follows_count": 46,
-    "media_count": 56,
+    "media_count": 57,
     "id": "28928446133444446"
   },
   "reels": [
     {
+      "id": "18663422620011949",
+      "timestamp": "2026-12-31T01:32:45+0000",
+      "like_count": 3,
+      "comments_count": 0,
+      "permalink": "https://www.instagram.com/reel/DhmDcZshINm/",
+      "title": "കുട്ടിക്കാലം · 90s kids · നൊസ്റ്റാൾജിയ",
+      "views": 295,
+      "reach": 248,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 3,
+      "ig_reels_avg_watch_time": 8950,
+      "ig_reels_video_view_total_time": 2201753,
+      "extra_errors": {
+        "follows": "The Media Insights API does not support the follows metric for this media product type.",
+        "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
+      }
+    },
+    {
       "id": "18383084539246063",
       "timestamp": "2026-12-30T01:33:12+0000",
-      "like_count": 28,
+      "like_count": 31,
       "comments_count": 0,
       "permalink": "https://www.instagram.com/reel/DhjevXZM162/",
       "title": "ചായക്കടയിലെ ചായയ്ക്ക് രുചി കൂടുന്നത് എന്തുകൊണ്ട്? ☕",
-      "views": 1636,
-      "reach": 1444,
-      "saved": 2,
-      "shares": 0,
-      "total_interactions": 30,
-      "ig_reels_avg_watch_time": 15793,
-      "ig_reels_video_view_total_time": 22932871,
+      "views": 1668,
+      "reach": 1485,
+      "saved": 3,
+      "shares": 9,
+      "total_interactions": 43,
+      "ig_reels_avg_watch_time": 15789,
+      "ig_reels_video_view_total_time": 23573540,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -29,17 +48,17 @@
     {
       "id": "18138007573704605",
       "timestamp": "2026-12-29T01:33:09+0000",
-      "like_count": 29,
+      "like_count": 30,
       "comments_count": 0,
       "permalink": "https://www.instagram.com/reel/Dhg55kQu8n-/",
       "title": "ന്യൂ ഇയർ റെസല്യൂഷൻ · ഫ്രഷ് സ്റ്റാർട്ട് ഇഫക്ട് · പുതുവർഷ തീരുമാനം",
-      "views": 1557,
-      "reach": 1438,
+      "views": 1559,
+      "reach": 1439,
       "saved": 1,
       "shares": 17,
-      "total_interactions": 48,
+      "total_interactions": 49,
       "ig_reels_avg_watch_time": 11935,
-      "ig_reels_video_view_total_time": 16971815,
+      "ig_reels_video_view_total_time": 16983923,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -553,25 +572,6 @@
       "total_interactions": 8,
       "ig_reels_avg_watch_time": 5836,
       "ig_reels_video_view_total_time": 1856141,
-      "extra_errors": {
-        "follows": "The Media Insights API does not support the follows metric for this media product type.",
-        "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
-      }
-    },
-    {
-      "id": "18657732481037437",
-      "timestamp": "2026-11-29T11:32:46+0000",
-      "like_count": 2,
-      "comments_count": 0,
-      "permalink": "https://www.instagram.com/reel/DgUutxehl8Q/",
-      "title": "പ്രേമം കണ്ടപ്പോൾ സ്കൂൾ ഓർമ്മ വന്നത് എന്തുകൊണ്ട്?",
-      "views": 126,
-      "reach": 107,
-      "saved": 0,
-      "shares": 0,
-      "total_interactions": 2,
-      "ig_reels_avg_watch_time": 2641,
-      "ig_reels_video_view_total_time": 311743,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
