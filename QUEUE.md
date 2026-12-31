@@ -1,6 +1,6 @@
 # Posting queue
 
-_Updated Thu 31 Dec, 07:53 PM IST. Times are approximate: each reel posts within about an hour of its slot._
+_Updated Thu 31 Dec, 08:03 PM IST. Times are approximate: each reel posts within about an hour of its slot._
 
 | # | Expected slot (IST) | Reel | Voice |
 |---|---|---|---|
@@ -152,6 +152,7 @@ _Updated Thu 31 Dec, 07:53 PM IST. Times are approximate: each reel posts within
 
 | Reel | Posted (UTC) |
 |---|---|
+| The rock chambers found under a fallen tree at Karinthalam | 2026-12-31T14:33 |
 | Neeliyar Kottam, the forest shrine with no roof | 2026-12-30T14:33 |
 | The green children of Woolpit | 2026-12-31T01:36 |
 | The rock-cut footprints of Kanhirapoil, Kasaragod | 2026-12-29T14:33 |
@@ -161,4 +162,3 @@ _Updated Thu 31 Dec, 07:53 PM IST. Times are approximate: each reel posts within
 | Rome went broke buying Kerala's pepper | 2026-12-21T05:19 |
 | Mattancherry 'Dutch Palace': built by the Portuguese | 2026-12-19T01:35 |
 | Surangam: Kerala's hand-dug water tunnels | 2026-12-20T01:36 |
-| The great migration to Malabar | 2026-12-18T01:36 |
