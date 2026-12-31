@@ -1,12 +1,13 @@
 # Posting queue
 
-_Updated Thu 31 Dec, 07:06 AM IST. Times are approximate: each reel posts within about an hour of its slot._
+_Updated Thu 31 Dec, 07:34 PM IST. Times are approximate: each reel posts within about an hour of its slot._
 
 | # | Expected slot (IST) | Reel | Voice |
 |---|---|---|---|
 
 ## Being rendered (joins the queue when done)
 
+- chembra-heart-lake
 - elanthoor-case-2022-v3
 - k2-1341-kochi
 - k2-1341-kochi-v2
@@ -139,6 +140,7 @@ _Updated Thu 31 Dec, 07:06 AM IST. Times are approximate: each reel posts within
 - k2-velu-thampi-kundara
 - k2-velu-thampi-kundara-v2
 - k2-velu-thampi-kundara-v3
+- moai-walked
 - test-sat-map
 
 ## Recently posted
