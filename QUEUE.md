@@ -139,7 +139,6 @@ _Updated Thu 31 Dec, 07:34 PM IST. Times are approximate: each reel posts within
 - k2-velu-thampi-kundara
 - k2-velu-thampi-kundara-v2
 - k2-velu-thampi-kundara-v3
-- moai-walked
 - test-sat-map
 
 ## Recently posted
