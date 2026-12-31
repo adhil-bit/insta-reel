@@ -7,7 +7,6 @@ _Updated Thu 31 Dec, 07:34 PM IST. Times are approximate: each reel posts within
 
 ## Being rendered (joins the queue when done)
 
-- chembra-heart-lake
 - elanthoor-case-2022-v3
 - k2-1341-kochi
 - k2-1341-kochi-v2
