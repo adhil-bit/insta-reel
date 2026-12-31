@@ -308,3 +308,10 @@ Page 1 views: Ezhimala 71,503 · Madayipara 4,671 · Marco Polo/Ezhimala 2,140 �
 - "Use this design (rome-pepper-gold, DhMthD3hFvf) only; don't use cartoon anymore, the human cartoon looks cheap." theme `inkwash`, objects tell the story, no cartoon people or faces. Never use theme `studio` for new reels. Design brief: docs/ink-brief.md. Page 2 ink scripts: no `style: naadu`, `series: ""`.
 - Every unposted reel to 5 Jan was replaced by an ink version with identical audio.
 - PLAN 6-12 Jan (proposed, not approved, not built). Page 1 07:04: Edakkal caves; India inside Bangladesh inside India enclave; Crypt of Civilization (sealed until 8113); Chembra heart lake; Barabar mirror caves and echo; Wow signal 1977; Black Sea ship. Page 2 07:00: Zeigarnik unfinished tasks; doorway effect; 99-rupee price; IKEA effect; other queue moves faster; time flies with age; goosebumps from songs.
+
+## 31 Dec 2026: built and scheduled for 6-12 Jan (ink, Fable)
+- Page 1 07:04: sentinel-coconuts, chembra-heart-lake, moai-walked, nazca-wind-wells, enclave-in-enclave, crypt-until-8113, barabar-mirror-caves.
+- Page 2 07:00: k2-childhood-rich, k2-price-99, k2-own-cooking, k2-other-queue, k2-unfinished-work, k2-goosebumps-song, k2-time-flies.
+- Already covered, do not repeat: Edakkal caves, deja vu, doorway effect, sleep paralysis.
+- Spare topics: Wow signal, Black Sea ship, 3,300-year-old moa foot, Rongorongo script, Fort Kochi Veli rain tree, Nazca-older Middle East geoglyphs.
+- Check every new voice take: length 35-50 s and "Gemini" in the render log (bad takes: too slow, too short, Midhun fallback).

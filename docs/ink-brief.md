@@ -1,6 +1,6 @@
 # Brief: redraw Instagram reels in the owner's favourite INK style
 The owner rejected our cartoon look ("human cartoon looks cheap") and wants the look of the reel jobs/rome-pepper-gold. Reference frames: /home/claude/work/rome.jpg (Read it first). Repo: /home/claude/insta-reel.
-Your job folders already have script.json. Write anim_0.js .. anim_5.js there (anim_0 = hook, anim_1..5 = scenes[0..4]). Timing and sentence beats B (fractions of D) with the narration for every scene: /home/claude/work/beats.txt. The voice is already recorded, so match those beats.
+Your job folders already have script.json. Write anim_0.js .. anim_5.js there (anim_0 = hook, anim_1..5 = scenes[0..4]). Timing and sentence beats B (fractions of D) with the narration for every scene: /home/claude/work/beats_jan.txt. The voice is not recorded yet: D is an estimate, so express all times as fractions of D or beats, and keep fixed-length moves short.
 
 ## Look (must match rome-pepper-gold)
 - Cream paper, black brush lines drawn LIVE by the pen in the first ~1.2 s, soft watercolour washes, one or two muted colours per reel (ochre, terracotta, sage, slate blue) plus the red accent. Paper labels (NBX.tag), red stamp (NBX.stamp), handwriting (NBX.write), rings, arrows, odometer numbers (NBX.roll).
@@ -21,3 +21,8 @@ Draw only what script.json and its key_facts say. Legends look dreamlike (faint 
 ## Check
 python3 tools/stills.py jobs/<slug> /home/claude/work/i_<slug>.jpg "" .03,.4,.65,.95   then open with Read. Improve at least twice; be a tough critic: would this look hand-crafted and expensive on a phone? 2 CPU cores are shared by several designers, so render selectively. Scratch files only in /home/claude/work with your slug in the name.
 Finish each job completely before the next, in the order given. Do not edit script.json or anything outside your job folders. Do not commit, push, build on GitHub, schedule or post. Final report: under 150 words, only problems and doubts.
+## Lessons from the last batch
+- Finished models to match or beat: jobs/woolpit-green-children-ink, jobs/karinthalam-chambers-ink, jobs/k2-chitty-commitment-ink, jobs/pazhassi-enemy-letter-ink (all anim files). Also jobs/rome-pepper-gold.
+- Never name a constant W or H (the page effects use them). The effects pass adds up to 1.13x zoom and pan: keep labels within x 130-950. Labels must stay fully on screen in the last frame. Do not switch the effects off.
+- NBX.write may drop the first letter of some Malayalam vowels: check it. Roll numbers wide in size need room.
+- After each finished job create the file /home/claude/work/done_SLUG.
