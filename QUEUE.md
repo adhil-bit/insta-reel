@@ -1,13 +1,12 @@
 # Posting queue
 
-_Updated Fri 01 Jan, 10:56 AM IST. Times are approximate: each reel posts within about an hour of its slot._
+_Updated Fri 01 Jan, 10:57 AM IST. Times are approximate: each reel posts within about an hour of its slot._
 
 | # | Expected slot (IST) | Reel | Voice |
 |---|---|---|---|
 
 ## Being rendered (joins the queue when done)
 
-- black-sea-ship
 - elanthoor-case-2022-v3
 - k2-1341-kochi
 - k2-1341-kochi-v2
