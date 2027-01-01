@@ -315,3 +315,11 @@ Page 1 views: Ezhimala 71,503 · Madayipara 4,671 · Marco Polo/Ezhimala 2,140 �
 - Already covered, do not repeat: Edakkal caves, deja vu, doorway effect, sleep paralysis.
 - Spare topics: Wow signal, Black Sea ship, 3,300-year-old moa foot, Rongorongo script, Fort Kochi Veli rain tree, Nazca-older Middle East geoglyphs.
 - Check every new voice take: length 35-50 s and "Gemini" in the render log (bad takes: too slow, too short, Midhun fallback).
+
+## 1 Jan 2027: OWNER'S TOPIC RULE: local stories only from now on
+- "What is built already, keep it. In future the topic section sticks to local stories." Everything scheduled up to 19 Jan stays as it is, world topics included. From 20 Jan, @unexplored.truths takes only local topics: Kannur, Kasaragod and Wayanad first, then the rest of Malabar and Kerala. No new world topics unless the owner asks.
+- @kathayum.sathyangalum: keep story first, then a psychology truth, but set each story in a named, everyday local place or situation.
+- Why: Ezhimala 71,503 views, Madayipara 4,680 (560 shares), Marco Polo/Ezhimala 2,144 (89 shares), Vellikkeel ghost 1,940 (150 shares) against Woolpit 161 and Nanda Devi 208. Last 10 page-1 reels: 22 shares in total.
+- Proposed with it, NOT yet confirmed by the owner: 25-30 s length, a "send this to a friend from <place>" ending, one reel in the owner's own voice.
+- Built 1 Jan for 13-19 Jan (ink, Fable): duryodhana-pays-tax, nilgiri-chinese-jail, moa-claw-cave, stone-umbrellas-ariyannur, idol-stolen-three-times, black-sea-ship, wow-signal-1977; k2-gym-january, k2-phantom-vibration, k2-airport-wait, k2-name-in-crowd, k2-old-things, k2-tickle-yourself, k2-ask-small-favour.
+- Local candidates, all need a fact check: Karivellur wheel stone (Kannur); the inscription at Kannur Fort; fresh Kasaragod facts (93-comment thread); Kannur urban legends told as legends; Pazhassi Raja's last days; Malabar kudiyettam, hill-side angle (check against janmi-kudiyan and the 18 Dec reel first).
