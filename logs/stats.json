@@ -1,26 +1,64 @@
 {
   "account": {
     "username": "unexplored.truths",
-    "followers_count": 360,
+    "followers_count": 361,
     "follows_count": 266,
-    "media_count": 62,
+    "media_count": 64,
     "id": "28876323268696257"
   },
   "reels": [
     {
+      "id": "18123985271001090",
+      "timestamp": "2027-01-01T01:36:44+0000",
+      "like_count": 20,
+      "comments_count": 0,
+      "permalink": "https://www.instagram.com/reel/DhoovV4qVna/",
+      "title": "പശ്ചിമഘട്ടം · മഴനിഴൽ · കേരള തമിഴ്നാട് അതിർത്തി",
+      "views": 1391,
+      "reach": 1212,
+      "saved": 0,
+      "shares": 2,
+      "total_interactions": 22,
+      "ig_reels_avg_watch_time": 15188,
+      "ig_reels_video_view_total_time": 18469337,
+      "extra_errors": {
+        "follows": "The Media Insights API does not support the follows metric for this media product type.",
+        "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
+      }
+    },
+    {
+      "id": "18100371278158019",
+      "timestamp": "2026-12-31T14:33:19+0000",
+      "like_count": 35,
+      "comments_count": 0,
+      "permalink": "https://www.instagram.com/reel/DhncxydBgdZ/",
+      "title": "കരിന്തളം · കാസർകോട് ഗുഹ · ചെങ്കല്ലറ · മഹാശിലായുഗം",
+      "views": 2490,
+      "reach": 2294,
+      "saved": 5,
+      "shares": 1,
+      "total_interactions": 42,
+      "ig_reels_avg_watch_time": 16152,
+      "ig_reels_video_view_total_time": 36907416,
+      "extra_errors": {
+        "follows": "The Media Insights API does not support the follows metric for this media product type.",
+        "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
+      }
+    },
+    {
       "id": "18357251035281924",
       "timestamp": "2026-12-31T01:36:02+0000",
-      "like_count": 0,
+      "like_count": 2,
       "comments_count": 0,
       "permalink": "https://www.instagram.com/reel/DhmD29HShga/",
       "title": "പച്ച കുട്ടികൾ · വൂൾപിറ്റ് · ലോക രഹസ്യങ്ങൾ",
-      "views": 117,
-      "reach": 109,
+      "views": 160,
+      "reach": 146,
       "saved": 0,
       "shares": 0,
-      "total_interactions": 0,
-      "ig_reels_avg_watch_time": 13725,
-      "ig_reels_video_view_total_time": 1496048,
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 12082,
+      "ig_reels_video_view_total_time": 1776106,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -29,17 +67,17 @@
     {
       "id": "18072192986604967",
       "timestamp": "2026-12-30T14:33:27+0000",
-      "like_count": 24,
+      "like_count": 42,
       "comments_count": 0,
       "permalink": "https://www.instagram.com/reel/Dhk4AGqidD9/",
       "title": "നീലിയാർ കോട്ടം · കണ്ണൂർ തെയ്യം · മാങ്ങാട്ടുപറമ്പ് · ധർമ്മശാല കണ്ണൂർ",
-      "views": 725,
-      "reach": 617,
+      "views": 1189,
+      "reach": 1107,
       "saved": 3,
-      "shares": 3,
-      "total_interactions": 30,
-      "ig_reels_avg_watch_time": 9239,
-      "ig_reels_video_view_total_time": 5709874,
+      "shares": 5,
+      "total_interactions": 50,
+      "ig_reels_avg_watch_time": 10329,
+      "ig_reels_video_view_total_time": 11321429,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -48,17 +86,17 @@
     {
       "id": "18000783093069185",
       "timestamp": "2026-12-30T01:36:42+0000",
-      "like_count": 1,
+      "like_count": 2,
       "comments_count": 0,
       "permalink": "https://www.instagram.com/reel/DhjfI9pxMi9/",
       "title": "നന്ദാദേവി · ഹിമാലയം രഹസ്യം · 1965 ദൗത്യം",
-      "views": 203,
-      "reach": 177,
+      "views": 208,
+      "reach": 180,
       "saved": 1,
       "shares": 0,
-      "total_interactions": 2,
-      "ig_reels_avg_watch_time": 13898,
-      "ig_reels_video_view_total_time": 2432161,
+      "total_interactions": 3,
+      "ig_reels_avg_watch_time": 13797,
+      "ig_reels_video_view_total_time": 2483608,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -71,13 +109,13 @@
       "comments_count": 0,
       "permalink": "https://www.instagram.com/reel/DhiTMoxhfcP/",
       "title": "കാഞ്ഞിരപ്പൊയിൽ · കാസർകോട് രഹസ്യം · മടിക്കൈ · ശിലാചിത്രം",
-      "views": 1327,
-      "reach": 1178,
+      "views": 1330,
+      "reach": 1184,
       "saved": 1,
       "shares": 4,
       "total_interactions": 24,
-      "ig_reels_avg_watch_time": 13070,
-      "ig_reels_video_view_total_time": 15344202,
+      "ig_reels_avg_watch_time": 13047,
+      "ig_reels_video_view_total_time": 15356607,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -223,13 +261,13 @@
       "comments_count": 2,
       "permalink": "https://www.instagram.com/reel/Dg6SWUfB-MX/",
       "title": "കളഭ്രർ · ചേര രാജവംശം · സംഘകാലം",
-      "views": 1951,
-      "reach": 1756,
+      "views": 1953,
+      "reach": 1758,
       "saved": 10,
       "shares": 2,
       "total_interactions": 51,
-      "ig_reels_avg_watch_time": 9060,
-      "ig_reels_video_view_total_time": 16218586,
+      "ig_reels_avg_watch_time": 9076,
+      "ig_reels_video_view_total_time": 16265506,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -242,13 +280,13 @@
       "comments_count": 2,
       "permalink": "https://www.instagram.com/reel/Dg3tg1jOp04/",
       "title": "വാസ്കോ ഡ ഗാമയുടെ സമ്മാനങ്ങൾ കണ്ട് സാമൂതിരിയുടെ കൊട്ടാരം ചിരിച്ചു 🏺",
-      "views": 1231,
-      "reach": 1125,
+      "views": 1232,
+      "reach": 1126,
       "saved": 2,
       "shares": 3,
       "total_interactions": 18,
-      "ig_reels_avg_watch_time": 12497,
-      "ig_reels_video_view_total_time": 14034623,
+      "ig_reels_avg_watch_time": 12486,
+      "ig_reels_video_view_total_time": 14035223,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -534,44 +572,6 @@
       "total_interactions": 165,
       "ig_reels_avg_watch_time": 12976,
       "ig_reels_video_view_total_time": 24122869,
-      "extra_errors": {
-        "follows": "The Media Insights API does not support the follows metric for this media product type.",
-        "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
-      }
-    },
-    {
-      "id": "18134328001688446",
-      "timestamp": "2026-11-16T01:35:31+0000",
-      "like_count": 21,
-      "comments_count": 1,
-      "permalink": "https://www.instagram.com/reel/DfyMA5pCrma/",
-      "title": "കണ്ണൂർ കോട്ട · അറയ്ക്കൽ · സെന്റ് ആഞ്ചലോ കോട്ട · കണ്ണൂർ ചരിത്രം",
-      "views": 1386,
-      "reach": 1212,
-      "saved": 1,
-      "shares": 5,
-      "total_interactions": 29,
-      "ig_reels_avg_watch_time": 11713,
-      "ig_reels_video_view_total_time": 14243457,
-      "extra_errors": {
-        "follows": "The Media Insights API does not support the follows metric for this media product type.",
-        "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
-      }
-    },
-    {
-      "id": "18110151688952194",
-      "timestamp": "2026-11-15T12:38:47+0000",
-      "like_count": 22,
-      "comments_count": 1,
-      "permalink": "https://www.instagram.com/reel/DfwzG6SE2EM/",
-      "title": "പാലമരം · യക്ഷി · ഏഴിലംപാല · ചോറ്റാനിക്കര",
-      "views": 1402,
-      "reach": 1294,
-      "saved": 4,
-      "shares": 6,
-      "total_interactions": 34,
-      "ig_reels_avg_watch_time": 7552,
-      "ig_reels_video_view_total_time": 9727047,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
