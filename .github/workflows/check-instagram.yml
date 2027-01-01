@@ -3,6 +3,10 @@ name: Check Instagram connection
 # Read-only check: confirms the token works and can publish. Posts nothing.
 on:
   workflow_dispatch:
+    inputs:
+      account:
+        description: "1 = unexplored.truths, 2 = kathayum.sathyangalum"
+        default: "1"
 
 permissions:
   contents: write
@@ -14,8 +18,9 @@ jobs:
       - uses: actions/checkout@v4
       - name: Query the Instagram API
         env:
-          IG_USER_ID: ${{ secrets.IG_USER_ID }}
-          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ inputs.account == '2' && secrets.IG_USER_ID_2 || secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ inputs.account == '2' && secrets.IG_ACCESS_TOKEN_2 || secrets.IG_ACCESS_TOKEN }}
+          OUT: logs/ig-check${{ inputs.account == '2' && '-2' || '' }}.json
           HOST: ${{ vars.IG_GRAPH_HOST || 'graph.instagram.com' }}
         run: |
           mkdir -p logs
@@ -31,12 +36,12 @@ jobs:
               "me": get("me?fields=user_id,username,account_type,media_count"),
               "publishing_limit": get(f"{uid}/content_publishing_limit?fields=quota_usage,config"),
           }
-          json.dump(out, open("logs/ig-check.json", "w"), indent=2)
+          json.dump(out, open(os.environ["OUT"], "w"), indent=2)
           print(json.dumps(out, indent=2))
           PY
       - name: Save result
         run: |
           git config user.name "autoreel-bot"
           git config user.email "autoreel-bot@users.noreply.github.com"
-          git add logs/ig-check.json && git commit -m "instagram connection check" || exit 0
+          git add logs/ig-check*.json && git commit -m "instagram connection check" || exit 0
           git pull --rebase && git push
