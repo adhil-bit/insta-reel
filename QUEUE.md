@@ -98,7 +98,6 @@ _Updated Fri 01 Jan, 10:56 AM IST. Times are approximate: each reel posts within
 - jatinga-birds
 - k2-ask-small-favour
 - k2-kalluvathukkal-facebook-v3
-- k2-name-in-crowd
 - k2-old-things
 - kalabhra-missing-300-years
 - kalari-fire
