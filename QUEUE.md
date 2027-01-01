@@ -153,7 +153,6 @@ _Updated Fri 01 Jan, 10:58 AM IST. Times are approximate: each reel posts within
 - k2-velu-thampi-kundara
 - k2-velu-thampi-kundara-v2
 - k2-velu-thampi-kundara-v3
-- nilgiri-chinese-jail
 - test-sat-map
 
 ## Recently posted
