@@ -100,7 +100,6 @@ _Updated Fri 01 Jan, 10:56 AM IST. Times are approximate: each reel posts within
 - k2-kalluvathukkal-facebook-v3
 - k2-name-in-crowd
 - k2-old-things
-- k2-phantom-vibration
 - kalabhra-missing-300-years
 - kalari-fire
 - kalari-fire-v2
