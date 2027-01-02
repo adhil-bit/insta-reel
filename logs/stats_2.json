@@ -3,24 +3,43 @@
     "username": "kathayum.sathyangalum",
     "followers_count": 37,
     "follows_count": 47,
-    "media_count": 58,
+    "media_count": 59,
     "id": "28928446133444446"
   },
   "reels": [
     {
+      "id": "18125520557105831",
+      "timestamp": "2027-01-02T01:32:12+0000",
+      "like_count": 22,
+      "comments_count": 0,
+      "permalink": "https://www.instagram.com/reel/DhrNAycBiGS/",
+      "title": "ചിട്ടിപ്പൈസ മാത്രം മുടങ്ങില്ല! 💰",
+      "views": 1564,
+      "reach": 1373,
+      "saved": 5,
+      "shares": 4,
+      "total_interactions": 31,
+      "ig_reels_avg_watch_time": 11969,
+      "ig_reels_video_view_total_time": 16291163,
+      "extra_errors": {
+        "follows": "The Media Insights API does not support the follows metric for this media product type.",
+        "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
+      }
+    },
+    {
       "id": "17933085432444188",
       "timestamp": "2027-01-01T01:32:49+0000",
-      "like_count": 19,
+      "like_count": 21,
       "comments_count": 0,
       "permalink": "https://www.instagram.com/reel/DhooP7Wh3En/",
       "title": "കൈതച്ചക്ക വണ്ടി · നാട്ടുകാർ സഹായിച്ചു · കേരളം വൈറൽ",
-      "views": 1653,
-      "reach": 1503,
+      "views": 1660,
+      "reach": 1512,
       "saved": 1,
       "shares": 1,
-      "total_interactions": 21,
-      "ig_reels_avg_watch_time": 13692,
-      "ig_reels_video_view_total_time": 20812091,
+      "total_interactions": 23,
+      "ig_reels_avg_watch_time": 13636,
+      "ig_reels_video_view_total_time": 20836546,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -90,13 +109,13 @@
       "comments_count": 0,
       "permalink": "https://www.instagram.com/reel/DheVMX1huCT/",
       "title": "പരീക്ഷപ്പേടി · യെർക്സ് ഡോഡ്സൺ · പരീക്ഷ ടെൻഷൻ",
-      "views": 1620,
+      "views": 1622,
       "reach": 1442,
       "saved": 10,
       "shares": 13,
       "total_interactions": 39,
-      "ig_reels_avg_watch_time": 14435,
-      "ig_reels_video_view_total_time": 21307494,
+      "ig_reels_avg_watch_time": 14417,
+      "ig_reels_video_view_total_time": 21309643,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -109,13 +128,13 @@
       "comments_count": 0,
       "permalink": "https://www.instagram.com/reel/DhbwT4XpeLE/",
       "title": "മിയർ എക്സ്പോഷർ · പാട്ട് ഇഷ്ടം സൈക്കോളജി · പരിചയം ഇഷ്ടം",
-      "views": 1680,
-      "reach": 1501,
+      "views": 1681,
+      "reach": 1503,
       "saved": 2,
       "shares": 4,
       "total_interactions": 50,
-      "ig_reels_avg_watch_time": 11503,
-      "ig_reels_video_view_total_time": 17404849,
+      "ig_reels_avg_watch_time": 11500,
+      "ig_reels_video_view_total_time": 17411419,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
@@ -553,25 +572,6 @@
       "total_interactions": 4,
       "ig_reels_avg_watch_time": 7179,
       "ig_reels_video_view_total_time": 2857450,
-      "extra_errors": {
-        "follows": "The Media Insights API does not support the follows metric for this media product type.",
-        "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
-      }
-    },
-    {
-      "id": "18048192272832243",
-      "timestamp": "2026-11-30T11:32:13+0000",
-      "like_count": 1,
-      "comments_count": 0,
-      "permalink": "https://www.instagram.com/reel/DgXTcryyf85/",
-      "title": "IFFK ക്യൂ: സീറ്റ് കുറയുമ്പോൾ സിനിമ ഇഷ്ടം കൂടും?",
-      "views": 138,
-      "reach": 126,
-      "saved": 0,
-      "shares": 0,
-      "total_interactions": 1,
-      "ig_reels_avg_watch_time": 5852,
-      "ig_reels_video_view_total_time": 749080,
       "extra_errors": {
         "follows": "The Media Insights API does not support the follows metric for this media product type.",
         "profile_visits": "The Media Insights API does not support the profile_visits metric for this media product type."
