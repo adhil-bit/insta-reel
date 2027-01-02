@@ -1,6 +1,6 @@
 # Posting queue
 
-_Updated Sat 02 Jan, 07:06 AM IST. Times are approximate: each reel posts within about an hour of its slot._
+_Updated Sat 02 Jan, 08:03 PM IST. Times are approximate: each reel posts within about an hour of its slot._
 
 | # | Expected slot (IST) | Reel | Voice |
 |---|---|---|---|
@@ -159,6 +159,7 @@ _Updated Sat 02 Jan, 07:06 AM IST. Times are approximate: each reel posts within
 
 | Reel | Posted (UTC) |
 |---|---|
+| The letter Pazhassi Raja's enemy wrote | 2027-01-02T14:33 |
 | The chained tree of Wayanad and Karinthandan | 2027-01-01T14:33 |
 | Why the Kerala-Tamil Nadu border changes colour | 2027-01-01T01:36 |
 | The rock chambers found under a fallen tree at Karinthalam | 2026-12-31T14:33 |
@@ -168,4 +169,3 @@ _Updated Sat 02 Jan, 07:06 AM IST. Times are approximate: each reel posts within
 | The nuclear-powered device lost on Nanda Devi | 2026-12-30T01:36 |
 | The Indus script: still unread | 2026-12-23T06:26 |
 | Portuguese words hidden in Malayalam | 2026-12-22T01:36 |
-| What the 2004 tsunami uncovered at Mahabalipuram | 2027-01-02T01:36 |
